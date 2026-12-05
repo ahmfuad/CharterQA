@@ -1,0 +1,198 @@
+{
+ "name_given": {
+  "bm25_words": {
+   "top1_correct": {
+    "mean": 0.76,
+    "ci95": [
+     0.724,
+     0.796
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.75,
+    "ci95": [
+     0.712,
+     0.788
+    ]
+   }
+  },
+  "bm25_char": {
+   "top1_correct": {
+    "mean": 0.924,
+    "ci95": [
+     0.9,
+     0.946
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.906,
+    "ci95": [
+     0.882,
+     0.928
+    ]
+   }
+  },
+  "dense": {
+   "top1_correct": {
+    "mean": 0.89,
+    "ci95": [
+     0.8639,
+     0.9161
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.884,
+    "ci95": [
+     0.856,
+     0.912
+    ]
+   }
+  },
+  "hybrid": {
+   "top1_correct": {
+    "mean": 0.866,
+    "ci95": [
+     0.836,
+     0.896
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.854,
+    "ci95": [
+     0.8239,
+     0.8841
+    ]
+   }
+  },
+  "cross_encoder": {
+   "top1_correct": {
+    "mean": 0.932,
+    "ci95": [
+     0.908,
+     0.954
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.92,
+    "ci95": [
+     0.894,
+     0.942
+    ]
+   }
+  },
+  "oracle_record": {
+   "top1_correct": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.972,
+    "ci95": [
+     0.958,
+     0.986
+    ]
+   }
+  }
+ },
+ "name_free": {
+  "bm25_words": {
+   "top1_correct": {
+    "mean": 0.101,
+    "ci95": [
+     0.0742,
+     0.1278
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.1134,
+    "ci95": [
+     0.0866,
+     0.1423
+    ]
+   }
+  },
+  "bm25_char": {
+   "top1_correct": {
+    "mean": 0.1732,
+    "ci95": [
+     0.1422,
+     0.2082
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.2165,
+    "ci95": [
+     0.1814,
+     0.2536
+    ]
+   }
+  },
+  "dense": {
+   "top1_correct": {
+    "mean": 0.4577,
+    "ci95": [
+     0.4164,
+     0.501
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.5155,
+    "ci95": [
+     0.4722,
+     0.5567
+    ]
+   }
+  },
+  "hybrid": {
+   "top1_correct": {
+    "mean": 0.2639,
+    "ci95": [
+     0.2247,
+     0.3031
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.299,
+    "ci95": [
+     0.2556,
+     0.3423
+    ]
+   }
+  },
+  "cross_encoder": {
+   "top1_correct": {
+    "mean": 0.5381,
+    "ci95": [
+     0.4928,
+     0.5814
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.5753,
+    "ci95": [
+     0.532,
+     0.6165
+    ]
+   }
+  },
+  "oracle_record": {
+   "top1_correct": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "answer_correct": {
+    "mean": 0.9381,
+    "ci95": [
+     0.9155,
+     0.9568
+    ]
+   }
+  }
+ }
+}

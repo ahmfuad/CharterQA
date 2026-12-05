@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-05",
+ "models": {
+  "qwen/qwen3.5-9b": {
+   "E4L": {
+    "n": 985,
+    "served_by": [
+     "qwen/qwen3.5-9b@Darkbloom",
+     "qwen/qwen3.5-9b@DeepInfra",
+     "qwen/qwen3.5-9b@Parasail",
+     "qwen/qwen3.5-9b@PrimeIntellect",
+     "qwen/qwen3.5-9b@Together"
+    ]
+   }
+  }
+ },
+ "budget_usd": 3.0,
+ "spent_usd_this_run": 0.0606
+}

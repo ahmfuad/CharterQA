@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-04",
+ "models": {
+  "meta-llama/llama-3.1-8b-instruct": {
+   "E1": {
+    "n": 985,
+    "served_by": [
+     "meta-llama/llama-3.1-8b-instruct@Amazon Bedrock",
+     "meta-llama/llama-3.1-8b-instruct@CoreWeave",
+     "meta-llama/llama-3.1-8b-instruct@DeepInfra",
+     "meta-llama/llama-3.1-8b-instruct@Groq"
+    ]
+   },
+   "E2": {
+    "n": 985,
+    "served_by": [
+     "meta-llama/llama-3.1-8b-instruct@Amazon Bedrock",
+     "meta-llama/llama-3.1-8b-instruct@CoreWeave",
+     "meta-llama/llama-3.1-8b-instruct@Groq"
+    ]
+   },
+   "E4": {
+    "n": 985,
+    "served_by": [
+     "meta-llama/llama-3.1-8b-instruct@Amazon Bedrock",
+     "meta-llama/llama-3.1-8b-instruct@CoreWeave",
+     "meta-llama/llama-3.1-8b-instruct@DeepInfra",
+     "meta-llama/llama-3.1-8b-instruct@Groq"
+    ]
+   },
+   "E5": {
+    "n": 984,
+    "served_by": [
+     "meta-llama/llama-3.1-8b-instruct@Amazon Bedrock",
+     "meta-llama/llama-3.1-8b-instruct@CoreWeave",
+     "meta-llama/llama-3.1-8b-instruct@Groq"
+    ]
+   }
+  }
+ },
+ "budget_usd": 3.0,
+ "spent_usd_this_run": 0.4003
+}

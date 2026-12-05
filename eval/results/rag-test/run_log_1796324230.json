@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-04",
+ "models": {
+  "meta-llama/llama-3.1-8b-instruct": {
+   "E5": {
+    "n": 985,
+    "served_by": [
+     "meta-llama/llama-3.1-8b-instruct@Groq"
+    ]
+   }
+  }
+ },
+ "budget_usd": 1.0,
+ "spent_usd_this_run": 0.0001
+}

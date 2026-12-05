@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "models": {
+  "google/gemma-3-12b-it": {
+   "E1": {
+    "n": 985,
+    "served_by": [
+     "google/gemma-3-12b-it@DeepInfra",
+     "google/gemma-3-12b-it@NextBit"
+    ]
+   },
+   "E2": {
+    "n": 985,
+    "served_by": [
+     "google/gemma-3-12b-it@DeepInfra",
+     "google/gemma-3-12b-it@NextBit"
+    ]
+   },
+   "E4": {
+    "n": 985,
+    "served_by": [
+     "google/gemma-3-12b-it@DeepInfra"
+    ]
+   },
+   "E5": {
+    "n": 985,
+    "served_by": [
+     "google/gemma-3-12b-it@DeepInfra",
+     "google/gemma-3-12b-it@NextBit"
+    ]
+   }
+  }
+ },
+ "budget_usd": 3.0,
+ "spent_usd_this_run": 0.1434
+}

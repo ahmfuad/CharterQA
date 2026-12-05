@@ -1,0 +1,34 @@
+{
+ "name_given": {
+  "top1_correct": {
+   "mean": 0.928,
+   "ci95": [
+    0.906,
+    0.95
+   ]
+  },
+  "answer_correct": {
+   "mean": 0.92,
+   "ci95": [
+    0.896,
+    0.942
+   ]
+  }
+ },
+ "name_free": {
+  "top1_correct": {
+   "mean": 0.5113,
+   "ci95": [
+    0.466,
+    0.5546
+   ]
+  },
+  "answer_correct": {
+   "mean": 0.5464,
+   "ci95": [
+    0.5031,
+    0.5897
+   ]
+  }
+ }
+}

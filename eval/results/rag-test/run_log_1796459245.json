@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-05",
+ "models": {
+  "openai/gpt-6-luna": {
+   "E6": {
+    "n": 985,
+    "served_by": [
+     "openai/gpt-6-luna@OpenAI"
+    ]
+   }
+  }
+ },
+ "budget_usd": 3.0,
+ "spent_usd_this_run": 0.0644
+}

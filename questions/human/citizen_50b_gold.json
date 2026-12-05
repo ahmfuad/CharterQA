@@ -1,0 +1,398 @@
+{
+ "hb_001": {
+  "inc": "জন্ম.{0,12}নিবন্ধন|জন্ম সনদ",
+  "exc": "সংশোধন|মৃত্যু|নকল|কল্যাণ|অনুদান",
+  "concept": "birth: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_002": {
+  "inc": "মৃত্যু.{0,8}(নিবন্ধন|সনদ)",
+  "exc": "সংশোধন|নকল",
+  "concept": "death: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_003": {
+  "inc": "জন্ম.{0,30}সংশোধন",
+  "concept": "birthcorr: documents",
+  "fields": [
+   "required_documents"
+  ]
+ },
+ "hb_004": {
+  "inc": "ওয়ারিশ.{0,12}(সনদ|সার্টিফিকেট|প্রত্যয়ন)|উত্তরাধিকার.{0,6}সনদ",
+  "concept": "warish: contact",
+  "fields": [
+   "responsible_officer",
+   "service_place",
+   "documents_source"
+  ]
+ },
+ "hb_005": {
+  "inc": "নাগরিকত্ব সনদ|নাগরিক সনদ|চারিত্রিক সনদ|নাগরিক ও চারিত্রিক",
+  "concept": "citizen: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_006": {
+  "inc": "আয়.{0,6}(সনদ|প্রত্যয়ন)",
+  "exc": "আয়কর",
+  "concept": "income: documents",
+  "fields": [
+   "required_documents"
+  ]
+ },
+ "hb_007": {
+  "inc": "ট্রেড লাইসেন্স|ট্রেড লাইসেন্স|ব্যবসা.{0,4}সনদ|ব্যবসায়.{0,4}সনদ",
+  "exc": "^\\(|ফটোকপি",
+  "concept": "trade: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_008": {
+  "inc": "নামজারি|নামজারী|মিউটেশন|জমা ?খারিজ",
+  "exc": "^\\(|আপিল",
+  "concept": "mutation: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_009": {
+  "inc": "ভূমি উন্নয়ন কর|খাজনা",
+  "exc": "^\\(",
+  "concept": "landtax: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_010": {
+  "inc": "খতিয়ান|পর্চা",
+  "exc": "^\\(",
+  "concept": "khatian: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_011": {
+  "inc": "জাতীয় পরিচয়পত্র.{0,30}সংশোধন",
+  "concept": "nidcorr: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_012": {
+  "inc": "ভোটার.{0,40}(নিবন্ধন|তালিকাভুক্ত|অন্তর্ভুক্ত)|নতুন ভোটার",
+  "concept": "voter: documents",
+  "fields": [
+   "required_documents"
+  ]
+ },
+ "hb_013": {
+  "inc": "পাসপোর্ট",
+  "host": "epassport|dip\\.gov",
+  "concept": "passport: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_014": {
+  "inc": "ড্রাইভিং লাইসেন্স",
+  "concept": "driving: documents",
+  "fields": [
+   "required_documents"
+  ]
+ },
+ "hb_015": {
+  "inc": "বয়স্ক.{0,6}ভাতা",
+  "concept": "oldage: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_016": {
+  "inc": "বিধবা|বিধভা|স্বামী পরিত্যক্তা",
+  "concept": "widow: contact",
+  "fields": [
+   "responsible_officer",
+   "service_place",
+   "documents_source"
+  ]
+ },
+ "hb_017": {
+  "inc": "প্রতিবন্ধী.{0,10}ভাতা",
+  "concept": "disability: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_018": {
+  "inc": "পানির নতুন সংযোগ",
+  "host": "dwasa",
+  "name_loc": "জোন-(৪|১০)$",
+  "place": "মিরপুর",
+  "loc": "মড্স জোন-৪",
+  "concept": "wasa_mirpur: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_019": {
+  "inc": "নকশা|নক্সা|ইমারত",
+  "host": "rajshahi",
+  "place": "রাজশাহী",
+  "concept": "plan_rajshahi: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_020": {
+  "inc": "(মৎস্য|মৎস|মাছ).{0,40}(প্রশিক্ষণ|পরামর্শ)|(প্রশিক্ষণ|পরামর্শ).{0,40}(মৎস্য|মৎস|মাছ)",
+  "concept": "fish: contact",
+  "fields": [
+   "responsible_officer",
+   "service_place",
+   "documents_source"
+  ]
+ },
+ "hb_021": {
+  "inc": "সড়ক ?বাতি|রাস্তার ?বাতি|রাসত্মার বাতি|রাস্তারবিদ্যুৎবাতি",
+  "concept": "streetlight: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_022": {
+  "inc": "(আইসিটি|কম্পিউটার|ICT).{0,40}(প্রশিক্ষণ|কোর্স)|(প্রশিক্ষণ|কোর্স).{0,40}(আইসিটি|কম্পিউটার)",
+  "concept": "ict: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_023": {
+  "inc": "জন্ম.{0,12}নিবন্ধন|জন্ম সনদ",
+  "exc": "সংশোধন|মৃত্যু|নকল|কল্যাণ|অনুদান",
+  "concept": "birth: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_024": {
+  "inc": "জন্ম.{0,30}সংশোধন",
+  "concept": "birthcorr: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_025": {
+  "inc": "মৃত্যু.{0,8}(নিবন্ধন|সনদ)",
+  "exc": "সংশোধন|নকল",
+  "concept": "death: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_026": {
+  "inc": "ওয়ারিশ.{0,12}(সনদ|সার্টিফিকেট|প্রত্যয়ন)|উত্তরাধিকার.{0,6}সনদ",
+  "concept": "warish: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_027": {
+  "inc": "ট্রেড লাইসেন্স|ট্রেড লাইসেন্স",
+  "host": "dncc",
+  "place": "উত্তরা",
+  "concept": "trade_dncc: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_028": {
+  "inc": "জাতীয় পরিচয়পত্র.{0,30}সংশোধন",
+  "concept": "nidcorr: documents",
+  "fields": [
+   "required_documents"
+  ]
+ },
+ "hb_029": {
+  "inc": "পাসপোর্ট",
+  "host": "epassport|dip\\.gov",
+  "concept": "passport: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_030": {
+  "inc": "বয়স্ক.{0,6}ভাতা",
+  "concept": "oldage: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_031": {
+  "inc": "খতিয়ান|পর্চা",
+  "exc": "^\\(",
+  "concept": "khatian: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_032": {
+  "inc": "ভোটার.{0,40}(নিবন্ধন|তালিকাভুক্ত|অন্তর্ভুক্ত)|নতুন ভোটার",
+  "concept": "voter: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_033": {
+  "inc": "প্রতিবন্ধী.{0,10}ভাতা",
+  "concept": "disability: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_034": {
+  "inc": "নকশা|নক্সা|ইমারত",
+  "host": "rajshahi",
+  "place": "রাজশাহী",
+  "concept": "plan_rajshahi: documents",
+  "fields": [
+   "required_documents"
+  ]
+ },
+ "hb_035": {
+  "inc": "পানির নতুন সংযোগ",
+  "host": "dwasa",
+  "concept": "wasa_dhaka: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_036": {
+  "inc": "বিধবা|বিধভা|স্বামী পরিত্যক্তা",
+  "concept": "widow: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_037": {
+  "inc": "(মৎস্য|মৎস|মাছ).{0,40}(প্রশিক্ষণ|পরামর্শ)|(প্রশিক্ষণ|পরামর্শ).{0,40}(মৎস্য|মৎস|মাছ)",
+  "concept": "fish: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_038": {
+  "inc": "ভূমি উন্নয়ন কর|খাজনা",
+  "exc": "^\\(",
+  "concept": "landtax: contact",
+  "fields": [
+   "responsible_officer",
+   "service_place",
+   "documents_source"
+  ]
+ },
+ "hb_039": {
+  "inc": "ড্রাইভিং লাইসেন্স",
+  "concept": "driving: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_040": {
+  "inc": "আয়.{0,6}(সনদ|প্রত্যয়ন)",
+  "exc": "আয়কর",
+  "concept": "income: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_041": {
+  "inc": "মৃত্যু.{0,8}(নিবন্ধন|সনদ)",
+  "exc": "সংশোধন|নকল",
+  "concept": "death: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_042": {
+  "inc": "নাগরিকত্ব সনদ|নাগরিক সনদ|চারিত্রিক সনদ|নাগরিক ও চারিত্রিক",
+  "concept": "citizen: contact",
+  "fields": [
+   "responsible_officer",
+   "service_place",
+   "documents_source"
+  ]
+ },
+ "hb_043": {
+  "inc": "(আইসিটি|কম্পিউটার|ICT).{0,40}(প্রশিক্ষণ|কোর্স)|(প্রশিক্ষণ|কোর্স).{0,40}(আইসিটি|কম্পিউটার)",
+  "concept": "ict: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_044": {
+  "inc": "ট্রেড লাইসেন্স|ট্রেড লাইসেন্স|ব্যবসা.{0,4}সনদ|ব্যবসায়.{0,4}সনদ",
+  "exc": "^\\(|ফটোকপি",
+  "concept": "trade: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_045": {
+  "inc": "নকশা|নক্সা|ইমারত",
+  "host": "rajshahi",
+  "place": "রাজশাহী",
+  "concept": "plan_rajshahi: time",
+  "fields": [
+   "processing_time"
+  ]
+ },
+ "hb_046": {
+  "inc": "সড়ক ?বাতি|রাস্তার ?বাতি|রাসত্মার বাতি|রাস্তারবিদ্যুৎবাতি",
+  "concept": "streetlight: contact",
+  "fields": [
+   "responsible_officer",
+   "service_place",
+   "documents_source"
+  ]
+ },
+ "hb_047": {
+  "inc": "নামজারি|নামজারী|মিউটেশন|জমা ?খারিজ",
+  "exc": "^\\(|আপিল",
+  "concept": "mutation: procedure",
+  "fields": [
+   "procedure"
+  ]
+ },
+ "hb_048": {
+  "inc": "পাসপোর্ট",
+  "host": "epassport|dip\\.gov",
+  "concept": "passport: documents",
+  "fields": [
+   "required_documents"
+  ]
+ },
+ "hb_049": {
+  "inc": "জন্ম.{0,30}সংশোধন",
+  "concept": "birthcorr: fee",
+  "fields": [
+   "fee"
+  ]
+ },
+ "hb_050": {
+  "inc": "পানির নতুন সংযোগ",
+  "host": "dwasa",
+  "name_loc": "জোন-৯$",
+  "place": "উত্তরা",
+  "concept": "wasa_uttara: procedure",
+  "fields": [
+   "procedure"
+  ]
+ }
+}

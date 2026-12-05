@@ -75,6 +75,10 @@ files were published by the government offices and are not redistributed here or
 source view shows the record's fields and its source URL. To get the highlighted view, download a charter from its
 `source_url` and place it at the path in the record's `source_ref.file`.
 
+## Reproducing the paper
+
+`REPRODUCE.md` gives one command per table, with the model outputs and result files included.
+
 ## Human-written test questions
 
 `docs/QUESTION_WRITING_GUIDE.html` is the guide given to the volunteers who wrote the held-out human test questions:

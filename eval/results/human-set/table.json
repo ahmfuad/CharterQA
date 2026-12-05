@@ -1,0 +1,65 @@
+{
+ "openai__gpt-6-luna__E1": {
+  "n": 50,
+  "correct": 16.0,
+  "r8": 14.0,
+  "unsupported": 8.0,
+  "abstained": 0.0,
+  "correct_names_service": 12.0,
+  "correct_situation_only": 20.0
+ },
+ "openai__gpt-6-luna__E2": {
+  "n": 50,
+  "correct": 30.0,
+  "r8": 30.0,
+  "unsupported": 6.0,
+  "abstained": 4.0,
+  "correct_names_service": 44.0,
+  "correct_situation_only": 16.0
+ },
+ "openai__gpt-6-luna__E5": {
+  "n": 50,
+  "correct": 26.0,
+  "r8": 26.0,
+  "unsupported": 0.0,
+  "abstained": 0.0,
+  "correct_names_service": 36.0,
+  "correct_situation_only": 16.0
+ },
+ "qwen__qwen3.5-9b__E1": {
+  "n": 50,
+  "correct": 16.0,
+  "r8": 26.0,
+  "unsupported": 24.0,
+  "abstained": 0.0,
+  "correct_names_service": 16.0,
+  "correct_situation_only": 16.0
+ },
+ "qwen__qwen3.5-9b__E2": {
+  "n": 50,
+  "correct": 20.0,
+  "r8": 22.0,
+  "unsupported": 6.0,
+  "abstained": 0.0,
+  "correct_names_service": 32.0,
+  "correct_situation_only": 8.0
+ },
+ "qwen__qwen3.5-9b__E5": {
+  "n": 50,
+  "correct": 16.0,
+  "r8": 24.0,
+  "unsupported": 4.0,
+  "abstained": 0.0,
+  "correct_names_service": 24.0,
+  "correct_situation_only": 8.0
+ },
+ "portal": {
+  "n": 50,
+  "correct": 70.0,
+  "r8": 72.0,
+  "unsupported": 0.0,
+  "abstained": 6.0,
+  "correct_names_service": 84.0,
+  "correct_situation_only": 56.0
+ }
+}

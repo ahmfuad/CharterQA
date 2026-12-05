@@ -76,7 +76,6 @@ a{color:var(--accent)}
   <a href="#never">Never do this</a>
   <a href="#submit">How to submit</a>
   <a href="#check">Checker's job</a>
-  <a href="#organizers">For organizers</a>
 </nav>
 
 <main>
@@ -93,7 +92,7 @@ a{color:var(--accent)}
 
 <h2 id="before">Before you start</h2>
 <ol class="steps">
-  <li><b>Sign the consent form.</b> The organizers give you a short consent form. Your questions will be published in an open research dataset, without your name.</li>
+  <li><b>Give your consent.</b> Taking part is voluntary and unpaid. Your questions will be published in an open research dataset, without your name.</li>
   <li><b>Get your writer ID</b> (for example <code>W07</code>). Use only this ID on every sheet. Never write your name, phone number, or NID on the sheet.</li>
   <li><b>Do not use ChatGPT, Gemini, Copilot or any AI tool</b>, translation tool or spell-checker to write or polish questions. Machine-written text defeats the purpose of this study.</li>
   <li><b>Do not open the charters or the CharterQA website while writing.</b> If you read the charter first, you will copy its formal words without noticing.</li>
@@ -136,7 +135,7 @@ a{color:var(--accent)}
 <p class="meta">Office counts come from the CharterBase records (December 2026). "Offered by" says who provides the service, not where you must live.</p>
 
 <h2 id="kinds">What to write</h2>
-<p>The organizers give you <b>scenario cards</b>. Each card names one service from the table, one fact to ask about, and the writing style to use. Write <b>one question per card</b>.</p>
+<p>Choose a service from the table and a fact listed for it, picture a situation in which you would need it, and write one question. Vary the services, the facts, the styles and the kinds across your questions.</p>
 
 <h3>Three kinds of question</h3>
 <div class="rules">
@@ -144,7 +143,7 @@ a{color:var(--accent)}
   <div class="rule"><h4>Describes the situation only</h4><p>You describe what happened and what you need, without naming the service: "my grandfather died and we need to split his land".</p></div>
   <div class="rule"><h4>Names a place</h4><p>Either kind, plus the place you live or the office: "Mirpur", "Uttara", "Rajshahi city", "our union parishad".</p></div>
 </div>
-<p>The card tells you which kind to write. When a card says "situation only", do not use the service's name or any word from it.</p>
+<p>Write about half of your questions as "situation only". In those, do not use the service's name or any word from it.</p>
 
 <h3>Four writing styles</h3>
 <div class="scroll">
@@ -162,7 +161,7 @@ a{color:var(--accent)}
 <h2 id="rules">Writing rules</h2>
 <div class="rules">
   <div class="rule"><h4>Start from a situation</h4><p>Picture a real person in a real situation, then write what they would type. Short context is welcome: "আম্মার বয়স ৬৮, ভাতার জন্য কই যাব?"</p></div>
-  <div class="rule"><h4>Ask for one thing</h4><p>Ask about the one fact on your card. Two facts at most ("কত টাকা আর কয়দিন লাগে?").</p></div>
+  <div class="rule"><h4>Ask for one thing</h4><p>Ask about one fact listed for the service. Two facts at most ("কত টাকা আর কয়দিন লাগে?").</p></div>
   <div class="rule"><h4>Use your own words</h4><p>Write the words you would use, not the office's words. "জমি নিজের নামে করা" is better than "নামজারি" if that is how you talk.</p></div>
   <div class="rule"><h4>Keep natural mistakes</h4><p>If you normally type "koto din lagbe" or "লাগবো", keep it. Do not add typos on purpose either.</p></div>
   <div class="rule"><h4>Vary your openings</h4><p>Do not start every question with "ভাই" or "আচ্ছা". Real people vary, and so should you.</p></div>
@@ -207,14 +206,13 @@ a{color:var(--accent)}
 </ul>
 
 <h2 id="submit">How to submit</h2>
-<p>Use the sheet the organizers share (<code>T03_human_questions_COLLECTION.csv</code>). One row per question.</p>
+<p>Use the shared sheet, one row per question.</p>
 <div class="scroll">
 <table>
 <thead><tr><th>Column</th><th>Who fills it</th><th>What to put</th></tr></thead>
 <tbody>
 <tr><td><code>writer_id</code></td><td>Writer</td><td>Your ID, e.g. <code>W07</code></td></tr>
-<tr><td><code>consent_recorded</code></td><td>Organizer</td><td><code>y</code> once your consent form is on file</td></tr>
-<tr><td><code>scenario_id</code></td><td>Writer</td><td>The ID printed on the card</td></tr>
+<tr><td><code>consent_recorded</code></td><td>Organizer</td><td><code>y</code> once your consent is recorded</td></tr>
 <tr><td><code>register</code></td><td>Writer</td><td><code>casual</code>, <code>colloquial</code>, <code>banglish</code> or <code>english</code></td></tr>
 <tr><td><code>question_text</code></td><td>Writer</td><td>Your question, exactly as you wrote it</td></tr>
 <tr><td><code>checked_by</code></td><td>Checker</td><td>Checker's ID (never the writer)</td></tr>
@@ -234,14 +232,5 @@ a{color:var(--accent)}
   <li>Fill <code>gold_service(checked)</code> and <code>tags</code>. The answer itself (fee, time, documents) is looked up later by the research team from the charter, not by the checker.</li>
 </ol>
 
-<h2 id="organizers">For organizers</h2>
-<p>Fill these in before handing the guide out.</p>
-<dl class="fill">
-  <dt>Recruitment</dt><dd>How writers were found (for the paper's annotator statement).</dd>
-  <dt>Payment</dt><dd>Amount per question or per hour.</dd>
-  <dt>Quantity</dt><dd>Suggested: about 20 cards per writer and at least 20 writers, so that no single writer's style dominates. Spread cards evenly over the four styles and the three kinds; Banglish is the scarcest style in our current data.</dd>
-  <dt>Deadline and contact</dt><dd>Date and the person to ask.</dd>
-</dl>
-<p>Make scenario cards from the table: each card gives a service as a plain-language situation (not its official name), one fact from that service's list, a style, and a kind. Shuffle cards so each writer covers many services. Do not show writers this table's service names on "situation only" cards.</p>
 </main>
 </div>

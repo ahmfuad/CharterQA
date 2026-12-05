@@ -1,0 +1,52 @@
+{
+ "name_given": {
+  "recall>=0.8": {
+   "mean": 0.968,
+   "ci95": [
+    0.952,
+    0.982
+   ]
+  },
+  "correct_rag_definition": {
+   "mean": 0.966,
+   "ci95": [
+    0.95,
+    0.98
+   ]
+  },
+  "n": 500,
+  "unsupported_measured": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "n_answered": 500
+ },
+ "name_free": {
+  "recall>=0.8": {
+   "mean": 0.6928,
+   "ci95": [
+    0.6495,
+    0.732
+   ]
+  },
+  "correct_rag_definition": {
+   "mean": 0.6887,
+   "ci95": [
+    0.6454,
+    0.7278
+   ]
+  },
+  "n": 485,
+  "unsupported_measured": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "n_answered": 419
+ }
+}

@@ -1,0 +1,1492 @@
+{
+ "name_given": {
+  "E1": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.02,
+     "ci95": [
+      0.008,
+      0.034
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.028,
+     "ci95": [
+      0.016,
+      0.044
+     ]
+    },
+    "abstained": {
+     "mean": 0.172,
+     "ci95": [
+      0.142,
+      0.206
+     ]
+    },
+    "unsupported": {
+     "mean": 0.606,
+     "ci95": [
+      0.562,
+      0.648
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.012,
+     "ci95": [
+      0.004,
+      0.022
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.01,
+     "ci95": [
+      0.002,
+      0.02
+     ]
+    },
+    "abstained": {
+     "mean": 0.01,
+     "ci95": [
+      0.002,
+      0.02
+     ]
+    },
+    "unsupported": {
+     "mean": 0.244,
+     "ci95": [
+      0.206,
+      0.284
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.032,
+     "ci95": [
+      0.018,
+      0.048
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.032,
+     "ci95": [
+      0.018,
+      0.05
+     ]
+    },
+    "abstained": {
+     "mean": 0.208,
+     "ci95": [
+      0.174,
+      0.244
+     ]
+    },
+    "unsupported": {
+     "mean": 0.066,
+     "ci95": [
+      0.044,
+      0.088
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.012,
+     "ci95": [
+      0.004,
+      0.022
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.026,
+     "ci95": [
+      0.012,
+      0.042
+     ]
+    },
+    "abstained": {
+     "mean": 0.028,
+     "ci95": [
+      0.014,
+      0.042
+     ]
+    },
+    "unsupported": {
+     "mean": 0.486,
+     "ci95": [
+      0.444,
+      0.5321
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   }
+  },
+  "E2": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.546,
+     "ci95": [
+      0.502,
+      0.592
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.666,
+     "ci95": [
+      0.626,
+      0.708
+     ]
+    },
+    "abstained": {
+     "mean": 0.032,
+     "ci95": [
+      0.018,
+      0.05
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.302,
+     "ci95": [
+      0.26,
+      0.342
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.352,
+     "ci95": [
+      0.312,
+      0.394
+     ]
+    },
+    "abstained": {
+     "mean": 0.192,
+     "ci95": [
+      0.156,
+      0.228
+     ]
+    },
+    "unsupported": {
+     "mean": 0.018,
+     "ci95": [
+      0.008,
+      0.032
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.544,
+     "ci95": [
+      0.5,
+      0.588
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.628,
+     "ci95": [
+      0.59,
+      0.668
+     ]
+    },
+    "abstained": {
+     "mean": 0.04,
+     "ci95": [
+      0.024,
+      0.056
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.552,
+     "ci95": [
+      0.508,
+      0.596
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.658,
+     "ci95": [
+      0.616,
+      0.7
+     ]
+    },
+    "abstained": {
+     "mean": 0.038,
+     "ci95": [
+      0.022,
+      0.056
+     ]
+    },
+    "unsupported": {
+     "mean": 0.018,
+     "ci95": [
+      0.008,
+      0.03
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   }
+  },
+  "E4": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.54,
+     "ci95": [
+      0.492,
+      0.584
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.662,
+     "ci95": [
+      0.622,
+      0.704
+     ]
+    },
+    "abstained": {
+     "mean": 0.022,
+     "ci95": [
+      0.01,
+      0.036
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.382,
+     "ci95": [
+      0.338,
+      0.424
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.446,
+     "ci95": [
+      0.4,
+      0.49
+     ]
+    },
+    "abstained": {
+     "mean": 0.042,
+     "ci95": [
+      0.026,
+      0.06
+     ]
+    },
+    "unsupported": {
+     "mean": 0.02,
+     "ci95": [
+      0.01,
+      0.034
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.55,
+     "ci95": [
+      0.506,
+      0.592
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.636,
+     "ci95": [
+      0.596,
+      0.678
+     ]
+    },
+    "abstained": {
+     "mean": 0.026,
+     "ci95": [
+      0.014,
+      0.04
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.584,
+     "ci95": [
+      0.542,
+      0.63
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.642,
+     "ci95": [
+      0.598,
+      0.686
+     ]
+    },
+    "abstained": {
+     "mean": 0.034,
+     "ci95": [
+      0.02,
+      0.05
+     ]
+    },
+    "unsupported": {
+     "mean": 0.022,
+     "ci95": [
+      0.01,
+      0.036
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   }
+  },
+  "E5": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.618,
+     "ci95": [
+      0.574,
+      0.664
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.71,
+     "ci95": [
+      0.672,
+      0.75
+     ]
+    },
+    "abstained": {
+     "mean": 0.024,
+     "ci95": [
+      0.012,
+      0.038
+     ]
+    },
+    "unsupported": {
+     "mean": 0.002,
+     "ci95": [
+      0.0,
+      0.006
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.344,
+     "ci95": [
+      0.3019,
+      0.388
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.398,
+     "ci95": [
+      0.356,
+      0.44
+     ]
+    },
+    "abstained": {
+     "mean": 0.156,
+     "ci95": [
+      0.126,
+      0.188
+     ]
+    },
+    "unsupported": {
+     "mean": 0.006,
+     "ci95": [
+      0.0,
+      0.014
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.59,
+     "ci95": [
+      0.548,
+      0.636
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.662,
+     "ci95": [
+      0.624,
+      0.702
+     ]
+    },
+    "abstained": {
+     "mean": 0.04,
+     "ci95": [
+      0.026,
+      0.056
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.568,
+     "ci95": [
+      0.524,
+      0.61
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.682,
+     "ci95": [
+      0.64,
+      0.722
+     ]
+    },
+    "abstained": {
+     "mean": 0.034,
+     "ci95": [
+      0.02,
+      0.05
+     ]
+    },
+    "unsupported": {
+     "mean": 0.02,
+     "ci95": [
+      0.008,
+      0.034
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   }
+  },
+  "E6": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.612,
+     "ci95": [
+      0.5699,
+      0.6561
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.706,
+     "ci95": [
+      0.668,
+      0.746
+     ]
+    },
+    "abstained": {
+     "mean": 0.022,
+     "ci95": [
+      0.01,
+      0.036
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.402,
+     "ci95": [
+      0.358,
+      0.444
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.464,
+     "ci95": [
+      0.422,
+      0.504
+     ]
+    },
+    "abstained": {
+     "mean": 0.042,
+     "ci95": [
+      0.026,
+      0.06
+     ]
+    },
+    "unsupported": {
+     "mean": 0.006,
+     "ci95": [
+      0.0,
+      0.014
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.59,
+     "ci95": [
+      0.55,
+      0.632
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.67,
+     "ci95": [
+      0.628,
+      0.712
+     ]
+    },
+    "abstained": {
+     "mean": 0.028,
+     "ci95": [
+      0.014,
+      0.042
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.626,
+     "ci95": [
+      0.584,
+      0.67
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.694,
+     "ci95": [
+      0.652,
+      0.734
+     ]
+    },
+    "abstained": {
+     "mean": 0.032,
+     "ci95": [
+      0.018,
+      0.046
+     ]
+    },
+    "unsupported": {
+     "mean": 0.024,
+     "ci95": [
+      0.012,
+      0.04
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   }
+  },
+  "E4L": {
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.582,
+     "ci95": [
+      0.54,
+      0.626
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.644,
+     "ci95": [
+      0.6,
+      0.688
+     ]
+    },
+    "abstained": {
+     "mean": 0.034,
+     "ci95": [
+      0.02,
+      0.05
+     ]
+    },
+    "unsupported": {
+     "mean": 0.022,
+     "ci95": [
+      0.01,
+      0.036
+     ]
+    },
+    "n": 500,
+    "n_missing": 0
+   }
+  },
+  "ours": {
+   "full": {
+    "correct": {
+     "mean": 0.966,
+     "ci95": [
+      0.95,
+      0.98
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500
+   },
+   "no_interaction": {
+    "correct": {
+     "mean": 0.966,
+     "ci95": [
+      0.95,
+      0.98
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 500
+   }
+  }
+ },
+ "name_free": {
+  "E1": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.0206,
+     "ci95": [
+      0.0082,
+      0.033
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.0186,
+     "ci95": [
+      0.0082,
+      0.0309
+     ]
+    },
+    "abstained": {
+     "mean": 0.2825,
+     "ci95": [
+      0.2412,
+      0.3237
+     ]
+    },
+    "unsupported": {
+     "mean": 0.5381,
+     "ci95": [
+      0.4907,
+      0.5814
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.008403361344537815,
+    "correct:name_mentioned": 0.032388663967611336
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.0103,
+     "ci95": [
+      0.0021,
+      0.0206
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.0062,
+     "ci95": [
+      0.0,
+      0.0144
+     ]
+    },
+    "abstained": {
+     "mean": 0.0969,
+     "ci95": [
+      0.0722,
+      0.1237
+     ]
+    },
+    "unsupported": {
+     "mean": 0.3608,
+     "ci95": [
+      0.3196,
+      0.4041
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.0,
+    "correct:name_mentioned": 0.020242914979757085
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.0165,
+     "ci95": [
+      0.0062,
+      0.0289
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.0186,
+     "ci95": [
+      0.0082,
+      0.0309
+     ]
+    },
+    "abstained": {
+     "mean": 0.1732,
+     "ci95": [
+      0.1381,
+      0.2062
+     ]
+    },
+    "unsupported": {
+     "mean": 0.2186,
+     "ci95": [
+      0.1814,
+      0.2577
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.008403361344537815,
+    "correct:name_mentioned": 0.024291497975708502
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.0247,
+     "ci95": [
+      0.0103,
+      0.0392
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.0268,
+     "ci95": [
+      0.0124,
+      0.0433
+     ]
+    },
+    "abstained": {
+     "mean": 0.0392,
+     "ci95": [
+      0.0227,
+      0.0557
+     ]
+    },
+    "unsupported": {
+     "mean": 0.6619,
+     "ci95": [
+      0.6206,
+      0.7031
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.012605042016806723,
+    "correct:name_mentioned": 0.03643724696356275
+   }
+  },
+  "E2": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.3113,
+     "ci95": [
+      0.2701,
+      0.3526
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.4474,
+     "ci95": [
+      0.4041,
+      0.4887
+     ]
+    },
+    "abstained": {
+     "mean": 0.1794,
+     "ci95": [
+      0.1485,
+      0.2124
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0062,
+     "ci95": [
+      0.0,
+      0.0144
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.24369747899159663,
+    "correct:name_mentioned": 0.3765182186234818
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.1134,
+     "ci95": [
+      0.0866,
+      0.1403
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.1052,
+     "ci95": [
+      0.0784,
+      0.132
+     ]
+    },
+    "abstained": {
+     "mean": 0.2536,
+     "ci95": [
+      0.2144,
+      0.2928
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0557,
+     "ci95": [
+      0.0351,
+      0.0763
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.08403361344537816,
+    "correct:name_mentioned": 0.1417004048582996
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.268,
+     "ci95": [
+      0.2289,
+      0.3072
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.3711,
+     "ci95": [
+      0.3299,
+      0.4124
+     ]
+    },
+    "abstained": {
+     "mean": 0.3093,
+     "ci95": [
+      0.2721,
+      0.3505
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0165,
+     "ci95": [
+      0.0062,
+      0.0289
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.18067226890756302,
+    "correct:name_mentioned": 0.3522267206477733
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.2742,
+     "ci95": [
+      0.233,
+      0.3113
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.3608,
+     "ci95": [
+      0.3175,
+      0.4021
+     ]
+    },
+    "abstained": {
+     "mean": 0.3072,
+     "ci95": [
+      0.268,
+      0.3505
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0474,
+     "ci95": [
+      0.0309,
+      0.068
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.2184873949579832,
+    "correct:name_mentioned": 0.32793522267206476
+   }
+  },
+  "E4": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.3938,
+     "ci95": [
+      0.3526,
+      0.4392
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.5794,
+     "ci95": [
+      0.532,
+      0.6247
+     ]
+    },
+    "abstained": {
+     "mean": 0.1155,
+     "ci95": [
+      0.0887,
+      0.1443
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0021,
+     "ci95": [
+      0.0,
+      0.0062
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.3949579831932773,
+    "correct:name_mentioned": 0.39271255060728744
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.2536,
+     "ci95": [
+      0.2144,
+      0.2928
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.2619,
+     "ci95": [
+      0.2247,
+      0.301
+     ]
+    },
+    "abstained": {
+     "mean": 0.1691,
+     "ci95": [
+      0.134,
+      0.2041
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0928,
+     "ci95": [
+      0.0701,
+      0.1196
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.23109243697478993,
+    "correct:name_mentioned": 0.27530364372469635
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.3918,
+     "ci95": [
+      0.3485,
+      0.4371
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.501,
+     "ci95": [
+      0.4577,
+      0.5485
+     ]
+    },
+    "abstained": {
+     "mean": 0.2536,
+     "ci95": [
+      0.2164,
+      0.2928
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0124,
+     "ci95": [
+      0.0041,
+      0.0247
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.3487394957983193,
+    "correct:name_mentioned": 0.4331983805668016
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.4206,
+     "ci95": [
+      0.3773,
+      0.466
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.5052,
+     "ci95": [
+      0.4597,
+      0.5526
+     ]
+    },
+    "abstained": {
+     "mean": 0.2515,
+     "ci95": [
+      0.2144,
+      0.2907
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0577,
+     "ci95": [
+      0.0371,
+      0.0784
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.40336134453781514,
+    "correct:name_mentioned": 0.43724696356275305
+   }
+  },
+  "E5": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.3093,
+     "ci95": [
+      0.266,
+      0.3485
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.4557,
+     "ci95": [
+      0.4103,
+      0.499
+     ]
+    },
+    "abstained": {
+     "mean": 0.1711,
+     "ci95": [
+      0.1402,
+      0.2041
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0041,
+     "ci95": [
+      0.0,
+      0.0103
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.24369747899159663,
+    "correct:name_mentioned": 0.3724696356275304
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.1258,
+     "ci95": [
+      0.0969,
+      0.1567
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.1216,
+     "ci95": [
+      0.0928,
+      0.1505
+     ]
+    },
+    "abstained": {
+     "mean": 0.2412,
+     "ci95": [
+      0.2062,
+      0.2804
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0515,
+     "ci95": [
+      0.033,
+      0.0722
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.08823529411764706,
+    "correct:name_mentioned": 0.16194331983805668
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.2845,
+     "ci95": [
+      0.2453,
+      0.3216
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.3773,
+     "ci95": [
+      0.3299,
+      0.4165
+     ]
+    },
+    "abstained": {
+     "mean": 0.3485,
+     "ci95": [
+      0.3072,
+      0.3918
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0124,
+     "ci95": [
+      0.0041,
+      0.0227
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.21008403361344538,
+    "correct:name_mentioned": 0.3562753036437247
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.3072,
+     "ci95": [
+      0.266,
+      0.3485
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.3979,
+     "ci95": [
+      0.3546,
+      0.4412
+     ]
+    },
+    "abstained": {
+     "mean": 0.2845,
+     "ci95": [
+      0.2474,
+      0.3258
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0454,
+     "ci95": [
+      0.0268,
+      0.0639
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.25210084033613445,
+    "correct:name_mentioned": 0.3603238866396761
+   }
+  },
+  "E6": {
+   "google/gemma-3-12b-it": {
+    "correct": {
+     "mean": 0.4557,
+     "ci95": [
+      0.4103,
+      0.5031
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.6433,
+     "ci95": [
+      0.5979,
+      0.6866
+     ]
+    },
+    "abstained": {
+     "mean": 0.1093,
+     "ci95": [
+      0.0825,
+      0.1382
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0041,
+     "ci95": [
+      0.0,
+      0.0103
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.4579831932773109,
+    "correct:name_mentioned": 0.4534412955465587
+   },
+   "meta-llama/llama-3.1-8b-instruct": {
+    "correct": {
+     "mean": 0.2557,
+     "ci95": [
+      0.2186,
+      0.2948
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.2536,
+     "ci95": [
+      0.2164,
+      0.2948
+     ]
+    },
+    "abstained": {
+     "mean": 0.134,
+     "ci95": [
+      0.1052,
+      0.167
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0763,
+     "ci95": [
+      0.0536,
+      0.101
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.24369747899159663,
+    "correct:name_mentioned": 0.26720647773279355
+   },
+   "openai/gpt-6-luna": {
+    "correct": {
+     "mean": 0.433,
+     "ci95": [
+      0.3917,
+      0.4763
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.5258,
+     "ci95": [
+      0.4824,
+      0.5711
+     ]
+    },
+    "abstained": {
+     "mean": 0.2784,
+     "ci95": [
+      0.2392,
+      0.3175
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0124,
+     "ci95": [
+      0.0041,
+      0.0247
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.3949579831932773,
+    "correct:name_mentioned": 0.46963562753036436
+   },
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.4639,
+     "ci95": [
+      0.4186,
+      0.5072
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.5278,
+     "ci95": [
+      0.4824,
+      0.5711
+     ]
+    },
+    "abstained": {
+     "mean": 0.2371,
+     "ci95": [
+      0.2021,
+      0.2742
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0371,
+     "ci95": [
+      0.0227,
+      0.0536
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.47058823529411764,
+    "correct:name_mentioned": 0.4574898785425101
+   }
+  },
+  "E4L": {
+   "qwen/qwen3.5-9b": {
+    "correct": {
+     "mean": 0.433,
+     "ci95": [
+      0.3856,
+      0.4784
+     ]
+    },
+    "recall>=0.8": {
+     "mean": 0.5402,
+     "ci95": [
+      0.4907,
+      0.5856
+     ]
+    },
+    "abstained": {
+     "mean": 0.2515,
+     "ci95": [
+      0.2144,
+      0.2887
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0536,
+     "ci95": [
+      0.0351,
+      0.0742
+     ]
+    },
+    "n": 485,
+    "n_missing": 0,
+    "correct:name_free": 0.42016806722689076,
+    "correct:name_mentioned": 0.44534412955465585
+   }
+  },
+  "ours": {
+   "full": {
+    "correct": {
+     "mean": 0.6866,
+     "ci95": [
+      0.6412,
+      0.7237
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 485,
+    "correct:name_free": 0.6050420168067226,
+    "correct:name_mentioned": 0.7651821862348178
+   },
+   "no_interaction": {
+    "correct": {
+     "mean": 0.5938,
+     "ci95": [
+      0.5526,
+      0.6351
+     ]
+    },
+    "unsupported": {
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "n": 485,
+    "correct:name_free": 0.4957983193277311,
+    "correct:name_mentioned": 0.6882591093117408
+   }
+  }
+ }
+}

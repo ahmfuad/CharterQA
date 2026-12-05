@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-05",
+ "models": {
+  "qwen/qwen3.5-9b": {
+   "E6": {
+    "n": 985,
+    "served_by": [
+     "qwen/qwen3.5-9b@Darkbloom",
+     "qwen/qwen3.5-9b@DeepInfra",
+     "qwen/qwen3.5-9b@Parasail",
+     "qwen/qwen3.5-9b@PrimeIntellect",
+     "qwen/qwen3.5-9b@Together"
+    ]
+   }
+  },
+  "google/gemma-3-12b-it": {
+   "E6": {
+    "n": 985,
+    "served_by": [
+     "google/gemma-3-12b-it@DeepInfra",
+     "google/gemma-3-12b-it@NextBit"
+    ]
+   }
+  },
+  "meta-llama/llama-3.1-8b-instruct": {
+   "E6": {
+    "n": 985,
+    "served_by": [
+     "meta-llama/llama-3.1-8b-instruct@Groq"
+    ]
+   }
+  }
+ },
+ "budget_usd": 3.0,
+ "spent_usd_this_run": 0.1589
+}

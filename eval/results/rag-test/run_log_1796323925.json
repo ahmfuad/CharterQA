@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-04",
+ "models": {
+  "qwen/qwen3.5-9b": {
+   "E1": {
+    "n": 985,
+    "served_by": [
+     "qwen/qwen3.5-9b@Parasail",
+     "qwen/qwen3.5-9b@PrimeIntellect",
+     "qwen/qwen3.5-9b@SiliconFlow",
+     "qwen/qwen3.5-9b@Together"
+    ]
+   },
+   "E2": {
+    "n": 985,
+    "served_by": [
+     "qwen/qwen3.5-9b@Darkbloom",
+     "qwen/qwen3.5-9b@DeepInfra",
+     "qwen/qwen3.5-9b@Parasail",
+     "qwen/qwen3.5-9b@PrimeIntellect",
+     "qwen/qwen3.5-9b@SiliconFlow",
+     "qwen/qwen3.5-9b@Together"
+    ]
+   },
+   "E4": {
+    "n": 985,
+    "served_by": [
+     "qwen/qwen3.5-9b@Darkbloom",
+     "qwen/qwen3.5-9b@DeepInfra",
+     "qwen/qwen3.5-9b@PrimeIntellect",
+     "qwen/qwen3.5-9b@SiliconFlow"
+    ]
+   },
+   "E5": {
+    "n": 985,
+    "served_by": [
+     "qwen/qwen3.5-9b@Darkbloom",
+     "qwen/qwen3.5-9b@DeepInfra",
+     "qwen/qwen3.5-9b@Parasail",
+     "qwen/qwen3.5-9b@PrimeIntellect",
+     "qwen/qwen3.5-9b@SiliconFlow"
+    ]
+   }
+  }
+ },
+ "budget_usd": 8.0,
+ "spent_usd_this_run": 0.3351
+}

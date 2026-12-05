@@ -1,0 +1,54 @@
+{
+ "state": "noextra",
+ "n": 50,
+ "covered": 47,
+ "uncovered": 3,
+ "outcomes_all": {
+  "correct": 32,
+  "no_gold_option": 7,
+  "wrong_service": 1,
+  "right_service_other_field": 7,
+  "abstain": 3
+ },
+ "outcomes_covered": {
+  "correct": 32,
+  "no_gold_option": 4,
+  "wrong_service": 1,
+  "right_service_other_field": 7,
+  "abstain": 3
+ },
+ "outcomes_uncovered": {
+  "no_gold_option": 3
+ },
+ "correct_covered": 32,
+ "correct_or_asked_location_covered": 32,
+ "uncovered_abstained": 0,
+ "field_covered": 46,
+ "correct_field_covered": 32,
+ "correct_overall": 32,
+ "by_kind": {
+  "names_service": {
+   "n": 25,
+   "correct": 19
+  },
+  "situation_only": {
+   "n": 25,
+   "correct": 13
+  }
+ },
+ "by_script_group": {
+  "bangla": {
+   "n": 26,
+   "correct": 14
+  },
+  "banglish": {
+   "n": 12,
+   "correct": 7
+  },
+  "english": {
+   "n": 12,
+   "correct": 11
+  }
+ },
+ "added_charters": false
+}

@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-04",
+ "models": {
+  "openai/gpt-6-luna": {
+   "E5": {
+    "n": 158,
+    "served_by": [
+     "openai/gpt-6-luna@Amazon Bedrock",
+     "openai/gpt-6-luna@Google",
+     "openai/gpt-6-luna@OpenAI"
+    ]
+   }
+  }
+ },
+ "budget_usd": 3.0,
+ "spent_usd_this_run": 0.0245
+}
