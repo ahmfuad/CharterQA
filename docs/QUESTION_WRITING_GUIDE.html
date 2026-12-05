@@ -1,0 +1,247 @@
+<title>CharterQA Question Writing Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<style>
+/* Layout: a single reading column with a sticky contents rail on wide screens; tables scroll on their own */
+:root{
+  --paper:#fbfaf7; --ink:#1d2622; --muted:#5b6862; --line:#dcdfd8; --accent:#1f6b52; --accent-soft:#e3efe9;
+  --warn:#8a4b12; --warn-soft:#f7ecdf; --bad:#9b2c2c; --bad-soft:#f6e3e1; --card:#ffffff;
+  --body:"Hind Siliguri","Noto Sans Bengali","Segoe UI",system-ui,sans-serif;
+  --display:"Source Serif 4",Georgia,"Noto Serif Bengali",serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#141a17; --ink:#e6ece8; --muted:#9fb0a7; --line:#2d3832; --accent:#7cc9a8; --accent-soft:#1d3329;
+  --warn:#e3b07a; --warn-soft:#33281b; --bad:#ef9a93; --bad-soft:#3a2221; --card:#1a221e; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#141a17; --ink:#e6ece8; --muted:#9fb0a7; --line:#2d3832; --accent:#7cc9a8; --accent-soft:#1d3329;
+  --warn:#e3b07a; --warn-soft:#33281b; --bad:#ef9a93; --bad-soft:#3a2221; --card:#1a221e; color-scheme:dark;}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16.5px/1.65 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto;padding-block:40px 80px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px}
+nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;font-size:14px}
+nav b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+nav a{display:block;color:var(--muted);text-decoration:none;padding:3px 0}
+nav a:hover,nav a:focus-visible{color:var(--accent)}
+main{min-width:0;max-width:760px}
+header .kicker{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:var(--display);font-size:clamp(30px,4vw,42px);line-height:1.15;margin:6px 0 12px;text-wrap:balance}
+.lede{font-size:18px;color:var(--muted);margin:0 0 8px}
+.meta{font-size:13.5px;color:var(--muted)}
+h2{font-family:var(--display);font-size:24px;margin:48px 0 10px;padding-top:14px;border-top:1px solid var(--line);text-wrap:balance}
+h3{font-size:17px;margin:24px 0 6px}
+p,li{max-width:68ch}
+ul,ol{padding-left:1.3em}
+li{margin:4px 0}
+.bn{font-family:var(--body)}
+.note{background:var(--accent-soft);border-radius:8px;padding:14px 16px;margin:16px 0}
+.note.warn{background:var(--warn-soft)}
+.note b{color:var(--ink)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0}
+.rule{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--card)}
+.rule h4{margin:0 0 4px;font-size:15px}
+.rule p{margin:0;font-size:15px;color:var(--muted)}
+.scroll{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:640px;background:var(--card)}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--paper)}
+tr:last-child td{border-bottom:0}
+.chip{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin:1px 2px 1px 0;white-space:nowrap}
+.ex{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:10px 0 18px;align-items:baseline}
+.tag{font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;white-space:nowrap}
+.good{background:var(--accent-soft);color:var(--accent)}
+.badt{background:var(--bad-soft);color:var(--bad)}
+.why{grid-column:2;font-size:14px;color:var(--muted);margin-top:-4px}
+code{font-size:13.5px;background:var(--accent-soft);padding:1px 5px;border-radius:4px}
+.fill{border:1px dashed var(--warn);border-radius:8px;padding:12px 16px;background:var(--warn-soft)}
+.fill dt{font-weight:600}
+.fill dd{margin:0 0 8px}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:36px;margin:10px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--paper);font-size:13px;font-weight:700;display:grid;place-items:center}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:860px){.wrap{grid-template-columns:1fr;gap:16px}nav{position:static;border-bottom:1px solid var(--line);padding-bottom:12px}nav a{display:inline-block;margin-right:14px}}
+</style>
+
+<div class="wrap">
+<nav aria-label="Contents">
+  <b>Contents</b>
+  <a href="#why">Why we need this</a>
+  <a href="#before">Before you start</a>
+  <a href="#services">Covered services</a>
+  <a href="#kinds">What to write</a>
+  <a href="#rules">Writing rules</a>
+  <a href="#examples">Examples</a>
+  <a href="#never">Never do this</a>
+  <a href="#submit">How to submit</a>
+  <a href="#check">Checker's job</a>
+  <a href="#organizers">For organizers</a>
+</nav>
+
+<main>
+<header>
+  <div class="kicker">CharterQA · Human-written test questions</div>
+  <h1>Question Writing Guide</h1>
+  <p class="lede">How to write questions about Bangladeshi government services the way real citizens ask them, for services our system covers.</p>
+  <p class="meta">For question writers and checkers. Read it fully once before writing. About 10 minutes.</p>
+</header>
+
+<h2 id="why">Why we need this</h2>
+<p>CharterQA answers questions about government services (fees, processing time, required documents, which office to go to) from official <span class="bn">সিটিজেন চার্টার</span>. Our current test questions were generated by a computer from the charters, so they sound too tidy and too close to the charter's own words. Real people ask differently. Your questions will be used to <b>test</b> the system, so they must sound like a real person typed them.</p>
+<div class="note"><b>The one rule behind everything:</b> write the question the way you would actually type it to a friend or a helpline, about a real-life situation. Do not try to help the system or to trick it.</div>
+
+<h2 id="before">Before you start</h2>
+<ol class="steps">
+  <li><b>Sign the consent form.</b> The organizers give you a short consent form. Your questions will be published in an open research dataset, without your name.</li>
+  <li><b>Get your writer ID</b> (for example <code>W07</code>). Use only this ID on every sheet. Never write your name, phone number, or NID on the sheet.</li>
+  <li><b>Do not use ChatGPT, Gemini, Copilot or any AI tool</b>, translation tool or spell-checker to write or polish questions. Machine-written text defeats the purpose of this study.</li>
+  <li><b>Do not open the charters or the CharterQA website while writing.</b> If you read the charter first, you will copy its formal words without noticing.</li>
+  <li><b>Do not reuse personal information.</b> You may imagine a situation ("my father died last month"), but do not put real names, addresses, or ID numbers in a question.</li>
+</ol>
+
+<h2 id="services">Covered services</h2>
+<p>Only write about the services below, and only ask about the facts listed for each one. We checked every service against the charters in our dataset. For the facts listed here, most offices' charters state an answer. Asking about anything else (for example the documents needed for a union-level birth registration) tests the charters, not the system, because most of those charters simply do not say.</p>
+<p>Facts: <span class="chip">ফি · fee</span> <span class="chip">সময় · how long</span> <span class="chip">কাগজপত্র · documents</span> <span class="chip">কোথায়/কার কাছে · where, whom to contact</span> <span class="chip">পদ্ধতি · how to apply</span></p>
+
+<div class="scroll">
+<table>
+<thead><tr><th>Service (everyday name)</th><th>Offered by</th><th>You may ask about</th></tr></thead>
+<tbody>
+<tr><td>জন্ম নিবন্ধন · birth registration</td><td>Union parishad / pourashava (about 220 offices)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>জন্ম নিবন্ধন সংশোধন · correcting a birth certificate</td><td>Union parishad / pourashava (about 70)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কাগজপত্র</span><span class="chip">কার কাছে</span></td></tr>
+<tr><td>মৃত্যু নিবন্ধন · death registration / certificate</td><td>Union parishad / pourashava (about 270)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>ওয়ারিশ সনদ · heirship (warish) certificate</td><td>Union parishad / pourashava (about 220)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>নাগরিকত্ব / চারিত্রিক সনদ · citizenship or character certificate</td><td>Union parishad / pourashava (about 220)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>আয়ের সনদ · income certificate</td><td>Union parishad (about 20)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কাগজপত্র</span><span class="chip">কার কাছে</span></td></tr>
+<tr><td>ট্রেড লাইসেন্স · trade licence (new or renewal)</td><td>Union parishad, pourashava, city corporation incl. Dhaka North (about 170)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>নামজারি / খারিজ · land mutation (after buying or inheriting)</td><td>Union / upazila land office (about 110)</td><td><span class="chip">সময়</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>ভূমি উন্নয়ন কর / খাজনা · land development tax</td><td>Union land office (about 170)</td><td><span class="chip">কোথায়</span><span class="chip">পদ্ধতি</span><span class="chip">সময়</span></td></tr>
+<tr><td>খতিয়ান / পর্চার নকল · copy of a khatian (record of rights)</td><td>Land office, district record room (about 70)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>জাতীয় পরিচয়পত্র সংশোধন · NID correction (name, date of birth, parents' names)</td><td>Election Commission</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কাগজপত্র</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>নতুন ভোটার নিবন্ধন · becoming a new voter</td><td>Election Commission</td><td><span class="chip">সময়</span><span class="chip">কাগজপত্র</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>ই-পাসপোর্ট · e-passport (new, re-issue, regular or express)</td><td>Department of Immigration and Passports</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কাগজপত্র</span></td></tr>
+<tr><td>ড্রাইভিং লাইসেন্স · driving licence</td><td>BRTA and some district offices</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কাগজপত্র</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>বয়স্ক ভাতা · old-age allowance</td><td>Union parishad (about 150)</td><td><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>বিধবা ভাতা · widow allowance</td><td>Union parishad (about 230)</td><td><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>প্রতিবন্ধী ভাতা · disability allowance</td><td>Union parishad (about 140)</td><td><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>পানির নতুন সংযোগ · new water connection (Dhaka)</td><td>Dhaka WASA, by zone (e.g. Mirpur, Uttara)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কাগজপত্র</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>বাড়ির নকশা অনুমোদন · building plan approval</td><td>Rajshahi Development Authority and some pourashavas (about 15)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কাগজপত্র</span><span class="chip">কার কাছে</span></td></tr>
+<tr><td>মাছ চাষ প্রশিক্ষণ / পরামর্শ · fish farming training or advice</td><td>Upazila fisheries office (about 55)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>সড়ক বাতি · broken street light</td><td>Pourashava / upazila (about 8)</td><td><span class="chip">সময়</span><span class="chip">কার কাছে</span><span class="chip">পদ্ধতি</span></td></tr>
+<tr><td>কম্পিউটার / আইসিটি প্রশিক্ষণ · computer (ICT) training</td><td>Upazila and national ICT offices (about 10)</td><td><span class="chip">ফি</span><span class="chip">সময়</span><span class="chip">কার কাছে</span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta">Office counts come from the CharterBase records (December 2026). "Offered by" says who provides the service, not where you must live.</p>
+
+<h2 id="kinds">What to write</h2>
+<p>The organizers give you <b>scenario cards</b>. Each card names one service from the table, one fact to ask about, and the writing style to use. Write <b>one question per card</b>.</p>
+
+<h3>Three kinds of question</h3>
+<div class="rules">
+  <div class="rule"><h4>Names the service</h4><p>You mention the service in your own words: "trade licence", "warish certificate", "passport".</p></div>
+  <div class="rule"><h4>Describes the situation only</h4><p>You describe what happened and what you need, without naming the service: "my grandfather died and we need to split his land".</p></div>
+  <div class="rule"><h4>Names a place</h4><p>Either kind, plus the place you live or the office: "Mirpur", "Uttara", "Rajshahi city", "our union parishad".</p></div>
+</div>
+<p>The card tells you which kind to write. When a card says "situation only", do not use the service's name or any word from it.</p>
+
+<h3>Four writing styles</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Style</th><th>What it means</th><th>Short example</th></tr></thead>
+<tbody>
+<tr><td>Casual Bangla</td><td>Everyday standard Bangla, as you would text a relative</td><td class="bn">ট্রেড লাইসেন্স নবায়ন করতে কত টাকা লাগে?</td></tr>
+<tr><td>Colloquial Bangla</td><td>Spoken or regional forms and spellings from your area</td><td class="bn">লাইসেনটা নতুন কইরা করতে কত টেকা লাগবো?</td></tr>
+<tr><td>Banglish</td><td>Bangla written in English letters, the way you type on a phone</td><td>license notun korte koto taka lage?</td></tr>
+<tr><td>English</td><td>Simple everyday English</td><td>How much does it cost to renew a trade licence?</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="rules">Writing rules</h2>
+<div class="rules">
+  <div class="rule"><h4>Start from a situation</h4><p>Picture a real person in a real situation, then write what they would type. Short context is welcome: "আম্মার বয়স ৬৮, ভাতার জন্য কই যাব?"</p></div>
+  <div class="rule"><h4>Ask for one thing</h4><p>Ask about the one fact on your card. Two facts at most ("কত টাকা আর কয়দিন লাগে?").</p></div>
+  <div class="rule"><h4>Use your own words</h4><p>Write the words you would use, not the office's words. "জমি নিজের নামে করা" is better than "নামজারি" if that is how you talk.</p></div>
+  <div class="rule"><h4>Keep natural mistakes</h4><p>If you normally type "koto din lagbe" or "লাগবো", keep it. Do not add typos on purpose either.</p></div>
+  <div class="rule"><h4>Vary your openings</h4><p>Do not start every question with "ভাই" or "আচ্ছা". Real people vary, and so should you.</p></div>
+  <div class="rule"><h4>One to three sentences</h4><p>Long stories hide the question. Most real questions are under 25 words.</p></div>
+</div>
+
+<h2 id="examples">Examples</h2>
+<p>These only show the idea. Do not copy their wording or situations; write your own.</p>
+
+<h3>Good</h3>
+<div class="ex">
+  <span class="tag good">Good</span><span class="bn">ছেলেটা গাড়ি চালানো শিখছে, লাইসেন্স করতে কী কী কাগজ জমা দিতে হয়?</span>
+  <span class="why">Situation, then one clear fact (documents). Names the service in everyday words.</span>
+  <span class="tag good">Good</span><span class="bn">আব্বার নামের খতিয়ানের একটা কপি তুলতে চাই, কয়দিন লাগবে?</span>
+  <span class="why">Natural wording, one fact (time).</span>
+  <span class="tag good">Good</span><span>amar ammu widow, maase kono vata pabe naki? kar kache jabo?</span>
+  <span class="why">Banglish as typed on a phone; asks where to go.</span>
+  <span class="tag good">Good</span><span>We moved to Uttara and need a water line for the new flat. How long does it take?</span>
+  <span class="why">Names a place, which tells the system the WASA zone.</span>
+</div>
+
+<h3>Not useful</h3>
+<div class="ex">
+  <span class="tag badt">Avoid</span><span class="bn">ড্রাইভিং লাইসেন্স প্রদানের ক্ষেত্রে প্রয়োজনীয় কাগজপত্রের তালিকা কী?</span>
+  <span class="why">Charter wording. No citizen writes "প্রদানের ক্ষেত্রে".</span>
+  <span class="tag badt">Avoid</span><span class="bn">খতিয়ানের কপি কত টাকা, কয়দিন, কোথায় যাব, কী কাগজ লাগে, অনলাইনে হয় কি?</span>
+  <span class="why">Five facts in one question.</span>
+  <span class="tag badt">Avoid</span><span class="bn">বিদেশে চাকরির ভিসার জন্য কোন এজেন্সি ভালো?</span>
+  <span class="why">Not a service in the table.</span>
+  <span class="tag badt">Avoid</span><span class="bn">আমার নাম রহিম, NID ১৯৯২…, আমার জন্ম তারিখ ভুল।</span>
+  <span class="why">Contains personal information.</span>
+</div>
+
+<h2 id="never">Never do this</h2>
+<ul>
+  <li>Use an AI tool, translator or grammar checker at any step.</li>
+  <li>Read the charter, the CharterQA site, or other writers' sheets before writing.</li>
+  <li>Write about a service that is not in the table, or ask about a fact that is not listed for it.</li>
+  <li>Write the same question twice with small changes. Each question must be a new situation.</li>
+  <li>Put any real person's name, phone number, NID or address in a question.</li>
+  <li>Test what the live system answers and then rewrite your question. Write it once, as you would ask it.</li>
+</ul>
+
+<h2 id="submit">How to submit</h2>
+<p>Use the sheet the organizers share (<code>T03_human_questions_COLLECTION.csv</code>). One row per question.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Column</th><th>Who fills it</th><th>What to put</th></tr></thead>
+<tbody>
+<tr><td><code>writer_id</code></td><td>Writer</td><td>Your ID, e.g. <code>W07</code></td></tr>
+<tr><td><code>consent_recorded</code></td><td>Organizer</td><td><code>y</code> once your consent form is on file</td></tr>
+<tr><td><code>scenario_id</code></td><td>Writer</td><td>The ID printed on the card</td></tr>
+<tr><td><code>register</code></td><td>Writer</td><td><code>casual</code>, <code>colloquial</code>, <code>banglish</code> or <code>english</code></td></tr>
+<tr><td><code>question_text</code></td><td>Writer</td><td>Your question, exactly as you wrote it</td></tr>
+<tr><td><code>checked_by</code></td><td>Checker</td><td>Checker's ID (never the writer)</td></tr>
+<tr><td><code>gold_service(checked)</code></td><td>Checker</td><td>The service from the table the question asks about</td></tr>
+<tr><td><code>tags</code></td><td>Checker</td><td><code>names_service</code> or <code>situation_only</code>; add <code>names_place</code> if a place is named</td></tr>
+<tr><td><code>notes</code></td><td>Anyone</td><td>Anything unclear</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="check">Checker's job</h2>
+<p>A second person checks every question. The checker never edits the wording.</p>
+<ol>
+  <li><b>Keep</b> it if it asks about one service from the table and one or two of that service's listed facts.</li>
+  <li><b>Reject</b> it (write the reason in <code>notes</code>) if it asks about something outside the table, contains personal information, copies charter wording, or repeats another question.</li>
+  <li><b>Check the kind:</b> a "situation only" question must not contain the service's name. If it does, tag it <code>names_service</code> instead; do not reject it.</li>
+  <li>Fill <code>gold_service(checked)</code> and <code>tags</code>. The answer itself (fee, time, documents) is looked up later by the research team from the charter, not by the checker.</li>
+</ol>
+
+<h2 id="organizers">For organizers</h2>
+<p>Fill these in before handing the guide out.</p>
+<dl class="fill">
+  <dt>Recruitment</dt><dd>How writers were found (for the paper's annotator statement).</dd>
+  <dt>Payment</dt><dd>Amount per question or per hour.</dd>
+  <dt>Quantity</dt><dd>Suggested: about 20 cards per writer and at least 20 writers, so that no single writer's style dominates. Spread cards evenly over the four styles and the three kinds; Banglish is the scarcest style in our current data.</dd>
+  <dt>Deadline and contact</dt><dd>Date and the person to ask.</dd>
+</dl>
+<p>Make scenario cards from the table: each card gives a service as a plain-language situation (not its official name), one fact from that service's list, a style, and a kind. Shuffle cards so each writer covers many services. Do not show writers this table's service names on "situation only" cards.</p>
+</main>
+</div>
