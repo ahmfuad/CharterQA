@@ -15,6 +15,7 @@ from ingest.build import from_doc
 from live.extra import EXTRA, ROOT
 
 SRC = "data/added_charters/2026-12-04/ecs.gov.bd"
+ADDED = "data/added_charters/2026-12-05/transcription.json"   # RDA (scan rows), DNCC, Shyamnagar sub-registry
 PDF = f"{SRC}/ec_citizen_charter_2026-07.pdf"
 URL = "https://asset.ecs.gov.bd/media/uploaded_files/notices/2026/07/3b504b25-6d15-4a22-8115-47b95f43da9a.pdf"
 HEADER = ["ক্র: নং", "সেবার নাম", "সেবা প্রদানের পদ্ধতি", "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান",
@@ -47,12 +48,20 @@ def main():
         if t is not None and i is not None and i < len(extras[t]):
             r["source_ref"]["extra_rows"] = extras[t][i]
         smap[r["id"]] = "ecs:" + hashlib.sha1((r.get("service_name") or r["id"]).encode()).hexdigest()[:12]
+    n_ecs = len(recs)
+    for d in json.loads((ROOT / ADDED).read_text(encoding="utf-8")):   # charters added 2026-12-05 (same extractor)
+        for r in from_doc({**d, "last_updated": d.get("version", ""), "text": ""}, "added_2026-12-05"):
+            r["is_current"] = True
+            r["source_ref"]["url"] = d.get("page_url") or d["source_url"]
+            recs.append(r)
+            smap[r["id"]] = d["host"].split(".")[0] + ":" + hashlib.sha1((r.get("service_name") or r["id"]).encode()).hexdigest()[:12]
     EXTRA.mkdir(parents=True, exist_ok=True)
     with open(EXTRA / "records.jsonl", "w", encoding="utf-8") as f:
         for r in recs:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     (EXTRA / "service_map.json").write_text(json.dumps(smap, ensure_ascii=False, indent=1))
-    print(f"{len(rows)} transcribed rows -> {len(recs)} records "
+    print(f"added 2026-12-05: {len(recs) - n_ecs} records")
+    print(f"{len(rows)} transcribed rows -> {n_ecs} records "
           f"({sum(r.get('kind') == 'service' for r in recs)} services) -> {EXTRA}")
 
 

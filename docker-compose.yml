@@ -13,6 +13,7 @@ services:
       - ./state/decisions.jsonl:/app/drift/decisions.jsonl
       - ./state/published.jsonl:/app/drift/published.jsonl
       - ./state/uploads:/app/uploads
+      - ./state/logs:/app/logs                          # question + feedback logs (no IP, no personal data)
     healthcheck:
       test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:7860/healthz')"]
       interval: 30s

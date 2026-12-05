@@ -1,0 +1,89 @@
+{
+ "_about": "Live-only place gazetteer: a place named in a question -> the offices that serve it. A record is at the place when its host matches `host` and (if given) its service name matches `name`. Sources per entry.",
+ "places": [
+  {
+   "names": [
+    "মিরপুর",
+    "mirpur",
+    "mirpure",
+    "মিরপুরে",
+    "mirpur e"
+   ],
+   "targets": [
+    {
+     "host": "dwasa",
+     "name": "জোন-(৪|১০)([^০-৯]|$)"
+    },
+    {
+     "host": "dncc"
+    }
+   ],
+   "source": "Dhaka WASA MODS zone offices: Zone 4 at Darussalam, Mirpur 1; Zone 10 at Mirpur Circle 10 (https://dsip.dwasa.org.bd/contact-2/, saved in data/added_charters/2026-12-05/dwasa.org.bd/dsip_contact.html); Mirpur is in Dhaka North City Corporation"
+  },
+  {
+   "names": [
+    "উত্তরা",
+    "uttara",
+    "uttaray",
+    "uttarai",
+    "uttora",
+    "uttoray",
+    "uttore",
+    "উত্তরায়"
+   ],
+   "targets": [
+    {
+     "host": "dwasa",
+     "name": "জোন-৯([^০-৯]|$)"
+    },
+    {
+     "host": "dncc"
+    }
+   ],
+   "source": "Dhaka WASA MODS Zone 9 office at Sector 3, Uttara (same page); Uttara is in Dhaka North City Corporation"
+  },
+  {
+   "names": [
+    "ঢাকা",
+    "ঢাকায়",
+    "dhaka",
+    "dhakay"
+   ],
+   "targets": [
+    {
+     "host": "dncc|dscc|dwasa|rajuk|desco|dpdc|dhaka"
+    }
+   ],
+   "source": "city-level service providers of Dhaka (city corporations, WASA, RAJUK, DESCO, DPDC) and Dhaka district offices"
+  },
+  {
+   "names": [
+    "চট্টগ্রাম",
+    "চট্টগ্রামে",
+    "chattogram",
+    "chittagong",
+    "ctg"
+   ],
+   "targets": [
+    {
+     "host": "chattogram|chittagong|ccc\\.gov|ctg"
+    }
+   ],
+   "source": "Chattogram district, city corporation and upazila portals"
+  },
+  {
+   "names": [
+    "রাজশাহী",
+    "রাজশাহীতে",
+    "rajshahi",
+    "rajshahite"
+   ],
+   "targets": [
+    {
+     "host": "rajshahi"
+    }
+   ],
+   "source": "Rajshahi Development Authority, city corporation, WASA and district/upazila portals"
+  }
+ ]
+}

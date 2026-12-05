@@ -24,7 +24,12 @@ paper *CharterQA: Answering Everyday Citizen Questions from Verified, Source-Lin
    LightGBM LambdaRank model ranks them. The system asks which office or service is meant when that is unclear.
    The answer copies the requested cells. An optional plain-language version is shown only if every number in it
    occurs in the record.
-3. **Maintenance: reviewed updates** (`drift/`, `ui/console.py`): an uploaded charter version is extracted with
+3. **When unsure: route to a service, then an office** (`live/services.py`, `live/services_catalog.json`): if the
+   ranker would decline or ask, or its answer came from a fallback, one LLM call maps the question to one of 25
+   everyday services (or none). The portal then answers only from that service's rows: the office the citizen named
+   or typed, a mapped area (`live/places.json`, e.g. Mirpur's Dhaka WASA zones), or it shows the likely offices and
+   lets the citizen pick before stating any fact.
+4. **Maintenance: reviewed updates** (`drift/`, `ui/console.py`): an uploaded charter version is extracted with
    the same pipeline and compared field by field with the stored records. Only approved and published changes
    reach live answers, and every decision is logged.
 
@@ -70,13 +75,18 @@ files were published by the government offices and are not redistributed here or
 source view shows the record's fields and its source URL. To get the highlighted view, download a charter from its
 `source_url` and place it at the path in the record's `source_ref.file`.
 
+## Logging
+
+The server logs each question with its decision and answer, and the "was this useful?" feedback, to `logs/`
+(`CCQA_LOG_DIR`), without IP addresses. The page tells users that questions are stored.
+
 ## Licensing
 
 | Component | License |
 |---|---|
 | **CharterQA application code and the trained models in this repository** | [Apache License 2.0](LICENSE) |
 | CharterBase (charter texts, service records, questions, annotations) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Qwen3.5-9B (rewrite, rephrase; called through an API, not included) | Apache 2.0 |
+| Qwen3.5-9B (rewrite, rephrase, checks) and Qwen3.5-35B-A3B (service routing, selection); called through an API, not included | Apache 2.0 |
 | BGE-M3 (dense retrieval; called through an API, not included) | MIT |
 | bge-reranker-v2-m3 (cross-encoder in the evaluated system; not included) | Apache 2.0 |
 | LightGBM (ranker and reader library; installed from PyPI) | MIT |

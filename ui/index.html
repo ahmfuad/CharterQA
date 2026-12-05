@@ -115,6 +115,7 @@ aside.src iframe{width:100%;height:100%;border:0}
   .proto{display:none}
 }
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#c3d2c8;border-radius:8px;border:2px solid var(--ground)}
+.fb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px;color:var(--muted,#56685e)}
 </style></head>
 <body>
 <div class="app">
@@ -148,24 +149,24 @@ aside.src iframe{width:100%;height:100%;border:0}
 const T={
  bn:{tagline:"সিটিজেন চার্টার থেকে উৎসসহ উত্তর",proto:"গবেষণা প্রোটোটাইপ",console:"অফিস কনসোল",send:"পাঠান",
   ph:"আপনার প্রশ্ন লিখুন: বাংলা, Banglish বা English",note:"উত্তর আসে সরকারি সিটিজেন চার্টারের রেকর্ড থেকে; প্রতিটি তথ্যের উৎস দেখুন। চার্টারই চূড়ান্ত।",
-  hello:"সরকারি সেবা নিয়ে প্রশ্ন করুন",intro:"ফি, কাগজপত্র, সময় বা কোন অফিসে যেতে হবে, যেভাবে খুশি জিজ্ঞাসা করুন। প্রতিটি উত্তর নেওয়া হয় অফিসের প্রকাশিত সিটিজেন চার্টার থেকে, আর মূল চার্টারে সেই ঘরটি দেখানো হয়।",
+  hello:"সরকারি সেবা নিয়ে প্রশ্ন করুন",intro:"ফি, কাগজপত্র, সময় বা কোন অফিসে যেতে হবে, যেভাবে খুশি জিজ্ঞাসা করুন। প্রতিটি উত্তর নেওয়া হয় অফিসের প্রকাশিত সিটিজেন চার্টার থেকে, আর মূল চার্টারে সেই ঘরটি দেখানো হয়। উত্তর উন্নত করতে প্রশ্নগুলো নাম-পরিচয় ছাড়া সংরক্ষণ করা হয়; ব্যক্তিগত তথ্য লিখবেন না।",
   try:"যেমন:",entry:"এন্ট্রি",src:"উৎস",plain:"সহজ ভাষায় · প্রতিটি সংখ্যা নিচের রেকর্ডের সঙ্গে মেলানো হয়েছে",updated:"হালনাগাদ",was:"আগে",approvedBy:"অনুমোদন",
   charterDate:"চার্টার হালনাগাদ",version:"সংস্করণ",notStated:"চার্টারে উল্লেখ নেই",slotQ:"এই সেবা কয়েকটি অফিসে আছে। কোন অফিস বা এলাকার কথা জানতে চান? নিচে থেকে বেছে নিন বা লিখুন।",
-  slotPh:"যেমন: মড্স জোন-৪, নাকোল ইউনিয়ন",ok:"পাঠান",svcQ:"আপনি কোন সেবার কথা জানতে চাইছেন?",
+  slotPh:"যেমন: মড্স জোন-৪, নাকোল ইউনিয়ন",ok:"পাঠান",unsureQ:"নিশ্চিত হতে পারছি না। নিচের কোনটি আপনার সেবা? কোনোটি না হলে প্রশ্নটি অন্যভাবে লিখুন।",svcQ:"আপনি কোন সেবার কথা জানতে চাইছেন?",
   abstain:"দুঃখিত, এই প্রশ্নের উত্তর আমাদের সিটিজেন চার্টার সংগ্রহে নেই। সরকারি কোনো সেবার নাম বা কাজ লিখে আবার চেষ্টা করুন।",
-  searching:"খুঁজছি",neterr:"সার্ভারে পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",retry:"আবার চেষ্টা",
+  searching:"খুঁজছি",neterr:"সার্ভারে পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",retry:"আবার চেষ্টা",fbQ:"উত্তরটি কি কাজে এসেছে?",fbYes:"হ্যাঁ",fbNo:"না, ভুল বা অসম্পূর্ণ",fbThanks:"ধন্যবাদ। ভুল উত্তরগুলো আমরা হাতে যাচাই করি।",
   trace:"কীভাবে খুঁজে পেলাম",ms:"মি.সে.",steps:{rewrite:"রূপান্তর",scope:"বিষয়",match:"মিল",intent:"চাওয়া তথ্য",decide:"সিদ্ধান্ত",slot:"অফিস",abbr:"সংক্ষেপ",check:"মিল যাচাই",select:"পুনঃবাছাই"},checkYes:"সেবাটি প্রশ্নের সঙ্গে মেলে",checkNo:"প্রশ্নের সঙ্গে মেলে না",
   noRewrite:"বাংলা লিপি: দরকার নেই",inScope:"সরকারি সেবা",outScope:"সরকারি সেবা নয়",dec:{answer:"উত্তর",clarify_office:"অফিস জিজ্ঞাসা",clarify_service:"সেবা জিজ্ঞাসা",abstain:"সংগ্রহে নেই"},
   close:"বন্ধ করুন",openOrig:"নতুন ট্যাবে খুলুন",sourceOf:"মূল চার্টার",
   ex:["জন্ম নিবন্ধন সংশোধন করতে কত দিন লাগে?","passport renew korte koto din lage?","Dhaka WASA te notun panir line nite koto taka lage?","How much is the fee for an urgent e-passport with 48 pages and 10 years validity?"]},
  en:{tagline:"Sourced answers from citizen charters",proto:"Research prototype",console:"Office console",send:"Send",
   ph:"Ask in Bangla, Banglish or English",note:"Answers come from published government citizen charters; every fact links to its source. The charter is authoritative.",
-  hello:"Ask about a government service",intro:"Fees, documents, processing time, which office to go to: ask the way you speak. Every answer is taken from the office's published citizen charter, and the exact cell is shown in the original.",
+  hello:"Ask about a government service",intro:"Fees, documents, processing time, which office to go to: ask the way you speak. Every answer is taken from the office's published citizen charter, and the exact cell is shown in the original. Questions are stored without personal details to improve answers; do not type personal information.",
   try:"Try:",entry:"Entry",src:"Source",plain:"In plain words · every number checked against the record below",updated:"Updated",was:"was",approvedBy:"approved by",
   charterDate:"Charter updated",version:"Version",notStated:"Not stated in the charter",slotQ:"This service is offered by several offices. Which office or area do you mean? Pick one or type it.",
-  slotPh:"e.g. MODS Zone-4, Nakol Union",ok:"Send",svcQ:"Which service do you mean?",
+  slotPh:"e.g. MODS Zone-4, Nakol Union",ok:"Send",unsureQ:"I am not sure. Is it one of these services? If none fits, please ask in other words.",svcQ:"Which service do you mean?",
   abstain:"Sorry, our citizen charters do not cover this question. Try naming the government service or what you need done.",
-  searching:"Searching",neterr:"Could not reach the server. Check your connection and try again.",retry:"Try again",
+  searching:"Searching",neterr:"Could not reach the server. Check your connection and try again.",retry:"Try again",fbQ:"Was this answer useful?",fbYes:"Yes",fbNo:"No, wrong or incomplete",fbThanks:"Thank you. We check wrong answers by hand.",
   trace:"How I found this",ms:"ms",steps:{rewrite:"Rewrite",scope:"Scope",match:"Match",intent:"Asks for",decide:"Decision",slot:"Office",abbr:"Abbreviation",check:"Match check",select:"Re-select"},checkYes:"service fits the question",checkNo:"does not fit the question",
   noRewrite:"Bangla script: not needed",inScope:"government service",outScope:"not a government service",dec:{answer:"answered",clarify_office:"ask office",clarify_service:"ask service",abstain:"not covered"},
   close:"Close",openOrig:"Open in a new tab",sourceOf:"Original charter",
@@ -217,11 +218,12 @@ function answer(tr){
  return `<article class="entry"><div class="entry-h"><span class="svc">${esc(a.service_name||"")}</span><span class="off">${esc(a.office||"")}</span><span class="entry-no">${esc(t("entry"))} ${esc(entryNo(a.record_id))}</span></div>
   ${rp?`<div class="plain"><p>${esc(rp)}</p><small>${esc(t("plain"))}</small></div>`:""}
   <ul class="facts">${facts}</ul>
+  ${tr.log_id?`<div class="fb" data-log="${esc(tr.log_id)}"><span>${esc(t("fbQ"))}</span><button class="btn ghost" data-fb="1">${esc(t("fbYes"))}</button><button class="btn ghost" data-fb="0">${esc(t("fbNo"))}</button></div>`:""}
   <div class="meta-line">${a.last_updated?`<span>${esc(t("charterDate"))}: ${esc(a.last_updated)}</span>`:""}${a.charter_version&&a.charter_version!=="original"?`<span>${esc(t("version"))}: ${esc(a.charter_version)}</span>`:""}</div></article>`}
 function clarify(tr,ti){
  const c=tr.steps.find(s=>s.name==="clarify"), chosen=turns[ti].chosen;
  const opts=c.options.map(o=>`<button class="chip" data-turn="${ti}" data-choice="${esc(o.record_id)}" aria-pressed="${chosen===o.record_id}" ${chosen?"disabled":""}>${esc(o.service_name||"")} · ${esc(o.office||"")}</button>`).join("");
- return `<div class="say"><h3>${esc(c.kind==="slot"?t("slotQ"):t("svcQ"))}</h3><div class="examples">${opts}</div>
+ return `<div class="say"><h3>${esc(c.kind==="slot"?t("slotQ"):(c.unsure?t("unsureQ"):t("svcQ")))}</h3><div class="examples">${opts}</div>
   ${c.open_slot&&!chosen?`<form class="slot" data-turn="${ti}"><input name="slot" placeholder="${esc(t("slotPh"))}" aria-label="${esc(t("slotPh"))}"><button class="btn">${esc(t("ok"))}</button></form>`:""}</div>`}
 function render(){
  const col=$("#col");
@@ -253,6 +255,9 @@ $("#col").addEventListener("click",e=>{
  const ex=e.target.closest("[data-ex]"); if(ex){ask(t("ex")[ex.dataset.ex]);return}
  const st=e.target.closest(".stamp"); if(st){openSrc(st.dataset.src,st.dataset.title,st.dataset.sub);return}
  const ch=e.target.closest("[data-choice]"); if(ch&&!ch.disabled){const u=turns[+ch.dataset.turn];u.chosen=ch.dataset.choice;ask(u.base,{choice:ch.dataset.choice},ch.textContent.trim());return}
+ const fb=e.target.closest("[data-fb]"); if(fb){const box=fb.closest(".fb");
+  fetch("/api/feedback",{method:"POST",headers:{"X-CharterQA":"1","Content-Type":"application/json"},body:JSON.stringify({log_id:box.dataset.log,helpful:fb.dataset.fb==="1"})}).catch(()=>{});
+  box.textContent=t("fbThanks");return}
  const rt=e.target.closest("[data-retry]"); if(rt){const u=turns.splice(+rt.dataset.retry,1)[0];ask(u.base,u.extra,u.q)}});
 $("#col").addEventListener("submit",e=>{const f=e.target.closest(".slot");if(!f)return;e.preventDefault();const v=f.slot.value.trim();if(!v)return;const u=turns[+f.dataset.turn];u.chosen="__typed";ask(u.base,{slot:v},v)});
 const q=$("#q");

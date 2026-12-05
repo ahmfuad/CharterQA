@@ -135,6 +135,33 @@ def healthz():
                     "keys": api.available() if MODE == "api" else None, "questions_today": _day["n"]})
 
 
+LOG_DIR = Path(os.environ.get("CCQA_LOG_DIR", ROOT / "logs"))   # question + feedback logs (no IP, no personal data)
+_LOG_LOCK = threading.Lock()
+
+
+def log_event(name, row):
+    """Append one JSON line; logging never breaks answering."""
+    try:
+        LOG_DIR.mkdir(parents=True, exist_ok=True)
+        with _LOG_LOCK, open(LOG_DIR / f"{name}.jsonl", "a", encoding="utf-8") as f:
+            f.write(json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), **row}, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
+@app.post("/api/feedback")
+def feedback():
+    ip = request.headers.get("X-Real-IP") or (request.headers.get("X-Forwarded-For") or request.remote_addr or "?").split(",")[0].strip()
+    if over_limit(ip):
+        return jsonify({"error": "rate limit"}), 429
+    j = request.get_json(silent=True) or {}
+    lid = str(j.get("log_id") or "")[:40]
+    if not lid or not isinstance(j.get("helpful"), bool):
+        return jsonify({"error": "log_id and helpful (true/false) are required"}), 400
+    log_event("feedback", {"log_id": lid, "helpful": j["helpful"], "note": str(j.get("note") or "")[:500]})
+    return jsonify({"ok": True})
+
+
 @app.get("/api/ask")
 def ask():
     q = request.args.get("q", "").strip()[:500]
@@ -146,6 +173,7 @@ def ask():
         return jsonify({"error": "অনেক বেশি প্রশ্ন — একটু পরে আবার চেষ্টা করুন। (rate limit)"}), 429
     t = PIPE.answer(q, user_choice=request.args.get("choice") or None, slot_value=request.args.get("slot") or None)
     t["mode"] = MODE
+    t["log_id"] = secrets.token_hex(8)
     lang = request.args.get("lang") if request.args.get("lang") in ("bn", "en") else None
     if t.get("answer"):
         console.apply_published(t["answer"])            # approved + published charter updates
@@ -156,6 +184,11 @@ def ask():
             st = FIELD_STATUS.get((t["answer"]["record_id"], f["used_field"]))
             if st:
                 f["change"] = st
+    a_ = t.get("answer") or {}
+    log_event("questions", {"log_id": t["log_id"], "q": q, "lang": lang, "choice": request.args.get("choice"),
+                            "slot": request.args.get("slot"), "decision": t["decision"],
+                            "record_id": t.get("final_record_id"), "service": a_.get("service_name"),
+                            "office": a_.get("office"), "latency_ms": t.get("latency_ms")})
     return jsonify(t)
 
 

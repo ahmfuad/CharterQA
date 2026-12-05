@@ -13,3 +13,5 @@ uploads/
 drift/published.jsonl
 __pycache__/
 *.pyc
+logs/
+eval/cache/

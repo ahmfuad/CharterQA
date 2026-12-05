@@ -81,7 +81,43 @@ def available():
 THINK = re.compile(r"<think>.*?</think>", re.S)
 
 
+# ------------------------------------------------------------------ optional disk cache (evaluation only)
+# CCQA_API_CACHE=<file.sqlite>: identical calls (temperature 0) are answered from disk, so re-running an evaluation
+# pays only for calls whose input changed. Never set on the live server.
+_CACHE_PATH = os.environ.get("CCQA_API_CACHE")
+_CACHE_LOCK = threading.Lock()
+_DB = None
+
+
+def _cache(kind, key, compute):
+    global _DB
+    if not _CACHE_PATH:
+        return compute()
+    import hashlib
+    import json as _j
+    import sqlite3
+    h = hashlib.sha256(f"{kind}\x00{key}".encode()).hexdigest()
+    with _CACHE_LOCK:
+        if _DB is None:
+            _DB = sqlite3.connect(_CACHE_PATH, check_same_thread=False)
+            _DB.execute("CREATE TABLE IF NOT EXISTS c (h TEXT PRIMARY KEY, v TEXT)")
+        row = _DB.execute("SELECT v FROM c WHERE h=?", (h,)).fetchone()
+    if row:
+        return _j.loads(row[0])
+    v = compute()
+    with _CACHE_LOCK:
+        _DB.execute("INSERT OR REPLACE INTO c VALUES (?, ?)", (h, _j.dumps(v)))
+        _DB.commit()
+    return v
+
+
 def chat(messages, max_tokens=200, model=None):
+    import json as _j
+    return _cache("chat", _j.dumps([messages, max_tokens, model or LLM, LLM_PROVIDER], ensure_ascii=False),
+                  lambda: _chat(messages, max_tokens, model))
+
+
+def _chat(messages, max_tokens=200, model=None):
     p = {"model": model or LLM, "messages": messages, "temperature": 0, "max_tokens": max_tokens}
     if LLM_PROVIDER == "siliconflow":
         j = _post("llm", f"{SF_BASE}/chat/completions", "SILICONFLOW_API_KEY", {**p, "enable_thinking": False})
@@ -96,8 +132,10 @@ def chat(messages, max_tokens=200, model=None):
 # ------------------------------------------------------------------ embeddings
 @lru_cache(maxsize=4096)
 def _embed_one(text):
-    j = _post("embed", f"{OR_BASE}/embeddings", "OPENROUTER_API_KEY", {"model": EMBEDDER, "input": [text]})
-    v = np.asarray(j["data"][0]["embedding"], dtype=np.float32)
+    def compute():
+        j = _post("embed", f"{OR_BASE}/embeddings", "OPENROUTER_API_KEY", {"model": EMBEDDER, "input": [text]})
+        return j["data"][0]["embedding"]
+    v = np.asarray(_cache("embed", f"{EMBEDDER}\x00{text}", compute), dtype=np.float32)
     return v / max(np.linalg.norm(v), 1e-9)
 
 

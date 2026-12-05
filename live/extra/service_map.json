@@ -40,5 +40,9 @@
  "ecs.gov.bd@2026-07::t02r01": "ecs:f565c55d4dc9",
  "ecs.gov.bd@2026-07::t02r02": "ecs:861c7fee69d1",
  "ecs.gov.bd@2026-07::t03r00": "ecs:017a223223dd",
- "ecs.gov.bd@2026-07::t03r01": "ecs:39d2a9b76cd9"
+ "ecs.gov.bd@2026-07::t03r01": "ecs:39d2a9b76cd9",
+ "rdarajshahi.gov.bd@2024-12::t00r00": "rdarajshahi:ffff13433333",
+ "dncc.gov.bd@2025-07-17::t00r00": "dncc:c875ce38c93d",
+ "dncc.gov.bd@2025-07-17::t01r00": "dncc:7b3440b111c1",
+ "sr.shyamnagar.satkhira.gov.bd@2020-02-09::t00r00": "sr:be790bcfb288"
 }
