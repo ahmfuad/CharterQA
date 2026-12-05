@@ -1,0 +1,56 @@
+{
+ "_doc": "Every charter source the record store is built from. To add data: append a collection and run `python3 -m ingest.build`. Types: records_jsonl (already-flattened records, e.g. the original corpus or OCR output in the same schema), records_json_glob (OCR output files, one JSON list of records per file), html (one page), pdf_glob (PDFs with a usable Unicode/Bijoy text layer; one version per file), pdf_auto (all PDFs the text-layer audit marks usable, for offices without records).",
+ "collections": [
+  {
+   "name": "original_master",
+   "type": "records_jsonl",
+   "path": "external/kaggle/ccc-dataset/services_master.jsonl",
+   "source_map": "data/original_crawl/record_sources.jsonl",
+   "frozen": true,
+   "value_notes": [
+    {
+     "id_prefix": "epassport.gov.bd::fee_",
+     "unit": "টাকা (ভ্যাটসহ)",
+     "source": "data/original_crawl/data/epassport_charter.json -> fees.note = 'ই-পাসপোর্ট ফিস (ভ্যাটসহ), টাকায়'",
+     "_why": "variant fee table: the unit is stated once in the table caption, not in the cells"
+    }
+   ]
+  },
+  {
+   "name": "police_hq",
+   "type": "html",
+   "path": "data/added_charters/2026-11-07/police.gov.bd/citizen_charter.html",
+   "host": "police.gov.bd",
+   "office": "বাংলাদেশ পুলিশ, পুলিশ হেডকোয়ার্টার্স",
+   "source_url": "https://www.police.gov.bd/en/citizen_charter",
+   "version": "2026-11-07"
+  },
+  {
+   "name": "dhaka_wasa",
+   "type": "pdf_glob",
+   "glob": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_*.pdf",
+   "host": "dwasa.org.bd",
+   "office": "ঢাকা ওয়াসা",
+   "source_url": "https://dwasa.org.bd/pages/office-citizen-charters",
+   "version_regex": "(\\d{4}-\\d{2}-\\d{2})"
+  },
+  {
+   "name": "original_pdfs_usable",
+   "type": "pdf_auto",
+   "audit": "data/original_crawl/pdf_text_audit.csv",
+   "root": "data/original_crawl",
+   "classes": [
+    "unicode_ok",
+    "bijoy",
+    "bijoy_check"
+   ],
+   "only_hosts_without_records": true
+  },
+  {
+   "name": "ocr_outputs",
+   "type": "records_json_glob",
+   "glob": "data/ocr_outputs/*.json",
+   "_note": "Drop OCR results here (same record schema as services_master.jsonl / the original Gemini OCR pipeline)."
+  }
+ ]
+}

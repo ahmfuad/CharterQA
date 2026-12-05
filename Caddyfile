@@ -1,0 +1,5 @@
+# DOMAIN=charterqa.example.org -> HTTPS certificate from Let's Encrypt; unset -> plain HTTP on port 80 (by IP).
+{$DOMAIN::80} {
+	encode gzip
+	reverse_proxy app:7860
+}

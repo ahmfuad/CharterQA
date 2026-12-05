@@ -1,0 +1,15 @@
+# runtime data fetched by scripts/fetch_data.py
+records/records.jsonl
+records/canonical_services.jsonl
+records/service_map.json
+eval/kaggle_out/
+# original charter files (not redistributed)
+data/
+# secrets and runtime state
+.env
+*.env
+state/
+uploads/
+drift/published.jsonl
+__pycache__/
+*.pyc

@@ -1,0 +1,617 @@
+{
+ "stats": {
+  "equal": 771,
+  "text": 1,
+  "numeric": 8,
+  "services_old": 158,
+  "services_new": 158,
+  "aligned": 158,
+  "services_added": 0,
+  "services_removed": 0
+ },
+ "changes": [
+  {
+   "service_name": "তথ্য অধিকার আইন, ২০০৯ অনুযায়ী চাহিত তথ্য প্রদান",
+   "field": "procedure",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "প্রতিশ্রুত সেবা প্রত্যাশীগণের নিকট হতে লিখিত বা ইলেকট্রনিক মাধ্যমে বা ই-মেইলে সুনির্দিষ্ট তথ্য চেয়ে আবেদন প্রাপ্তির পর যাচিত তথ্য সংরক্ষিত থাকলে তা কাঙ্িক্ষত মাধ্যমে (ডাকযোগে বা ই-মেইলে) প্রদান করণ; তবে ইপ্সিত তথ্য অধীনস্থ দপ্তর/ সংস্থা/ প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/ সংস্থা/ প্রতিষ্ঠান হতে সংগ্রহপূর্বক প্রদান করণ।",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2024-03-31::t00r01",
+     "field": "procedure",
+     "labels": [
+      "সেবা প্রদান পদ্ধতি"
+     ]
+    }
+   },
+   "new": {
+    "value": "প্রতিশ্রুত সেবা প্রত্যাশীগণের নিকট হতে লিখিত বা ইলেকট্রনিক মাধ্যমে বা ই-মেইলে সুনির্দিষ্ট তথ্য চেয়ে আবেদন প্রাপ্তির পর যাচিত তথ্য সংরক্ষিত থাকলে তা কাঙ্িক্ষত মাধ্যমে (ডাকযোগে বা ই-মেইলে) প্রদান করণ; তবে ইপ্সিত তথ্য অধীনস্থ দপ্তর/ সংস্থা/ প্রতিষ্ঠান সংশ্লিষ্ট হলে সংশ্লিষ্ট দপ্তর/ সংস্থা/ প্রতিষ্ঠান হতে সংগ্রহপূর্বক প্রদান করণ।",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2024-06-22::t00r01",
+     "field": "procedure",
+     "labels": [
+      "সেবা প্রদান পদ্ধতি"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "অধীনস্থ দপ্তর/ সংস্থা/ প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/ সংস্থা/",
+     "new": "অধীনস্থ দপ্তর/ সংস্থা/ প্রতিষ্ঠান সংশ্লিষ্ট হলে সংশ্লিষ্ট দপ্তর/ সংস্থা/",
+     "old_changed": "সংশি­ষ্ট",
+     "new_changed": "সংশ্লিষ্ট"
+    },
+    {
+     "old": "সংস্থা/ প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/ সংস্থা/ প্রতিষ্ঠান হতে",
+     "new": "সংস্থা/ প্রতিষ্ঠান সংশ্লিষ্ট হলে সংশ্লিষ্ট দপ্তর/ সংস্থা/ প্রতিষ্ঠান হতে",
+     "old_changed": "সংশি­ষ্ট",
+     "new_changed": "সংশ্লিষ্ট"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_f5d475cef3fc",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পানির নতুন সংযোগ, মড্স জোন-১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 4,
+     "row": 1,
+     "page": 6,
+     "record_id": "dwasa.org.bd@2024-03-31::t04r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 4,
+     "row": 1,
+     "page": 6,
+     "record_id": "dwasa.org.bd@2024-06-22::t04r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e2fd10e9db5c",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পানি নতুন সংযোগ, মড্স জোন- ১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 9,
+     "row": 1,
+     "page": 11,
+     "record_id": "dwasa.org.bd@2024-03-31::t09r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 9,
+     "row": 1,
+     "page": 11,
+     "record_id": "dwasa.org.bd@2024-06-22::t09r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_9e5b9e8c996d",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পানি সংযোগ, মড্স জোন-১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 12,
+     "row": 4,
+     "page": 14,
+     "record_id": "dwasa.org.bd@2024-03-31::t12r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 12,
+     "row": 4,
+     "page": 14,
+     "record_id": "dwasa.org.bd@2024-06-22::t12r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_fc671e66b381",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পানির দ্বিতীয় সংযোগ, মড্স জোন-১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 16,
+     "row": 3,
+     "page": 18,
+     "record_id": "dwasa.org.bd@2024-03-31::t16r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 16,
+     "row": 3,
+     "page": 18,
+     "record_id": "dwasa.org.bd@2024-06-22::t16r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_500137536056",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পানি সংযোগ, মড্স জোন-১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 20,
+     "row": 1,
+     "page": 22,
+     "record_id": "dwasa.org.bd@2024-03-31::t20r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 20,
+     "row": 1,
+     "page": 22,
+     "record_id": "dwasa.org.bd@2024-06-22::t20r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_5892e0825d5d",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প/বাণিজ্যিক পানির দ্বিতীয় সংযোগ, মড্স জোন ১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০ ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 24,
+     "row": 2,
+     "page": 26,
+     "record_id": "dwasa.org.bd@2024-03-31::t24r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 24,
+     "row": 2,
+     "page": 26,
+     "record_id": "dwasa.org.bd@2024-06-22::t24r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০ ফোন: +৮৮০২৪৮০৩৫৯৩৮",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "খান নির্বাহী প্রকৌশলী, মড্স জোন-১০ ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫",
+     "old_changed": "জোন-১০",
+     "new_changed": "জোন-১০, ঢাকা ওয়াসা"
+    },
+    {
+     "old": "মড্স জোন-১০ ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "জোন-১০ ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_bd74892c7af3",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ব্যক্তি মালিকানাধীন গভীর নলকূপ স্থাপনের আবেদন পত্র, মড্স জোন ১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 27,
+     "row": 3,
+     "page": 29,
+     "record_id": "dwasa.org.bd@2024-03-31::t27r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 27,
+     "row": 3,
+     "page": 29,
+     "record_id": "dwasa.org.bd@2024-06-22::t27r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_884ee25a87c2",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-03-31",
+     "table": 30,
+     "row": 5,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2024-03-31::t30r05",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2024-06-22.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2024-06-22",
+     "table": 31,
+     "row": 1,
+     "page": 33,
+     "record_id": "dwasa.org.bd@2024-06-22::t31r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী, মড্স জোন-১০, ঢাকা ওয়াসা",
+     "new": "শফিক আহমেদ খান নির্বাহী প্রকৌশলী মড্স জোন-১০, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী,",
+     "new_changed": "প্রকৌশলী"
+    },
+    {
+     "old": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ঢাকা ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "",
+     "new_changed": "+৮৮০২৪৮০৩৭১৮১"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০১৮১৭-১৪৪৪৯৫ ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new": "ফোন: +৮৮০২৪৮০৩৫৯৩৮ +৮৮০২৪৮০৩৭১৮১ +৮৮০১৮১৭-১৪৪৪৯৫ +৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com",
+     "old_changed": "ফধিংধসড়ফং১০@মসধরষ.পড়স",
+     "new_changed": "+৮৮০১৭৮৫৬৪৫৪৬৪ dwasamods10@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_26bbe8d19de4",
+   "host": "dwasa.org.bd",
+   "from_version": "2024-03-31",
+   "to_version": "2024-06-22",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  }
+ ]
+}

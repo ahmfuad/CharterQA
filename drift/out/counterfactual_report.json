@@ -1,0 +1,43 @@
+{
+ "control": {
+  "n": 622,
+  "false_alarm_rate": 0.0
+ },
+ "cosmetic_digits": {
+  "n": 90,
+  "false_alarm_rate": 0.0
+ },
+ "cosmetic_space": {
+  "n": 164,
+  "false_alarm_rate": 0.0
+ },
+ "doc_added": {
+  "n": 132,
+  "recall": 1.0,
+  "spurious_other_field": 0
+ },
+ "doc_removed": {
+  "n": 51,
+  "recall": 1.0,
+  "spurious_other_field": 0
+ },
+ "fee_number": {
+  "n": 27,
+  "recall": 1.0,
+  "spurious_other_field": 0
+ },
+ "officer_renamed": {
+  "n": 23,
+  "recall": 1.0,
+  "spurious_other_field": 0
+ },
+ "time_number": {
+  "n": 91,
+  "recall": 1.0,
+  "spurious_other_field": 0
+ },
+ "overall": {
+  "precision": 1.0,
+  "recall": 1.0
+ }
+}

@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CharterQA · Office console</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#eef3ef; --paper:#fbfcfa; --ink:#13241c; --ink2:#3d5046; --ink3:#56685e; --rule:#cfdbd2; --rule2:#e1e9e3;
+  --green:#1d5a41; --green2:#287052; --greenwash:#dde9e1; --violet:#5a3fa6; --violetwash:#efeaf8;
+  --verm:#b8361f; --vermwash:#fbece8; --amber:#8a5a00; --amberwash:#fbf1dc;
+  --r:10px; --font:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font:400 15px/1.55 var(--font);color:var(--ink);background:var(--ground);font-variant-numeric:tabular-nums}
+::selection{background:var(--violetwash)}
+:focus-visible{outline:2px solid var(--violet);outline-offset:2px;border-radius:4px}
+a{color:var(--green);text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+header.bar{display:flex;align-items:center;gap:14px;padding:10px clamp(14px,3vw,28px);background:var(--green);color:#f3f8f4;position:sticky;top:0;z-index:5}
+.brand b{font-weight:700;font-size:19px}.brand span{margin-left:10px;color:#cfe3d7;font-size:13px}
+.spacer{flex:1}
+.lang{display:inline-flex;gap:2px;padding:4px;border:1px solid #6f9a84;border-radius:999px}
+.lang button{border:0;background:transparent;color:#d9eadf;padding:3px 12px;font-size:13px;cursor:pointer;border-radius:999px}
+.lang button[aria-pressed=true]{background:#f3f8f4;color:var(--green);font-weight:600}
+.who{font-size:13px;color:#d9eadf}
+.bar .ghost{border:1px solid #6f9a84;background:transparent;color:#f3f8f4;border-radius:8px;padding:3px 10px;font-size:13px;cursor:pointer}
+.bar a.link{color:#d9eadf;font-size:13px;text-decoration:none;border-bottom:1px solid #6f9a84}
+.shell{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:calc(100vh - 52px)}
+nav.side{border-right:1px solid var(--rule);background:var(--paper);padding:16px 10px;display:flex;flex-direction:column;gap:2px}
+nav.side button{display:flex;align-items:center;gap:10px;text-align:left;border:0;background:transparent;border-radius:8px;padding:8px 12px;color:var(--ink2);cursor:pointer;font-weight:500}
+nav.side button svg{width:17px;height:17px;flex:none}
+nav.side button:hover{background:var(--greenwash);color:var(--ink)}
+nav.side button[aria-current=page]{background:var(--green);color:#fff}
+nav.side .count{margin-left:auto;font-size:12px;background:var(--violetwash);color:var(--violet);border-radius:999px;padding:0 8px;font-weight:600}
+nav.side button[aria-current=page] .count{background:#fff}
+main{padding:22px clamp(14px,3vw,32px) 48px;min-width:0}
+h1{font-size:22px;line-height:1.3;margin:0 0 4px;font-weight:700}
+.lead{color:var(--ink2);margin:0 0 18px;max-width:72ch}
+.panel{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:0 1px 2px rgba(19,36,28,.04)}
+.panel+.panel{margin-top:16px}
+.panel-h{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 16px;border-bottom:1px solid var(--rule2)}
+.panel-h h2{font-size:16px;margin:0;font-weight:600}
+.pad{padding:16px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-weight:600;color:var(--ink3);text-align:left;padding:9px 14px;border-bottom:1px solid var(--rule);font-size:13px;white-space:nowrap}
+td{padding:10px 14px;border-bottom:1px solid var(--rule2);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.num{text-align:right}
+.muted{color:var(--ink3)}
+.empty{padding:28px 16px;text-align:center;color:var(--ink3)}
+.btn{border:1px solid var(--green);background:var(--green);color:#fff;border-radius:8px;padding:7px 14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--green2)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.line{background:#fff;color:var(--green)}
+.btn.line:hover{background:var(--greenwash)}
+.btn.bad{background:#fff;color:var(--verm);border-color:#d9a093}
+.btn.bad:hover{background:var(--vermwash)}
+.btn.sm{padding:4px 11px;font-size:13.5px}
+label.f{display:grid;gap:5px;font-weight:600;font-size:14px;color:var(--ink2)}
+label.f small{font-weight:400;color:var(--ink3)}
+input[type=text],input[type=password],input[type=date],input[type=url],select,textarea{border:1px solid var(--rule);border-radius:8px;padding:8px 10px;background:#fff;width:100%;font-weight:400}
+input:focus,select:focus,textarea:focus{border-color:var(--green2);outline:none;box-shadow:0 0 0 3px var(--greenwash)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.drop{border:1.5px dashed #a9bfb1;border-radius:var(--r);padding:22px;text-align:center;background:#fff;color:var(--ink2)}
+.drop.over{border-color:var(--green2);background:var(--greenwash)}
+.drop b{color:var(--ink)}
+.suggest{border:1px solid var(--rule);border-radius:8px;margin-top:4px;background:#fff;max-height:240px;overflow:auto}
+.suggest button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:7px 10px;cursor:pointer;font-weight:400}
+.suggest button:hover,.suggest button:focus{background:var(--greenwash)}
+.suggest small{color:var(--ink3)}
+.msg{padding:10px 14px;border-radius:8px;font-size:14px;margin-top:12px}
+.msg.err{background:var(--vermwash);color:#7d2414;border:1px solid #e9b3a7}
+.msg.ok{background:var(--greenwash);color:var(--green);border:1px solid #b7d0c1}
+.facts-line{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--ink2)}
+.facts-line b{color:var(--ink)}
+.tabs{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff}
+.tabs button{border:0;background:transparent;padding:5px 12px;cursor:pointer;font-size:13.5px;color:var(--ink2)}
+.tabs button[aria-pressed=true]{background:var(--green);color:#fff}
+.change{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;padding:14px 16px;border-top:1px solid var(--rule2)}
+.change:first-child{border-top:0}
+.change h3{margin:0;font-size:15px;font-weight:600}
+.change .tag{font-size:12px;color:var(--ink3);margin-left:6px;font-weight:400}
+.diff{grid-column:1/2;display:grid;gap:4px;font-size:14px}
+.diff .old{color:var(--verm)}
+.diff .old s{text-decoration-thickness:1.5px}
+.diff .new{color:var(--ink)}
+.diff .lbl{display:inline-block;width:46px;color:var(--ink3);font-size:12.5px}
+.acts{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.stampmark{display:inline-block;border:1.5px solid var(--violet);color:var(--violet);border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:700;transform:rotate(-2.5deg);white-space:nowrap;letter-spacing:.02em}
+.stampmark.filled{background:var(--violet);color:#fff}
+.stampmark.rej{border-color:var(--verm);color:var(--verm)}
+.stampmark.live{border-color:var(--green);color:var(--green)}
+.stampmark.hollow{border-style:dashed;color:var(--ink3);border-color:#9aa9a0}
+.note-in{width:220px}
+.signin{max-width:420px;margin:8vh auto;padding:0 16px}
+.signin .panel{padding:22px}
+.signin form{display:grid;gap:14px;margin-top:14px}
+.small{font-size:13px;color:var(--ink3)}
+.demo{margin-top:16px;border-color:#c9bfe6;background:#faf8fe}
+.demo h2{font-size:16px;margin:0 0 4px;color:var(--violet)}
+.cred{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0;font-size:14px;align-items:center}
+.cred code,.qbox code{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:#fff;border:1px solid var(--rule);border-radius:6px;padding:3px 8px;word-break:break-all}
+.guide{border-color:#c9bfe6;background:#faf8fe}
+.guide .panel-h h2{color:var(--violet)}
+.steps{list-style:none;margin:0;padding:6px 16px 14px;counter-reset:st;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;counter-increment:st}
+.steps li::before{content:counter(st);width:30px;height:30px;border:1.5px solid var(--violet);color:var(--violet);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;transform:rotate(-4deg)}
+.steps h3{margin:3px 0 2px;font-size:15px}
+.steps p{margin:0 0 8px;color:var(--ink2);max-width:75ch}
+.row-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qbox{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.hint{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:10px 14px;border:1px solid #c9bfe6;background:#faf8fe;border-radius:var(--r);margin:0 0 16px;font-size:14px;color:var(--ink2)}
+.hint b{color:var(--violet)}
+@media (max-width:860px){.shell{grid-template-columns:1fr}nav.side{flex-direction:row;overflow:auto;border-right:0;border-bottom:1px solid var(--rule);padding:8px}nav.side button{white-space:nowrap}.brand span{display:none}.change{grid-template-columns:1fr}.acts{align-items:flex-start;flex-direction:row;flex-wrap:wrap}.note-in{width:100%}}
+</style></head>
+<body>
+<header class="bar">
+  <div class="brand"><b>CharterQA</b><span data-i="consoleTitle"></span></div>
+  <div class="spacer"></div>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="bn">বাংলা</button></div>
+  <span class="who" id="who"></span><button class="ghost" id="logout" hidden data-i="signOut"></button>
+  <a class="link" href="/" data-i="citizenView"></a>
+</header>
+
+<section class="signin" id="signin" hidden>
+  <div class="panel"><h1 data-i="signInTitle"></h1><p class="lead" style="margin:0" data-i="signInLead"></p>
+    <form id="loginForm"><label class="f"><span data-i="reviewerId"></span><input type="text" name="reviewer" autocomplete="username" required></label>
+      <label class="f"><span data-i="key"></span><input type="password" name="key" autocomplete="current-password" required></label>
+      <button class="btn" data-i="signIn"></button><div id="loginMsg"></div></form></div>
+  <div class="panel demo" id="demoBox" hidden><h2 data-i="demoTitle"></h2><p class="small" style="margin:0" data-i="demoLead"></p>
+    <div class="cred"><span data-i="reviewerId"></span><code id="demoId"></code><span data-i="key"></span><code id="demoKey"></code></div>
+    <button class="btn line" id="demoLogin" data-i="demoSignIn"></button></div>
+</section>
+
+<div class="shell" id="shell" hidden>
+  <nav class="side" aria-label="Console">
+    <button data-v="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg><span data-i="navOverview"></span></button>
+    <button data-v="upload"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg><span data-i="navUpload"></span></button>
+    <button data-v="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h11"/></svg><span data-i="navReview"></span><span class="count" id="pendingCount" hidden></span></button>
+    <button data-v="versions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 8v4l3 2M3 12a9 9 0 1 0 3-6.7M3 4v4h4"/></svg><span data-i="navVersions"></span></button>
+    <button data-v="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-i="navHistory"></span></button>
+  </nav>
+  <main id="view"></main>
+</div>
+
+<script>
+const T={
+ en:{consoleTitle:"Office console",citizenView:"Citizen chat",signOut:"Sign out",signInTitle:"Sign in to the office console",
+  signInLead:"For office staff who publish their citizen charter. Office accounts are issued individually; there is no sign-up.",
+  reviewerId:"Reviewer ID",key:"Key",signIn:"Sign in",navOverview:"Overview",navUpload:"Upload new version",navReview:"Review changes",navVersions:"Version history",navHistory:"Audit log",
+  ovTitle:"Overview",ovLead:"Upload a new version of your office's citizen charter, review what changed field by field, approve or reject each change, then publish. Citizens only ever see published values.",
+  recent:"Recent uploads",office:"Office",version:"Version",uploadedBy:"Uploaded by",pending:"Pending",approved:"Approved",rejected:"Rejected",published:"Published",open:"Open",noUploads:"No uploads yet. Start with “Upload new version”.",
+  upTitle:"Upload a new charter version",upLead:"The file is parsed with the same extractor as the corpus and compared with the version citizens see now. Nothing changes for citizens until you approve and publish.",
+  officeLbl:"Office",officeHint:"Type the office name or web address",verLbl:"Version date",verHint:"The date printed on the charter",urlLbl:"Source URL",urlHint:"Optional: where the charter is published",
+  fileLbl:"Charter file",fileHint:"HTML or PDF, up to 15 MB",drop:"Drop the file here or",browse:"choose a file",upBtn:"Upload and compare",working:"Reading the charter and comparing…",pickOffice:"Choose an office from the list.",
+  services:"services",rvTitle:"Review changes",rvLead:"Each row is one field of one service whose value differs from the live charter. Approve what is correct, reject what is not, then publish the approved changes.",
+  pickUpload:"Choose an upload to review.",from:"Live version",to:"Uploaded version",file:"File",aligned:"services matched",added:"new services",removed:"services not in the new version",fieldChanges:"field changes",
+  all:"All",approve:"Approve",reject:"Reject",notePh:"Note (optional)",was:"Live",now:"New",publish:"Publish approved changes",publishN:n=>`Publish ${n} approved change${n===1?"":"s"}`,nothingToPublish:"No approved changes waiting to be published.",
+  publishedOk:n=>`${n} change${n===1?"":"s"} published. Citizens now see the new values with the new charter as their source.`,live:"LIVE",approvedBy:"APPROVED",rejectedBy:"REJECTED",pendingMark:"PENDING",
+  fieldNames:{fee:"Fee",processing_time:"Processing time",required_documents:"Required documents",documents_source:"Where to get forms",service_place:"Where to apply",procedure:"Procedure",responsible_officer:"Responsible officer",grievance_route:"Complaints / appeal",eligibility:"Eligibility",other:"Other"},
+  types:{numeric:"number changed",text:"wording changed",field_added:"field added",field_removed:"field removed"},
+  vhTitle:"Version history",vhLead:"Offices with several stored charter versions. Compare any two versions field by field (read-only).",compare:"Compare",
+  hiTitle:"Audit log",hiLead:"Every upload, decision and publication, with who did it and when.",when:"When",whoCol:"Who",action:"Action",what:"What",note:"Note",
+  acts:{uploaded:"uploaded",approved:"approved",rejected:"rejected",published:"published"},err:"Something went wrong. Try again.",noMatch:"None of the services in this file match this office's live charter. Check that you chose the right office before approving anything.",signinNeeded:"Your session ended. Sign in again.",
+  demoTitle:"Reviewer account",demoLead:"For paper reviewers and visitors: try the whole update loop with this shared account. It runs in a private sandbox. What you upload and publish is visible only in your browser, and citizens are not affected.",demoSignIn:"Sign in with the reviewer account",
+  gTitle:"How it works: a five-minute walkthrough",gSandbox:"Sandbox: your uploads and publications are visible only in this browser and last for this session (8 hours). Citizens are not affected.",
+  g1h:"Ask the citizen chat first",g1p:"Open the citizen chat and ask this question about the Bangladesh Agricultural Research Institute (BARI). It answers that the crop-disease advice service is free.",
+  g2h:"Get the new charter version",g2p:"The demo file is an edited copy of BARI's real charter: the fee of the crop-disease advice service changes from free to 200 taka, and its processing time from 1–10 to 1–7 days.",
+  g3h:"Upload it",g3p:o=>`Office: ${o}, version date 2026-12-01, file: the demo file. CharterQA reads it with the same extractor as the corpus and compares it with the live charter.`,
+  g4h:"Review and publish",g4p:"Only the fields that changed are listed, old value struck through and new value below. Approve the changes you accept, then press “Publish approved changes”.",
+  g5h:"Ask again",g5p:"Ask the same question in the citizen chat. The answer now shows ২০০ টাকা, cites your uploaded charter, and names you as the approver.",
+  copy:"Copy",copied:"Copied",openChat:"Open citizen chat",download:"Download demo file",fillForm:"Fill the upload form for me",useDemo:"Use the demo file",
+  hintUpload:"Reviewer account: use the demo file. The office and date are filled in for you.",hintReview:"Approve the changes you accept, then publish. Then ask the question again in the citizen chat."},
+ bn:{consoleTitle:"অফিস কনসোল",citizenView:"নাগরিক চ্যাট",signOut:"সাইন আউট",signInTitle:"অফিস কনসোলে সাইন ইন",
+  signInLead:"যে অফিস কর্মীরা তাঁদের সিটিজেন চার্টার প্রকাশ করেন, তাঁদের জন্য। অফিসের প্রত্যেকের আলাদা অ্যাকাউন্ট; নতুন নিবন্ধন নেই।",
+  reviewerId:"পর্যালোচক আইডি",key:"কী",signIn:"সাইন ইন",navOverview:"সারসংক্ষেপ",navUpload:"নতুন সংস্করণ আপলোড",navReview:"পরিবর্তন পর্যালোচনা",navVersions:"সংস্করণের ইতিহাস",navHistory:"অডিট লগ",
+  ovTitle:"সারসংক্ষেপ",ovLead:"আপনার অফিসের সিটিজেন চার্টারের নতুন সংস্করণ আপলোড করুন, প্রতিটি ঘরের পরিবর্তন দেখুন, অনুমোদন বা বাতিল করুন, তারপর প্রকাশ করুন। নাগরিকেরা শুধু প্রকাশিত তথ্যই দেখেন।",
+  recent:"সাম্প্রতিক আপলোড",office:"অফিস",version:"সংস্করণ",uploadedBy:"আপলোড করেছেন",pending:"অপেক্ষমাণ",approved:"অনুমোদিত",rejected:"বাতিল",published:"প্রকাশিত",open:"খুলুন",noUploads:"এখনও কোনো আপলোড নেই। “নতুন সংস্করণ আপলোড” দিয়ে শুরু করুন।",
+  upTitle:"চার্টারের নতুন সংস্করণ আপলোড",upLead:"ফাইলটি কর্পাসের একই এক্সট্র্যাক্টর দিয়ে পড়া হয় এবং নাগরিকেরা এখন যে সংস্করণ দেখেন তার সঙ্গে মেলানো হয়। আপনি অনুমোদন ও প্রকাশ না করা পর্যন্ত নাগরিকদের জন্য কিছু বদলায় না।",
+  officeLbl:"অফিস",officeHint:"অফিসের নাম বা ওয়েব ঠিকানা লিখুন",verLbl:"সংস্করণের তারিখ",verHint:"চার্টারে ছাপা তারিখ",urlLbl:"উৎস URL",urlHint:"ঐচ্ছিক: চার্টার কোথায় প্রকাশিত",
+  fileLbl:"চার্টার ফাইল",fileHint:"HTML বা PDF, সর্বোচ্চ ১৫ MB",drop:"ফাইলটি এখানে ছেড়ে দিন অথবা",browse:"ফাইল বাছাই করুন",upBtn:"আপলোড ও তুলনা",working:"চার্টার পড়া ও তুলনা চলছে…",pickOffice:"তালিকা থেকে একটি অফিস বাছাই করুন।",
+  services:"টি সেবা",rvTitle:"পরিবর্তন পর্যালোচনা",rvLead:"প্রতিটি সারি একটি সেবার একটি ঘর, যার মান চালু চার্টার থেকে আলাদা। সঠিকগুলো অনুমোদন করুন, ভুলগুলো বাতিল করুন, তারপর অনুমোদিত পরিবর্তন প্রকাশ করুন।",
+  pickUpload:"পর্যালোচনার জন্য একটি আপলোড বাছাই করুন।",from:"চালু সংস্করণ",to:"আপলোড করা সংস্করণ",file:"ফাইল",aligned:"টি সেবা মিলেছে",added:"টি নতুন সেবা",removed:"টি সেবা নতুন সংস্করণে নেই",fieldChanges:"টি ঘরে পরিবর্তন",
+  all:"সব",approve:"অনুমোদন",reject:"বাতিল",notePh:"মন্তব্য (ঐচ্ছিক)",was:"চালু",now:"নতুন",publish:"অনুমোদিত পরিবর্তন প্রকাশ",publishN:n=>`${n}টি অনুমোদিত পরিবর্তন প্রকাশ করুন`,nothingToPublish:"প্রকাশের অপেক্ষায় কোনো অনুমোদিত পরিবর্তন নেই।",
+  publishedOk:n=>`${n}টি পরিবর্তন প্রকাশিত হয়েছে। নাগরিকেরা এখন নতুন মান ও নতুন চার্টারকে উৎস হিসেবে দেখবেন।`,live:"চালু",approvedBy:"অনুমোদিত",rejectedBy:"বাতিল",pendingMark:"অপেক্ষমাণ",
+  fieldNames:{fee:"সেবামূল্য / ফি",processing_time:"সময়সীমা",required_documents:"প্রয়োজনীয় কাগজপত্র",documents_source:"ফরম প্রাপ্তিস্থান",service_place:"সেবা প্রদানের স্থান",procedure:"পদ্ধতি",responsible_officer:"দায়িত্বপ্রাপ্ত কর্মকর্তা",grievance_route:"অভিযোগ / আপিল",eligibility:"যোগ্যতা",other:"অন্যান্য"},
+  types:{numeric:"সংখ্যা বদলেছে",text:"লেখা বদলেছে",field_added:"নতুন ঘর",field_removed:"ঘর বাদ"},
+  vhTitle:"সংস্করণের ইতিহাস",vhLead:"যেসব অফিসের একাধিক চার্টার সংস্করণ সংরক্ষিত আছে। যেকোনো দুটি সংস্করণ ঘর ধরে তুলনা করুন (শুধু দেখা)।",compare:"তুলনা",
+  hiTitle:"অডিট লগ",hiLead:"প্রতিটি আপলোড, সিদ্ধান্ত ও প্রকাশ: কে, কখন।",when:"কখন",whoCol:"কে",action:"কাজ",what:"কী",note:"মন্তব্য",
+  acts:{uploaded:"আপলোড",approved:"অনুমোদন",rejected:"বাতিল",published:"প্রকাশ"},err:"কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।",noMatch:"এই ফাইলের কোনো সেবা এই অফিসের চালু চার্টারের সঙ্গে মেলেনি। কিছু অনুমোদনের আগে দেখে নিন সঠিক অফিস বাছাই করেছেন কি না।",signinNeeded:"সেশন শেষ হয়েছে। আবার সাইন ইন করুন।",
+  demoTitle:"পর্যালোচকদের অ্যাকাউন্ট",demoLead:"পেপার পর্যালোচক ও দর্শনার্থীদের জন্য: এই যৌথ অ্যাকাউন্ট দিয়ে পুরো হালনাগাদ প্রক্রিয়া চালিয়ে দেখুন। এটি একটি আলাদা স্যান্ডবক্সে চলে। আপনি যা আপলোড ও প্রকাশ করবেন তা শুধু আপনার ব্রাউজারে দেখা যাবে; নাগরিকদের কিছু বদলাবে না।",demoSignIn:"পর্যালোচক অ্যাকাউন্টে সাইন ইন",
+  gTitle:"কীভাবে কাজ করে: পাঁচ মিনিটের নির্দেশিকা",gSandbox:"স্যান্ডবক্স: আপনার আপলোড ও প্রকাশ শুধু এই ব্রাউজারে দেখা যাবে এবং এই সেশন (৮ ঘণ্টা) পর্যন্ত থাকবে। নাগরিকদের কিছু বদলাবে না।",
+  g1h:"আগে নাগরিক চ্যাটে জিজ্ঞেস করুন",g1p:"নাগরিক চ্যাট খুলে বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট (BARI) নিয়ে এই প্রশ্নটি করুন। উত্তর আসবে: ফসলের রোগবালাই পরামর্শ সেবা বিনামূল্যে।",
+  g2h:"চার্টারের নতুন সংস্করণ নিন",g2p:"ডেমো ফাইলটি BARI-র আসল চার্টারের একটি সম্পাদিত কপি: ফসলের রোগবালাই পরামর্শ সেবার ফি বিনামূল্যে থেকে ২০০ টাকা, আর সময়সীমা ১-১০ থেকে ১-৭ দিন।",
+  g3h:"আপলোড করুন",g3p:o=>`অফিস: ${o}, সংস্করণের তারিখ ২০২৬-১২-০১, ফাইল: ডেমো ফাইল। CharterQA এটি কর্পাসের একই এক্সট্র্যাক্টর দিয়ে পড়ে চালু চার্টারের সঙ্গে মেলায়।`,
+  g4h:"পর্যালোচনা ও প্রকাশ",g4p:"শুধু বদলে যাওয়া ঘরগুলো দেখানো হয়: পুরোনো মান কাটা, নতুন মান নিচে। যেগুলো ঠিক সেগুলো অনুমোদন করুন, তারপর “অনুমোদিত পরিবর্তন প্রকাশ” চাপুন।",
+  g5h:"আবার জিজ্ঞেস করুন",g5p:"নাগরিক চ্যাটে একই প্রশ্ন করুন। এবার উত্তরে ২০০ টাকা দেখাবে, উৎস হবে আপনার আপলোড করা চার্টার, আর অনুমোদনকারী হিসেবে আপনার নাম থাকবে।",
+  copy:"কপি",copied:"কপি হয়েছে",openChat:"নাগরিক চ্যাট খুলুন",download:"ডেমো ফাইল ডাউনলোড",fillForm:"আপলোড ফর্ম পূরণ করে দিন",useDemo:"ডেমো ফাইল ব্যবহার করুন",
+  hintUpload:"পর্যালোচক অ্যাকাউন্ট: ডেমো ফাইল ব্যবহার করুন। অফিস ও তারিখ আপনাআপনি পূরণ হবে।",hintReview:"যেগুলো ঠিক সেগুলো অনুমোদন করে প্রকাশ করুন। তারপর নাগরিক চ্যাটে প্রশ্নটি আবার করুন।"}};
+let L=(()=>{try{return localStorage.getItem("ccqa.console.lang")||"en"}catch(e){return "en"}})();
+const t=k=>T[L][k], $=s=>document.querySelector(s), esc=s=>(s??"").toString().replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ME=null, DEMO=false, DEMOINFO=null, VIEW="overview", CUR=null, FILTER="pending";
+const DEMOQ="Bangladesh krishi gobeshona institute e fosoler rogbalai shonaktokoron o protikar-mulok poramorsho sheba nite koto taka lage?";
+async function api(path,opt={}){
+ const r=await fetch(path,{...opt,headers:{"X-CharterQA":"1",...(opt.body&&!(opt.body instanceof FormData)?{"Content-Type":"application/json"}:{}),...(opt.headers||{})}});
+ const j=await r.json().catch(()=>({}));
+ if(r.status===401){ME=null;show();throw new Error(t("signinNeeded"))}
+ if(!r.ok) throw new Error(j.error||t("err"));
+ return j}
+const fmt=s=>{if(!s)return "";const d=new Date(s);return isNaN(d)?s:d.toLocaleString(L==="bn"?"bn-BD":"en-GB",{dateStyle:"medium",timeStyle:"short"})};
+function applyLang(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>{const v=t(e.dataset.i);if(typeof v==="string")e.textContent=v});
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));if(ME)go(VIEW,CUR)}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("ccqa.console.lang",L)}catch(e){}applyLang()});
+function show(){$("#signin").hidden=!!ME;$("#demoBox").hidden=!(DEMOINFO&&DEMOINFO.id);if(DEMOINFO&&DEMOINFO.id){$("#demoId").textContent=DEMOINFO.id;$("#demoKey").textContent=DEMOINFO.key}$("#shell").hidden=!ME;$("#logout").hidden=!ME;$("#who").textContent=ME?ME:"";if(ME)go(VIEW,CUR)}
+$("#loginForm").onsubmit=async e=>{e.preventDefault();const f=e.target;$("#loginMsg").innerHTML="";
+ try{const j=await api("/api/console/login",{method:"POST",body:JSON.stringify({reviewer:f.reviewer.value.trim(),key:f.key.value})});ME=j.reviewer;DEMO=!!(DEMOINFO&&j.reviewer===DEMOINFO.id);f.key.value="";VIEW="overview";show()}
+ catch(err){$("#loginMsg").innerHTML=`<div class="msg err">${esc(err.message)}</div>`}};
+$("#logout").onclick=async()=>{await api("/api/console/logout",{method:"POST"}).catch(()=>{});ME=null;DEMO=false;show()};
+$("#demoLogin").onclick=()=>{const f=$("#loginForm");f.reviewer.value=DEMOINFO.id;f.key.value=DEMOINFO.key;f.requestSubmit()};
+const demoFile=()=>DEMOINFO&&DEMOINFO.files&&DEMOINFO.files[0];
+function guide(){const f=demoFile();if(!DEMO||!f)return "";
+ return `<div class="panel guide"><div class="panel-h"><h2>${t("gTitle")}</h2></div><ol class="steps">
+  <li><div><h3>${t("g1h")}</h3><p>${t("g1p")}</p><div class="qbox"><code>${esc(DEMOQ)}</code><button class="btn line sm" data-copy>${t("copy")}</button><a class="btn line sm" href="/" target="_blank" rel="noopener">${t("openChat")} ↗</a></div></div></li>
+  <li><div><h3>${t("g2h")}</h3><p>${t("g2p")}</p><div class="row-acts"><a class="btn line sm" href="/console/demo-file/${encodeURIComponent(f.name)}" download>${t("download")}</a><span class="small">${esc(f.name)} · ${(f.size/1024).toFixed(0)} KB</span></div></div></li>
+  <li><div><h3>${t("g3h")}</h3><p>${t("g3p")(esc(f.office)+" ("+esc(f.host)+")")}</p><button class="btn sm" id="gFill">${t("fillForm")}</button></div></li>
+  <li><div><h3>${t("g4h")}</h3><p>${t("g4p")}</p></div></li>
+  <li><div><h3>${t("g5h")}</h3><p>${t("g5p")}</p></div></li></ol>
+  <p class="small" style="margin:0;padding:0 16px 14px">${t("gSandbox")}</p></div>`}
+function wireGuide(){const c=document.querySelector("[data-copy]");if(c)c.onclick=async()=>{try{await navigator.clipboard.writeText(DEMOQ);c.textContent=t("copied")}catch(e){}};
+ const g=$("#gFill");if(g)g.onclick=()=>go("upload","demo")}
+document.querySelectorAll("nav.side [data-v]").forEach(b=>b.onclick=()=>go(b.dataset.v));
+async function refreshCount(){try{const u=await api("/api/console/uploads");const n=u.reduce((s,x)=>s+x.counts.pending,0);const c=$("#pendingCount");c.hidden=!n;c.textContent=n}catch(e){}}
+function go(v,arg){VIEW=v;CUR=arg||null;document.querySelectorAll("nav.side [data-v]").forEach(b=>b.setAttribute("aria-current",b.dataset.v===v?"page":"false"));
+ ({overview,upload,review,versions,history})[v](arg).catch(e=>{$("#view").innerHTML=`<div class="msg err">${esc(e.message)}</div>`});refreshCount()}
+
+async function overview(){
+ const u=await api("/api/console/uploads");
+ $("#view").innerHTML=`<h1>${t("ovTitle")}</h1><p class="lead">${t("ovLead")}</p>${guide()}
+ <div class="panel"><div class="panel-h"><h2>${t("recent")}</h2><span class="spacer"></span><button class="btn sm" id="newUp">${t("navUpload")}</button></div>
+ ${u.length?`<div style="overflow:auto"><table><thead><tr><th>${t("office")}</th><th>${t("version")}</th><th>${t("uploadedBy")}</th><th class="num">${t("pending")}</th><th class="num">${t("approved")}</th><th class="num">${t("rejected")}</th><th class="num">${t("published")}</th><th></th></tr></thead><tbody>
+ ${u.map(x=>`<tr><td><b>${esc(x.office)}</b><br><span class="muted">${esc(x.host)}</span></td><td>${esc(x.from_version)} → <b>${esc(x.to_version)}</b></td><td>${esc(x.uploaded_by)}<br><span class="muted">${fmt(x.uploaded_at)}</span></td>
+  <td class="num">${x.counts.pending}</td><td class="num">${x.counts.approved}</td><td class="num">${x.counts.rejected}</td><td class="num">${(x.published||[]).length}</td><td><button class="btn line sm" data-open="${x.uid}">${t("open")}</button></td></tr>`).join("")}
+ </tbody></table></div>`:`<div class="empty">${t("noUploads")}</div>`}</div>`;
+ $("#newUp").onclick=()=>go("upload",DEMO?"demo":null);wireGuide();document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>go("review",b.dataset.open))}
+
+async function upload(arg){
+ $("#view").innerHTML=`<h1>${t("upTitle")}</h1><p class="lead">${t("upLead")}</p>${DEMO&&demoFile()?`<div class="hint"><b>${t("demoTitle")}</b><span>${t("hintUpload")}</span><button class="btn sm" type="button" id="useDemo">${t("useDemo")}</button></div>`:""}
+ <form class="panel pad" id="upForm" novalidate><div class="grid2">
+  <label class="f">${t("officeLbl")}<input type="text" id="office" placeholder="${esc(t("officeHint"))}" autocomplete="off" required><small id="officePicked"></small><div class="suggest" id="sugg" hidden></div></label>
+  <label class="f">${t("verLbl")}<input type="date" name="version" required><small>${t("verHint")}</small></label>
+  <label class="f">${t("urlLbl")}<input type="url" name="source_url" placeholder="https://"><small>${t("urlHint")}</small></label></div>
+  <div style="margin-top:16px"><span class="f" style="display:block;margin-bottom:6px;font-weight:600;color:var(--ink2)">${t("fileLbl")}</span>
+  <div class="drop" id="drop"><div>${t("drop")} <label style="color:var(--green);font-weight:600;cursor:pointer;text-decoration:underline">${t("browse")}<input type="file" name="file" id="file" accept=".html,.htm,.pdf,text/html,application/pdf" hidden></label></div><small class="small" id="fileName">${t("fileHint")}</small></div></div>
+  <div style="margin-top:16px;display:flex;gap:12px;align-items:center"><button class="btn" id="upBtn">${t("upBtn")}</button><span class="small" id="upState"></span></div><div id="upMsg"></div></form>`;
+ let host=null, timer=null;
+ const inp=$("#office"), sug=$("#sugg");
+ inp.oninput=()=>{host=null;$("#officePicked").textContent="";clearTimeout(timer);timer=setTimeout(async()=>{const q=inp.value.trim();if(q.length<2){sug.hidden=true;return}
+  const rows=await api("/api/console/offices?q="+encodeURIComponent(q)).catch(()=>[]);
+  sug.innerHTML=rows.map(o=>`<button type="button" data-h="${esc(o.host)}" data-n="${esc(o.office)}">${esc(o.office)} <small>· ${esc(o.host)} · ${o.services} ${t("services")}</small></button>`).join("");sug.hidden=!rows.length;
+  sug.querySelectorAll("button").forEach(b=>b.onclick=()=>{host=b.dataset.h;inp.value=b.dataset.n;$("#officePicked").textContent=b.dataset.h;sug.hidden=true})},220)};
+ const drop=$("#drop"), file=$("#file");
+ const setName=()=>$("#fileName").textContent=file.files[0]?`${file.files[0].name} · ${(file.files[0].size/1024).toFixed(0)} KB`:t("fileHint");
+ file.onchange=setName;
+ ["dragenter","dragover"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add("over")}));
+ ["dragleave","drop"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove("over")}));
+ drop.addEventListener("drop",e=>{if(e.dataTransfer.files[0]){file.files=e.dataTransfer.files;setName()}});
+ async function prefill(){const d=demoFile();if(!d)return;host=d.host;inp.value=d.office;$("#officePicked").textContent=d.host;$("#upForm").version.value=d.version;
+  try{const b=await (await fetch("/console/demo-file/"+encodeURIComponent(d.name))).blob();const dt=new DataTransfer();dt.items.add(new File([b],d.name,{type:"text/html"}));file.files=dt.files;setName()}catch(e){}}
+ if($("#useDemo"))$("#useDemo").onclick=prefill;
+ if(arg==="demo")prefill();
+ $("#upForm").onsubmit=async e=>{e.preventDefault();const f=e.target;$("#upMsg").innerHTML="";
+  if(!host){$("#upMsg").innerHTML=`<div class="msg err">${t("pickOffice")}</div>`;return}
+  const fd=new FormData();fd.append("host",host);fd.append("version",f.version.value);fd.append("source_url",f.source_url.value);if(file.files[0])fd.append("file",file.files[0]);
+  $("#upBtn").disabled=true;$("#upState").textContent=t("working");
+  try{const j=await api("/api/console/upload",{method:"POST",body:fd});go("review",j.uid)}
+  catch(err){$("#upMsg").innerHTML=`<div class="msg err">${esc(err.message)}</div>`}
+  finally{$("#upBtn").disabled=false;$("#upState").textContent=""}}}
+
+function mark(c){
+ if(c.published) return `<span class="stampmark live">${t("live")}</span>`;
+ if(c.status==="approved") return `<span class="stampmark filled">${t("approvedBy")} · ${esc(c.decided_by)}</span><span class="small">${fmt(c.decided_at)}</span>`;
+ if(c.status==="rejected") return `<span class="stampmark rej">${t("rejectedBy")} · ${esc(c.decided_by)}</span><span class="small">${fmt(c.decided_at)}</span>`;
+ return `<span class="stampmark hollow">${t("pendingMark")}</span>`}
+function changeRow(c,uid,readonly){
+ const fn=t("fieldNames")[c.field]||c.field, ty=t("types")[c.change_type]||c.change_type;
+ return `<div class="change"><div><h3>${esc(c.service_name||"")} <span class="tag">${esc(fn)} · ${esc(ty)}</span></h3>
+  <div class="diff">${c.old&&c.old.value?`<div class="old"><span class="lbl">${t("was")}</span><s>${esc(c.old.value)}</s></div>`:""}${c.new&&c.new.value?`<div class="new"><span class="lbl">${t("now")}</span>${esc(c.new.value)}</div>`:""}</div>
+  ${c.note?`<div class="small">${t("note")}: ${esc(c.note)}</div>`:""}</div>
+  <div class="acts">${mark(c)}${readonly||c.published?"":`<input class="note-in" type="text" placeholder="${esc(t("notePh"))}" data-note="${c.change_id}" aria-label="${esc(t("notePh"))}">
+   <div style="display:flex;gap:6px"><button class="btn sm" data-dec="approved" data-id="${c.change_id}">${t("approve")}</button><button class="btn bad sm" data-dec="rejected" data-id="${c.change_id}">${t("reject")}</button></div>`}</div></div>`}
+async function review(uid){
+ const ups=await api("/api/console/uploads");
+ if(!uid&&ups.length) uid=ups[0].uid;
+ if(!uid){$("#view").innerHTML=`<h1>${t("rvTitle")}</h1><p class="lead">${t("rvLead")}</p><div class="panel"><div class="empty">${t("noUploads")}</div></div>`;return}
+ CUR=uid;const d=await api("/api/console/uploads/"+uid), m=d.meta, pub=new Set(m.published||[]);
+ d.changes.forEach(c=>c.published=pub.has(c.change_id));
+ const fc=d.changes.filter(c=>c.field), st=m.stats||{};
+ const toPub=fc.filter(c=>c.status==="approved"&&!c.published).length;
+ const shown=fc.filter(c=>FILTER==="all"||(FILTER==="published"?c.published:(c.status===FILTER&&!c.published)));
+ const cnt=s=>fc.filter(c=>s==="all"||(s==="published"?c.published:(c.status===s&&!c.published))).length;
+ $("#view").innerHTML=`<h1>${t("rvTitle")}</h1><p class="lead">${t("rvLead")}</p>${DEMO?`<div class="hint"><b>${t("demoTitle")}</b><span>${t("hintReview")}</span><a class="btn line sm" href="/" target="_blank" rel="noopener">${t("openChat")} ↗</a></div>`:""}
+ <div class="panel"><div class="panel-h"><label class="f" style="min-width:min(100%,420px)"><select id="pick">${ups.map(x=>`<option value="${x.uid}" ${x.uid===uid?"selected":""}>${esc(x.office)} · ${esc(x.to_version)} · ${esc(x.uploaded_by)}</option>`).join("")}</select></label></div>
+  <div class="pad facts-line"><span>${t("from")}: <b>${esc(m.from_version)}</b></span><span>${t("to")}: <b>${esc(m.to_version)}</b></span><span>${t("file")}: <a href="/source-upload-file/${m.uid}" target="_blank" rel="noopener">${esc(m.filename)}</a></span><span>${t("uploadedBy")}: <b>${esc(m.uploaded_by)}</b> · ${fmt(m.uploaded_at)}</span></div>
+  <div class="pad facts-line" style="padding-top:0"><span><b>${st.aligned||0}</b> ${t("aligned")}</span><span><b>${st.services_added||0}</b> ${t("added")}</span><span><b>${st.services_removed||0}</b> ${t("removed")}</span><span><b>${fc.length}</b> ${t("fieldChanges")}</span></div>
+  ${!st.aligned&&st.services_old?`<div class="msg err" style="margin:0 16px 16px">${t("noMatch")}</div>`:""}</div>
+ <div class="panel"><div class="panel-h"><div class="tabs" role="group">${["pending","approved","rejected","published","all"].map(s=>`<button data-f="${s}" aria-pressed="${FILTER===s}">${s==="all"?t("all"):t(s)} (${cnt(s)})</button>`).join("")}</div>
+  <span class="spacer" style="flex:1"></span><button class="btn" id="pubBtn" ${toPub?"":"disabled"}>${toPub?t("publishN")(toPub):t("publish")}</button></div>
+  <div id="pubMsg"></div>${shown.length?shown.map(c=>changeRow(c,uid)).join(""):`<div class="empty">—</div>`}</div>`;
+ $("#pick").onchange=e=>go("review",e.target.value);
+ document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;go("review",uid)});
+ document.querySelectorAll("[data-dec]").forEach(b=>b.onclick=async()=>{b.disabled=true;const note=(document.querySelector(`[data-note="${b.dataset.id}"]`)||{}).value||"";
+  try{await api("/api/console/decide",{method:"POST",body:JSON.stringify({uid,change_id:b.dataset.id,decision:b.dataset.dec,note})});go("review",uid)}catch(e){b.disabled=false;alertMsg(e.message)}});
+ $("#pubBtn").onclick=async()=>{$("#pubBtn").disabled=true;try{const j=await api(`/api/console/uploads/${uid}/publish`,{method:"POST"});FILTER="published";await review(uid);$("#pubMsg").innerHTML=`<div class="msg ok" style="margin:12px 16px">${t("publishedOk")(j.published)}</div>`}catch(e){alertMsg(e.message)}}}
+function alertMsg(m){const x=$("#pubMsg");if(x)x.innerHTML=`<div class="msg err" style="margin:12px 16px">${esc(m)}</div>`}
+
+async function versions(){
+ const offs=await api("/api/versions");
+ $("#view").innerHTML=`<h1>${t("vhTitle")}</h1><p class="lead">${t("vhLead")}</p>
+ <div class="panel"><div class="panel-h"><select id="vOff" style="max-width:340px">${offs.map((o,i)=>`<option value="${i}">${esc(o.host)} (${o.versions.length})</option>`).join("")}</select>
+  <select id="vOld" style="max-width:170px"></select><span>→</span><select id="vNew" style="max-width:170px"></select><button class="btn sm" id="vGo">${t("compare")}</button></div><div id="vOut"></div></div>`;
+ const fill=()=>{const o=offs[$("#vOff").value];if(!o)return;$("#vOld").innerHTML=o.versions.map(v=>`<option>${v}</option>`).join("");$("#vNew").innerHTML=o.versions.map(v=>`<option>${v}</option>`).join("");$("#vOld").selectedIndex=Math.max(0,o.versions.length-2);$("#vNew").selectedIndex=o.versions.length-1};
+ $("#vOff").onchange=fill;fill();
+ $("#vGo").onclick=async()=>{const o=offs[$("#vOff").value];$("#vOut").innerHTML=`<div class="empty">…</div>`;
+  const j=await api(`/api/changes?collection=${encodeURIComponent(o.collection)}&host=${encodeURIComponent(o.host)}&old=${encodeURIComponent($("#vOld").value)}&new=${encodeURIComponent($("#vNew").value)}`);
+  const s=j.stats||{}, fc=j.changes.filter(c=>c.field);
+  $("#vOut").innerHTML=`<div class="pad facts-line"><span><b>${s.aligned||0}</b> ${t("aligned")}</span><span><b>${s.services_added||0}</b> ${t("added")}</span><span><b>${s.services_removed||0}</b> ${t("removed")}</span><span><b>${fc.length}</b> ${t("fieldChanges")}</span></div>${fc.map(c=>changeRow(c,null,true)).join("")||`<div class="empty">—</div>`}`};
+ if(offs.length)$("#vGo").click()}
+
+async function history(){
+ const ev=await api("/api/console/history");
+ $("#view").innerHTML=`<h1>${t("hiTitle")}</h1><p class="lead">${t("hiLead")}</p><div class="panel">${ev.length?`<div style="overflow:auto"><table><thead><tr><th>${t("when")}</th><th>${t("whoCol")}</th><th>${t("action")}</th><th>${t("what")}</th><th>${t("note")}</th></tr></thead><tbody>
+ ${ev.map(e=>`<tr><td class="muted" style="white-space:nowrap">${fmt(e.at)}</td><td>${esc(e.who)}</td><td>${e.action==="approved"?`<span class="stampmark filled">${t("acts").approved}</span>`:e.action==="rejected"?`<span class="stampmark rej">${t("acts").rejected}</span>`:e.action==="published"?`<span class="stampmark live">${t("acts").published}</span>`:esc(t("acts")[e.action]||e.action)}</td><td>${e.field?`<b>${esc(t("fieldNames")[e.field]||e.field)}</b> · `:""}${esc(e.what)}</td><td class="muted">${esc(e.note||"")}</td></tr>`).join("")}
+ </tbody></table></div>`:`<div class="empty">${t("noUploads")}</div>`}</div>`}
+
+(async()=>{applyLang();try{DEMOINFO=await api("/api/console/demo")}catch(e){}
+ try{const j=await api("/api/console/me");ME=j.reviewer;DEMO=!!j.demo}catch(e){}show()})();
+</script></body></html>

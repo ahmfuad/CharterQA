@@ -1,0 +1,4263 @@
+{
+ "stats": {
+  "equal": 707,
+  "numeric": 51,
+  "text": 15,
+  "cosmetic": 1,
+  "services_old": 158,
+  "services_new": 161,
+  "aligned": 158,
+  "services_added": 3,
+  "services_removed": 0
+ },
+ "changes": [
+  {
+   "service_name": "তথ্য অধিকার আইন, ২০০৯ অনুযায়ী চাহিত তথ্য প্রদান",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "দায়িত্বপ্রাপ্ত কর্মকর্তা: নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪৫৫ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com তথ্য প্রদানকারী (বিকল্প) দায়িত্বপ্রাপ্ত কর্মকর্তা: মোঃ মোখলেছুর রহমান গবেষণা কর্মকর্তা পরিকল্পনা, পরিবীক্ষণ ও মূল্যায়ন বিভাগ মোবাইলঃ +৮৮০১৭১৬-১৭৬৩২০ ই-মেইল: moklesur.rahman80@yahoo.com আপিল কর্মকর্তা: মোঃ ফজলুর রহমান ব্যবস্থাপনা পরিচালক, ঢাকা ওয়াসা। ফোন: +৮৮০২৮১৮৯৬২৬ মোবাইলঃ +৮৮০১৭১৩-৫৮১৩৯৭ ইমেইলঃ wswing@lgd.gov.bd",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2025-03-31::t00r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "দায়িত্বপ্রাপ্ত কর্মকর্তা: নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪৫৫ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com তথ্য প্রদানকারী (বিকল্প) দায়িত্বপ্রাপ্ত কর্মকর্তা: মোঃ মোখলেছুর রহমান গবেষণা কর্মকর্তা পরিকল্পনা, পরিবীক্ষণ ও মূল্যায়ন বিভাগ মোবাইলঃ +৮৮০১৭১৬-১৭৬৩২০ ই-মেইল: moklesur.rahman80@yahoo.com আপিল কর্মকর্তা: জনাব মো. শাহজাহান মিয়া ব্যবস্থাপনা পরিচালক, ঢাকা ওয়াসা। ফোন: +৮৮০২৮১৮৯৬২৬ মোবাইলঃ +৮৮০১৭১১৯৮১১২৫ ইমেইলঃ wswing@lgd.gov.bd",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2025-06-30::t00r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "কর্মকর্তা: নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪৫৫ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল",
+     "new": "কর্মকর্তা: নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪৫৫ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল",
+     "old_changed": "প্রশাসন-২",
+     "new_changed": "প্রশাসন-১"
+    },
+    {
+     "old": "ই-মেইল: moklesur.rahman80@yahoo.com আপিল কর্মকর্তা: মোঃ ফজলুর রহমান ব্যবস্থাপনা পরিচালক, ঢাকা ওয়াসা।",
+     "new": "ই-মেইল: moklesur.rahman80@yahoo.com আপিল কর্মকর্তা: জনাব মো. শাহজাহান মিয়া ব্যবস্থাপনা পরিচালক, ঢাকা ওয়াসা।",
+     "old_changed": "মোঃ ফজলুর রহমান",
+     "new_changed": "জনাব মো. শাহজাহান মিয়া"
+    },
+    {
+     "old": "ওয়াসা। ফোন: +৮৮০২৮১৮৯৬২৬ মোবাইলঃ +৮৮০১৭১৩-৫৮১৩৯৭ ইমেইলঃ wswing@lgd.gov.bd",
+     "new": "ওয়াসা। ফোন: +৮৮০২৮১৮৯৬২৬ মোবাইলঃ +৮৮০১৭১১৯৮১১২৫ ইমেইলঃ wswing@lgd.gov.bd",
+     "old_changed": "+৮৮০১৭১৩-৫৮১৩৯৭",
+     "new_changed": "+৮৮০১৭১১৯৮১১২৫"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e77f3af1fe85",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পানির নতুন সংযোগ, মড্স জোন-৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 2,
+     "row": 1,
+     "page": 4,
+     "record_id": "dwasa.org.bd@2025-03-31::t02r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 2,
+     "row": 1,
+     "page": 4,
+     "record_id": "dwasa.org.bd@2025-06-30::t02r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_c94b9e301369",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পানির নতুন সংযোগ, মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 2,
+     "row": 3,
+     "page": 4,
+     "record_id": "dwasa.org.bd@2025-03-31::t02r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 2,
+     "row": 3,
+     "page": 4,
+     "record_id": "dwasa.org.bd@2025-06-30::t02r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_260e908f14d9",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পয়ঃ নতুন সংযোগ, মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 5,
+     "row": 3,
+     "page": 7,
+     "record_id": "dwasa.org.bd@2025-03-31::t05r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 5,
+     "row": 3,
+     "page": 7,
+     "record_id": "dwasa.org.bd@2025-06-30::t05r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_dcf5f87d0679",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পানি নতুন সংযোগ, মড্স জোন- ৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 7,
+     "row": 1,
+     "page": 9,
+     "record_id": "dwasa.org.bd@2025-03-31::t07r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 7,
+     "row": 1,
+     "page": 9,
+     "record_id": "dwasa.org.bd@2025-06-30::t07r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_21d17ddf228f",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পানি নতুন সংযোগ, মড্স জোন- ৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 7,
+     "row": 3,
+     "page": 9,
+     "record_id": "dwasa.org.bd@2025-03-31::t07r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 7,
+     "row": 3,
+     "page": 9,
+     "record_id": "dwasa.org.bd@2025-06-30::t07r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_0ffdd684c918",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পয়ঃ নতুন সংযোগ, মড্স জোন- ৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 10,
+     "row": 2,
+     "page": 12,
+     "record_id": "dwasa.org.bd@2025-03-31::t10r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 10,
+     "row": 2,
+     "page": 12,
+     "record_id": "dwasa.org.bd@2025-06-30::t10r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e0ef2517564c",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পানি সংযোগ, মড্স জোন-৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 11,
+     "row": 2,
+     "page": 13,
+     "record_id": "dwasa.org.bd@2025-03-31::t11r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 11,
+     "row": 2,
+     "page": 13,
+     "record_id": "dwasa.org.bd@2025-06-30::t11r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_b9726755f520",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পানি সংযোগ, মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 11,
+     "row": 4,
+     "page": 13,
+     "record_id": "dwasa.org.bd@2025-03-31::t11r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 11,
+     "row": 4,
+     "page": 13,
+     "record_id": "dwasa.org.bd@2025-06-30::t11r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_9885551d9cb3",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পয়ঃ সংযোগ, মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 14,
+     "row": 1,
+     "page": 16,
+     "record_id": "dwasa.org.bd@2025-03-31::t14r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 14,
+     "row": 1,
+     "page": 16,
+     "record_id": "dwasa.org.bd@2025-06-30::t14r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_55e31a1068ec",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পানির দ্বিতীয় সংযোগ, মড্স জোন-৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 15,
+     "row": 1,
+     "page": 17,
+     "record_id": "dwasa.org.bd@2025-03-31::t15r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 15,
+     "row": 1,
+     "page": 17,
+     "record_id": "dwasa.org.bd@2025-06-30::t15r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_4a4fb2173f61",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পানির দ্বিতীয় সংযোগ, মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 15,
+     "row": 3,
+     "page": 17,
+     "record_id": "dwasa.org.bd@2025-03-31::t15r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 15,
+     "row": 3,
+     "page": 17,
+     "record_id": "dwasa.org.bd@2025-06-30::t15r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e08d35ad1db7",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পানি সংযোগ, মড্স জোন-৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 18,
+     "row": 1,
+     "page": 20,
+     "record_id": "dwasa.org.bd@2025-03-31::t18r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 18,
+     "row": 1,
+     "page": 20,
+     "record_id": "dwasa.org.bd@2025-06-30::t18r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_8d181cc84450",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পানি সংযোগ, মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 18,
+     "row": 3,
+     "page": 20,
+     "record_id": "dwasa.org.bd@2025-03-31::t18r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 18,
+     "row": 3,
+     "page": 20,
+     "record_id": "dwasa.org.bd@2025-06-30::t18r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_4f8076914e15",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পয়ঃ সংযোগ, মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 21,
+     "row": 3,
+     "page": 23,
+     "record_id": "dwasa.org.bd@2025-03-31::t21r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 21,
+     "row": 3,
+     "page": 23,
+     "record_id": "dwasa.org.bd@2025-06-30::t21r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    },
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬, ঢাকা ওয়াসা",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী",
+     "new_changed": "প্রকৌশলী,"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_5ae97839dfb1",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প/বাণিজ্যিক পানির দ্বিতীয় সংযোগ, মড্স জোন ৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 22,
+     "row": 4,
+     "page": 24,
+     "record_id": "dwasa.org.bd@2025-03-31::t22r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 22,
+     "row": 4,
+     "page": 24,
+     "record_id": "dwasa.org.bd@2025-06-30::t22r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪, ঢাকা ওয়াসা।",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা।",
+     "old_changed": "প্রকৌশলী",
+     "new_changed": "প্রকৌশলী,"
+    },
+    {
+     "old": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_f421a2d33077",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প/বাণিজ্যিক পানির দ্বিতীয় সংযোগ, মড্স জোন ৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 23,
+     "row": 2,
+     "page": 25,
+     "record_id": "dwasa.org.bd@2025-03-31::t23r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 23,
+     "row": 2,
+     "page": 25,
+     "record_id": "dwasa.org.bd@2025-06-30::t23r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    },
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬, ঢাকা ওয়াসা",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী",
+     "new_changed": "প্রকৌশলী,"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_2712144acbfd",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ব্যক্তি মালিকানাধীন গভীর নলকূপ স্থাপনের আবেদন পত্র, মড্স জোন ৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪, ঢাকা ওয়াসা ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 25,
+     "row": 3,
+     "page": 27,
+     "record_id": "dwasa.org.bd@2025-03-31::t25r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 25,
+     "row": 3,
+     "page": 27,
+     "record_id": "dwasa.org.bd@2025-06-30::t25r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪, ঢাকা ওয়াসা",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা।",
+     "old_changed": "প্রকৌশলী",
+     "new_changed": "প্রকৌশলী,"
+    },
+    {
+     "old": "প্রকৌশলী মড্স জোন-৪, ঢাকা ওয়াসা ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "ওয়াসা",
+     "new_changed": "ওয়াসা।"
+    },
+    {
+     "old": "ওয়াসা ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_2cfd347f7c22",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ব্যক্তি মালিকানাধীন গভীর নলকূপ স্থাপনের আবেদন পত্র, মড্স জোন ৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 26,
+     "row": 2,
+     "page": 28,
+     "record_id": "dwasa.org.bd@2025-03-31::t26r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 26,
+     "row": 2,
+     "page": 28,
+     "record_id": "dwasa.org.bd@2025-06-30::t26r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_ee4bf13b9dbe",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৩",
+   "field": "required_documents",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "চিঠি/ টেলিফোন (+৮৮-০২-৮১০০৭০৭)/ ওয়াসা লিংক-১৬১৬২",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 29,
+     "row": 2,
+     "page": 31,
+     "record_id": "dwasa.org.bd@2025-03-31::t29r02",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "new": {
+    "value": "চিঠি/ টেলিফোন (+৮৮-০২-৫৫০০৮৭০৭)/ ওয়াসা লিংক-১৬১৬২",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 29,
+     "row": 2,
+     "page": 31,
+     "record_id": "dwasa.org.bd@2025-06-30::t29r02",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "চিঠি/ টেলিফোন (+৮৮-০২-৮১০০৭০৭)/ ওয়াসা লিংক-১৬১৬২",
+     "new": "চিঠি/ টেলিফোন (+৮৮-০২-৫৫০০৮৭০৭)/ ওয়াসা লিংক-১৬১৬২",
+     "old_changed": "(+৮৮-০২-৮১০০৭০৭)/",
+     "new_changed": "(+৮৮-০২-৫৫০০৮৭০৭)/"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e1121954fb49",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৪",
+   "field": "required_documents",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "চিঠি/ টেলিফোন (+৮৮-০২-৪৮০৩২৪৪৫)/ ওয়াসা লিংক-১৬১৬২",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 29,
+     "row": 3,
+     "page": 31,
+     "record_id": "dwasa.org.bd@2025-03-31::t29r03",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "new": {
+    "value": "চিঠি/ টেলিফোন (+৮৮-০২-২২৩৩৭৩৮০২)/ ওয়াসা লিংক-১৬১৬২",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 29,
+     "row": 3,
+     "page": 31,
+     "record_id": "dwasa.org.bd@2025-06-30::t29r03",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "চিঠি/ টেলিফোন (+৮৮-০২-৪৮০৩২৪৪৫)/ ওয়াসা লিংক-১৬১৬২",
+     "new": "চিঠি/ টেলিফোন (+৮৮-০২-২২৩৩৭৩৮০২)/ ওয়াসা লিংক-১৬১৬২",
+     "old_changed": "(+৮৮-০২-৪৮০৩২৪৪৫)/",
+     "new_changed": "(+৮৮-০২-২২৩৩৭৩৮০২)/"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_dec48f84a314",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৪",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 29,
+     "row": 3,
+     "page": 31,
+     "record_id": "dwasa.org.bd@2025-03-31::t29r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 29,
+     "row": 3,
+     "page": 31,
+     "record_id": "dwasa.org.bd@2025-06-30::t29r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪,",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪,",
+     "old_changed": "মোহাম্মাদ বদরুল আলম",
+     "new_changed": "মো: আবিদ হোসেন"
+    },
+    {
+     "old": "মোহাম্মাদ বদরুল আলম নির্বাহী প্রকৌশলী মড্স জোন-৪, ঢাকা ওয়াসা।",
+     "new": "মো: আবিদ হোসেন নির্বাহী প্রকৌশলী, মড্স জোন-৪, ঢাকা ওয়াসা।",
+     "old_changed": "প্রকৌশলী",
+     "new_changed": "প্রকৌশলী,"
+    },
+    {
+     "old": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ pritam61ka@gmail.com",
+     "new": "ওয়াসা। ফোনঃ +৮৮০২৯০০৫১৯ +৮৮০১৮১৯-২২৯৪১৭ abid310@gmail.com",
+     "old_changed": "pritam61ka@gmail.com",
+     "new_changed": "abid310@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_1324db44108d",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৬",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 30,
+     "row": 1,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2025-03-31::t30r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭১৯১৫৬৯ +৮৮০১৮১৯-২২৯৪২০ eemodsz6@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 30,
+     "row": 1,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2025-06-30::t30r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬,",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬,",
+     "old_changed": "মোহাম্মদ এমরানুল ইসলাম",
+     "new_changed": "রাজিব বণিক"
+    },
+    {
+     "old": "মোহাম্মদ এমরানুল ইসলাম নির্বাহী প্রকৌশলী মড্স জোন-৬, ঢাকা ওয়াসা",
+     "new": "রাজিব বণিক নির্বাহী প্রকৌশলী, মড্স জোন-৬, ঢাকা ওয়াসা",
+     "old_changed": "প্রকৌশলী",
+     "new_changed": "প্রকৌশলী,"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_5e711fd8fc80",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৭",
+   "field": "required_documents",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "চিঠি/ টেলিফোন (+৮৮-০২-৭৫৪৮৯৮৫)/ ওয়াসা লিংক-১৬১৬২",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 30,
+     "row": 2,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2025-03-31::t30r02",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "new": {
+    "value": "চিঠি/ টেলিফোন (+৮৮-০২-২২৩৩৪৮৯৮৫)/ ওয়াসা লিংক-১৬১৬২",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 30,
+     "row": 2,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2025-06-30::t30r02",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "চিঠি/ টেলিফোন (+৮৮-০২-৭৫৪৮৯৮৫)/ ওয়াসা লিংক-১৬১৬২",
+     "new": "চিঠি/ টেলিফোন (+৮৮-০২-২২৩৩৪৮৯৮৫)/ ওয়াসা লিংক-১৬১৬২",
+     "old_changed": "(+৮৮-০২-৭৫৪৮৯৮৫)/",
+     "new_changed": "(+৮৮-০২-২২৩৩৪৮৯৮৫)/"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_1c832398f2b5",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "মিটার পরীÿা রাজস্ব জোন ২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ মিজানুর রহমান রাজস্ব কর্মকর্তা রাজস্ব জোন-২ ফোন: +৮৮০২৭৩১৫২৪৯ ০১৫৫-০০৭৮৬০২ revenuezone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 31,
+     "row": 4,
+     "page": 33,
+     "record_id": "dwasa.org.bd@2025-03-31::t31r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মো: রুহুল আমিন রাজস্ব কর্মকর্তা রাজস্ব জোন-২ ফোন: +৮৮০২৭৩১৫২৪৯ ০১৫৫-০০৭৮৬০২ revenuezone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 31,
+     "row": 4,
+     "page": 33,
+     "record_id": "dwasa.org.bd@2025-06-30::t31r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ মিজানুর রহমান রাজস্ব কর্মকর্তা রাজস্ব জোন-২",
+     "new": "মো: রুহুল আমিন রাজস্ব কর্মকর্তা রাজস্ব জোন-২",
+     "old_changed": "মোঃ মিজানুর রহমান",
+     "new_changed": "মো: রুহুল আমিন"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_2c91c40e7106",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "মিটার পরীÿা রাজস্ব জোন ৩",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "তানবীর আহমেদ সিদ্দীকী উপ-প্রধান রাজস্ব কর্মকর্তা রাজস্ব জোন-৩ ফোনঃ +৮৮০২৮১০০৫০৩ ০১৫৫-০০৭৮৬০৩ rev3.dwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 32,
+     "row": 1,
+     "page": 34,
+     "record_id": "dwasa.org.bd@2025-03-31::t32r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "শেখ ফেরদৌস হোসেন চৌধুরী রাজস্ব কর্মকর্তা রাজস্ব জোন-৩ ফোনঃ +৮৮০২৮১০০৫০৩ ০১৫৫-০০৭৮৬০৩ rev3.dwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 32,
+     "row": 1,
+     "page": 34,
+     "record_id": "dwasa.org.bd@2025-06-30::t32r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "তানবীর আহমেদ সিদ্দীকী উপ-প্রধান রাজস্ব কর্মকর্তা রাজস্ব জোন-৩",
+     "new": "শেখ ফেরদৌস হোসেন চৌধুরী রাজস্ব কর্মকর্তা রাজস্ব জোন-৩",
+     "old_changed": "তানবীর আহমেদ সিদ্দীকী উপ-প্রধান",
+     "new_changed": "শেখ ফেরদৌস হোসেন চৌধুরী"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_dbf0f76a7fe0",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "মিটার পরীÿা রাজস্ব জোন ১০",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-প্রধান রাজস্ব কর্মকর্তা রাজস্ব জোন-১০ ফোন: +৮৮০২৯০২৭২৭২ ০১৫৫-০০৭৮৬১০ rz10.dwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 33,
+     "row": 4,
+     "page": 35,
+     "record_id": "dwasa.org.bd@2025-03-31::t33r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "তানবীর আহমেদ সিদ্দীকী উপ-প্রধান রাজস্ব কর্মকর্তা রাজস্ব জোন-১০ ফোন: +৮৮০২৯০২৭২৭২ ০১৫৫-০০৭৮৬১০ rz10.dwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 33,
+     "row": 4,
+     "page": 35,
+     "record_id": "dwasa.org.bd@2025-06-30::t33r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ ইব্রাহীম খলিল উপ-প্রধান রাজস্ব কর্মকর্তা রাজস্ব",
+     "new": "তানবীর আহমেদ সিদ্দীকী উপ-প্রধান রাজস্ব কর্মকর্তা রাজস্ব",
+     "old_changed": "মোঃ ইব্রাহীম খলিল",
+     "new_changed": "তানবীর আহমেদ সিদ্দীকী"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_54618f2fd97c",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ঠিকাদার তালিকাভূক্তি, শ্রেণী উন্নীত করণ ও নবায়ন (আবেদন ফরম ক্রয়)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 34,
+     "row": 1,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-03-31::t34r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 34,
+     "row": 1,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-06-30::t34r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_6bd41e11d28f",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "১ম শ্রেণী ঠিকাদারী লাইসেন্স নবায়ন",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 34,
+     "row": 2,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-03-31::t34r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 34,
+     "row": 2,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-06-30::t34r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_5a36ef5cbf15",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "২য় শ্রেণী ঠিকাদারী লাইসেন্স নবায়ন",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 34,
+     "row": 3,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-03-31::t34r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 34,
+     "row": 3,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-06-30::t34r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_7b7721851312",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "৩য় শ্রেণী ঠিকাদারী লাইসেন্স নবায়ন",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 34,
+     "row": 4,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-03-31::t34r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 34,
+     "row": 4,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2025-06-30::t34r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_fc3d2a43b4f7",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ঠিকাদার তালিকাভূক্তি ১ম শ্রেণী",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 35,
+     "row": 1,
+     "page": 37,
+     "record_id": "dwasa.org.bd@2025-03-31::t35r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 35,
+     "row": 1,
+     "page": 37,
+     "record_id": "dwasa.org.bd@2025-06-30::t35r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_38caa506a6d4",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ঠিকাদার তালিকাভূক্তি ২য় শ্রেণী",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 35,
+     "row": 2,
+     "page": 37,
+     "record_id": "dwasa.org.bd@2025-03-31::t35r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 35,
+     "row": 2,
+     "page": 37,
+     "record_id": "dwasa.org.bd@2025-06-30::t35r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_27e2bdd4b604",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ঠিকাদার তালিকাভূক্তি ৩য় শ্রেণী",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 36,
+     "row": 1,
+     "page": 38,
+     "record_id": "dwasa.org.bd@2025-03-31::t36r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 36,
+     "row": 1,
+     "page": 38,
+     "record_id": "dwasa.org.bd@2025-06-30::t36r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e5b3170c8765",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শ্রেণী উন্নীত করণ ১ম শ্রেণী",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 36,
+     "row": 2,
+     "page": 38,
+     "record_id": "dwasa.org.bd@2025-03-31::t36r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 36,
+     "row": 2,
+     "page": 38,
+     "record_id": "dwasa.org.bd@2025-06-30::t36r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_0f95fd78fd11",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শ্রেণী উন্নীত করণ ২য় শ্রেণী",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 37,
+     "row": 1,
+     "page": 39,
+     "record_id": "dwasa.org.bd@2025-03-31::t37r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 37,
+     "row": 1,
+     "page": 39,
+     "record_id": "dwasa.org.bd@2025-06-30::t37r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_60c34aadaccf",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "১) সাদা কাগজে উপ-ব্যবস্থাপনা পরিচালক বরাবরে যথাযথ কর্তৃপÿের মাধ্যমে আবেদন ২) সাধারণ ভবিষ্য তহবিলে সর্বশেষ জমাকৃত অর্থের হিসাব বিবরণী (হিসাব বিভাগ সরবরাহ করবে)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 39,
+     "row": 0,
+     "page": 40,
+     "record_id": "dwasa.org.bd@2025-03-31::t39r00",
+     "field": "responsible_officer",
+     "labels": [
+      "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 39,
+     "row": 0,
+     "page": 40,
+     "record_id": "dwasa.org.bd@2025-06-30::t39r00",
+     "field": "responsible_officer",
+     "labels": [
+      "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_01cf01e89e76",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "১) সাদা কাগজে ব্যবস্থাপনা পরিচালক বরাবরে যথাযথ কর্তৃপÿের মাধ্যমে আবেদন ২) সাধারণ ভবিষ্য তহবিলে সর্বশেষ জমাকৃত অর্থের হিসাব বিবরণী (হিসাব বিভাগ সরবরাহ করবে)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 39,
+     "row": 1,
+     "page": 40,
+     "record_id": "dwasa.org.bd@2025-03-31::t39r01",
+     "field": "responsible_officer",
+     "labels": [
+      "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 39,
+     "row": 1,
+     "page": 40,
+     "record_id": "dwasa.org.bd@2025-06-30::t39r01",
+     "field": "responsible_officer",
+     "labels": [
+      "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_b186a0eaa08f",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "১) সাদা কাগজে উপ-ব্যবস্থাপনা পরিচালক বরাবরে যথাযথ কর্তৃপÿের মাধ্যমে আবেদন ২) সাধারণ ভবিষ্য তহবিলে সর্বশেষ জমাকৃত অর্থের হিসাব বিবরণী (হিসাব বিভাগ সরবরাহ করবে)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 39,
+     "row": 2,
+     "page": 40,
+     "record_id": "dwasa.org.bd@2025-03-31::t39r02",
+     "field": "responsible_officer",
+     "labels": [
+      "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 39,
+     "row": 2,
+     "page": 40,
+     "record_id": "dwasa.org.bd@2025-06-30::t39r02",
+     "field": "responsible_officer",
+     "labels": [
+      "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_69f4cdb7d327",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গৃহ-নিমার্ণ অগ্রিম মঞ্জুর",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব শ্রম ও কল্যাণ বিভাগ ফোন:+৮৮০২৮১৮৯২০১ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: riaddwasa1982@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 40,
+     "row": 1,
+     "page": 41,
+     "record_id": "dwasa.org.bd@2025-03-31::t40r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 40,
+     "row": 1,
+     "page": 41,
+     "record_id": "dwasa.org.bd@2025-06-30::t40r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব শ্রম ও কল্যাণ",
+     "new": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "শাহিদা কানিজ"
+    },
+    {
+     "old": "শ্রম ও কল্যাণ বিভাগ ফোন:+৮৮০২৮১৮৯২০১ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: riaddwasa1982@gmail.com",
+     "new": "শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "ফোন:+৮৮০২৮১৮৯২০১ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: riaddwasa1982@gmail.com",
+     "new_changed": "+৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e49f62bffd4c",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "কম্পিউটার ক্রয় অগ্রিম মঞ্জুর (১ম-৯ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 40,
+     "row": 2,
+     "page": 41,
+     "record_id": "dwasa.org.bd@2025-03-31::t40r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 40,
+     "row": 2,
+     "page": 41,
+     "record_id": "dwasa.org.bd@2025-06-30::t40r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_ec69e4df74ff",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শ্রান্ত্মি বিনোদন ছুটি মঞ্জুর (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 40,
+     "row": 3,
+     "page": 41,
+     "record_id": "dwasa.org.bd@2025-03-31::t40r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 40,
+     "row": 3,
+     "page": 41,
+     "record_id": "dwasa.org.bd@2025-06-30::t40r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_558b972f5644",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "মাতৃত্বকালীন ছুটি মঞ্জুর (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 41,
+     "row": 1,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-03-31::t41r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 40,
+     "row": 5,
+     "page": 41,
+     "record_id": "dwasa.org.bd@2025-06-30::t40r05",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_a81b19a25e4f",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "মাতৃত্বকালীন ছুটি মঞ্জুর (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 41,
+     "row": 2,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-03-31::t41r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 41,
+     "row": 1,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-06-30::t41r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_ccdeda2b4b7c",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অসাধারণ ছুটি মঞ্জুর (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 41,
+     "row": 3,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-03-31::t41r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 41,
+     "row": 2,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-06-30::t41r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_32227957d745",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অসাধারণ ছুটি মঞ্জুর (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 41,
+     "row": 4,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-03-31::t41r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 41,
+     "row": 3,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-06-30::t41r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_2e3ab2ff6ddc",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অর্জিত ছুটি মঞ্জুর (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 42,
+     "row": 1,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-03-31::t42r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 41,
+     "row": 4,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-06-30::t41r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_6abd557fecd1",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অর্জিত ছুটি মঞ্জুর (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 42,
+     "row": 2,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-03-31::t42r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 41,
+     "row": 5,
+     "page": 42,
+     "record_id": "dwasa.org.bd@2025-06-30::t41r05",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d23edd149662",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "চিকিৎসা ছুটি মঞ্জুর (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 42,
+     "row": 3,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-03-31::t42r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 42,
+     "row": 1,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-06-30::t42r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_b7cf15137d1c",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "চিকিৎসা ছুটি মঞ্জুর (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 42,
+     "row": 4,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-03-31::t42r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 42,
+     "row": 2,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-06-30::t42r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_f7bc457106ef",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "বহিঃ বাংলাদেশ ছুটি মঞ্জুর (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 43,
+     "row": 1,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-03-31::t43r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 42,
+     "row": 3,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-06-30::t42r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_bfd233fea3f3",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "বহিঃ বাংলাদেশ ছুটি মঞ্জুর (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 43,
+     "row": 2,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-03-31::t43r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 42,
+     "row": 4,
+     "page": 43,
+     "record_id": "dwasa.org.bd@2025-06-30::t42r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d10fe237d4c2",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অধ্যয়ন ছুটি (দেশের অভ্যন্ত্মরে) (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 43,
+     "row": 3,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-03-31::t43r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 43,
+     "row": 1,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-06-30::t43r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_034791a8e31d",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অধ্যয়ন ছুটি (দেশের অভ্যন্ত্মরে) (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 43,
+     "row": 4,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-03-31::t43r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 43,
+     "row": 2,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-06-30::t43r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_471d26c83922",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অধ্যয়ন ছুটি (বহিঃ বাংলাদেশ) (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 44,
+     "row": 1,
+     "page": 45,
+     "record_id": "dwasa.org.bd@2025-03-31::t44r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 43,
+     "row": 3,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-06-30::t43r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e58a94a96f82",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অধ্যয়ন ছুটি (বহিঃ বাংলাদেশ) (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 44,
+     "row": 2,
+     "page": 45,
+     "record_id": "dwasa.org.bd@2025-03-31::t44r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 43,
+     "row": 4,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-06-30::t43r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_1bb434d5a1d4",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ল্যাম্প গ্রান্ট, অবসর ও পিআরএল মঞ্জুর",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 44,
+     "row": 3,
+     "page": 45,
+     "record_id": "dwasa.org.bd@2025-03-31::t44r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 43,
+     "row": 5,
+     "page": 44,
+     "record_id": "dwasa.org.bd@2025-06-30::t43r05",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_0048312e7999",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আনুতোষিক ও পেনশন মঞ্জুর",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 45,
+     "row": 1,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-03-31::t45r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 44,
+     "row": 1,
+     "page": 45,
+     "record_id": "dwasa.org.bd@2025-06-30::t44r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_0831716cbcaf",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পাসপোর্ট তৈরির এনওসি প্রদান (১-১০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 45,
+     "row": 2,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-03-31::t45r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 44,
+     "row": 2,
+     "page": 45,
+     "record_id": "dwasa.org.bd@2025-06-30::t44r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আলমগীর হোসেন উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "new": "নুরুজ্জামান মিয়াজী উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭",
+     "old_changed": "মোঃ আলমগীর হোসেন",
+     "new_changed": "নুরুজ্জামান মিয়াজী"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-১ ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "+৮৮০১৯১১৯১৭৩৫৫",
+     "new_changed": "+৮৮০১৮৪৯৪৯৯৯৬৫"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০৭ +৮৮০১৮৪৯৪৯৯৯৬৫ ইমেইল: apu418@gmail.com",
+     "old_changed": "dsalamgir@yahoo.com",
+     "new_changed": "apu418@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_60d08570dad3",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পাসপোর্ট তৈরির এনওসি প্রদান (১১-২০ম গ্রেড)",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 45,
+     "row": 3,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-03-31::t45r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 44,
+     "row": 3,
+     "page": 45,
+     "record_id": "dwasa.org.bd@2025-06-30::t44r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শাহিদা কানিজ উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "new": "মোঃ ইব্রাহীম খলিল উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১",
+     "old_changed": "শাহিদা কানিজ",
+     "new_changed": "মোঃ ইব্রাহীম খলিল"
+    },
+    {
+     "old": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "উপ-সচিব, প্রশাসন-২ ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "+৮৮০১৭২০২৬৬৯৫৮",
+     "new_changed": "+৮৮০১৬১৯৪৬৯৪৭৭"
+    },
+    {
+     "old": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল: shahidakaniz2005@yahoo.com",
+     "new": "ফোন: +৮৮০২৫৫০১২৪০১ +৮৮০১৬১৯৪৬৯৪৭৭ ইমেইল: ibrahim13177@gmail.com",
+     "old_changed": "shahidakaniz2005@yahoo.com",
+     "new_changed": "ibrahim13177@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_1d82486c4066",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "বাসা বরাদ্দকরণ",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শহিদুল ইসলাম উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৫৫৭০৩০২৪৫ ইমেইল: shahiddu_510@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 45,
+     "row": 4,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-03-31::t45r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 44,
+     "row": 4,
+     "page": 45,
+     "record_id": "dwasa.org.bd@2025-06-30::t44r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শহিদুল ইসলাম উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮",
+     "new": "মোঃ আলমগীর হোসেন উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮",
+     "old_changed": "শহিদুল ইসলাম",
+     "new_changed": "মোঃ আলমগীর হোসেন"
+    },
+    {
+     "old": "উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৫৫৭০৩০২৪৫ ইমেইল: shahiddu_510@yahoo.com",
+     "new": "উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "old_changed": "+৮৮০১৫৫৭০৩০২৪৫",
+     "new_changed": "+৮৮০১৯১১৯১৭৩৫৫"
+    },
+    {
+     "old": "সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৫৫৭০৩০২৪৫ ইমেইল: shahiddu_510@yahoo.com",
+     "new": "সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "old_changed": "shahiddu_510@yahoo.com",
+     "new_changed": "dsalamgir@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_67481e9dfe6e",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "বাস/মাইক্রোবাস বরাদ্দকরণ",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "শহিদুল ইসলাম উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৫৫৭০৩০২৪৫ ইমেইল: shahiddu_510@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 46,
+     "row": 1,
+     "page": 47,
+     "record_id": "dwasa.org.bd@2025-03-31::t46r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ আলমগীর হোসেন উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 45,
+     "row": 1,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-06-30::t45r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "শহিদুল ইসলাম উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮",
+     "new": "মোঃ আলমগীর হোসেন উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮",
+     "old_changed": "শহিদুল ইসলাম",
+     "new_changed": "মোঃ আলমগীর হোসেন"
+    },
+    {
+     "old": "উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৫৫৭০৩০২৪৫ ইমেইল: shahiddu_510@yahoo.com",
+     "new": "উপ-সচিব কমন সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "old_changed": "+৮৮০১৫৫৭০৩০২৪৫",
+     "new_changed": "+৮৮০১৯১১৯১৭৩৫৫"
+    },
+    {
+     "old": "সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৫৫৭০৩০২৪৫ ইমেইল: shahiddu_510@yahoo.com",
+     "new": "সার্ভিস ফোন:+৮৮০২৫৫০১২৪০৮ +৮৮০১৯১১৯১৭৩৫৫ ইমেইল: dsalamgir@yahoo.com",
+     "old_changed": "shahiddu_510@yahoo.com",
+     "new_changed": "dsalamgir@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_6ec32ac21dc2",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "কর্মচারীদের সন্ত্মানদের শিÿা বৃত্তি প্রদান",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 46,
+     "row": 2,
+     "page": 47,
+     "record_id": "dwasa.org.bd@2025-03-31::t46r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 45,
+     "row": 2,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-06-30::t45r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ",
+     "new": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ",
+     "old_changed": "নুরুজ্জামান মিয়াজী",
+     "new_changed": "শাহিদা কানিজ"
+    },
+    {
+     "old": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "+৮৮০১৮৪৯-৪৯৯৯৬৫",
+     "new_changed": "+৮৮০১৭২০২৬৬৯৫৮"
+    },
+    {
+     "old": "+৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "+৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "apu418@gmail.com",
+     "new_changed": "shahidakaniz2005@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_f1e45528ef88",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "চিকিৎসার জন্য অনুদান",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 46,
+     "row": 3,
+     "page": 47,
+     "record_id": "dwasa.org.bd@2025-03-31::t46r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 45,
+     "row": 3,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-06-30::t45r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ",
+     "new": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ",
+     "old_changed": "নুরুজ্জামান মিয়াজী",
+     "new_changed": "শাহিদা কানিজ"
+    },
+    {
+     "old": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "+৮৮০১৮৪৯-৪৯৯৯৬৫",
+     "new_changed": "+৮৮০১৭২০২৬৬৯৫৮"
+    },
+    {
+     "old": "+৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "+৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "apu418@gmail.com",
+     "new_changed": "shahidakaniz2005@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d66f1e8b7007",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "মরদেহ দাফন-কাফন ও সৎকারের জন্য অনুদান",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 46,
+     "row": 4,
+     "page": 47,
+     "record_id": "dwasa.org.bd@2025-03-31::t46r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 45,
+     "row": 4,
+     "page": 46,
+     "record_id": "dwasa.org.bd@2025-06-30::t45r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ",
+     "new": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ",
+     "old_changed": "নুরুজ্জামান মিয়াজী",
+     "new_changed": "শাহিদা কানিজ"
+    },
+    {
+     "old": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "+৮৮০১৮৪৯-৪৯৯৯৬৫",
+     "new_changed": "+৮৮০১৭২০২৬৬৯৫৮"
+    },
+    {
+     "old": "+৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "+৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "apu418@gmail.com",
+     "new_changed": "shahidakaniz2005@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_5efbd888ec47",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ক্রীড়া ও সাংস্কৃতিক বিকাশে অনুদান",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-03-31.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-03-31",
+     "table": 47,
+     "row": 1,
+     "page": 48,
+     "record_id": "dwasa.org.bd@2025-03-31::t47r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2025-06-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2025-06-30",
+     "table": 46,
+     "row": 1,
+     "page": 47,
+     "record_id": "dwasa.org.bd@2025-06-30::t46r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "নুরুজ্জামান মিয়াজী উপ-সচিব শ্রম ও কল্যাণ",
+     "new": "শাহিদা কানিজ উপ-সচিব শ্রম ও কল্যাণ",
+     "old_changed": "নুরুজ্জামান মিয়াজী",
+     "new_changed": "শাহিদা কানিজ"
+    },
+    {
+     "old": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "ও কল্যাণ বিভাগ +৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "+৮৮০১৮৪৯-৪৯৯৯৬৫",
+     "new_changed": "+৮৮০১৭২০২৬৬৯৫৮"
+    },
+    {
+     "old": "+৮৮০২৮১৮৯২০১ +৮৮০১৮৪৯-৪৯৯৯৬৫ ইমেইল : apu418@gmail.com",
+     "new": "+৮৮০২৮১৮৯২০১ +৮৮০১৭২০২৬৬৯৫৮ ইমেইল : shahidakaniz2005@yahoo.com",
+     "old_changed": "apu418@gmail.com",
+     "new_changed": "shahidakaniz2005@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_3788ef948a00",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "দায়িত্বপ্রাপ্ত কর্মকর্তা সমাধান দিতে না পারলে",
+   "field": null,
+   "kind": "added",
+   "change_type": "service_added",
+   "old": null,
+   "new": {
+    "record_id": "dwasa.org.bd@2025-06-30::t49r00"
+   },
+   "change_id": "chg_dd5f774e45d8",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "অভিযোগ নিস্পত্তি কর্মকর্তা নির্দিষ্ট সময়ে সমাধান দিতে না পারলে",
+   "field": null,
+   "kind": "added",
+   "change_type": "service_added",
+   "old": null,
+   "new": {
+    "record_id": "dwasa.org.bd@2025-06-30::t49r01"
+   },
+   "change_id": "chg_90cb4d96a482",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আপিল কর্মকর্তা নির্দিষ্ট সময়ে সমাধান দিতে ব্যর্থ হলে",
+   "field": null,
+   "kind": "added",
+   "change_type": "service_added",
+   "old": null,
+   "new": {
+    "record_id": "dwasa.org.bd@2025-06-30::t49r02"
+   },
+   "change_id": "chg_315dc046f2a1",
+   "host": "dwasa.org.bd",
+   "from_version": "2025-03-31",
+   "to_version": "2025-06-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  }
+ ]
+}

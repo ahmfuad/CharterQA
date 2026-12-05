@@ -1,0 +1,9 @@
+{
+ "threshold": 0.00017664081201440785,
+ "rule": "3rd percentile of P(in scope) over in-scope dev (name-given 1311 + name-free 894)",
+ "answered_at_threshold": {
+  "dev": 1.0,
+  "dev_namefree": 0.9250559284116331
+ },
+ "frozen_threshold": 0.0009424071308126236
+}

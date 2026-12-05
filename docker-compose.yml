@@ -1,0 +1,35 @@
+# CharterQA on a VPS. Keys live in ./.env (chmod 600).
+#   behind an existing nginx (nginx.conf):  docker compose up -d --build     -> 127.0.0.1:${APP_PORT}
+#   empty VPS, Caddy for automatic HTTPS of $DOMAIN:     docker compose --profile caddy up -d --build
+services:
+  app:
+    build: .
+    image: charterqa
+    restart: unless-stopped
+    env_file: .env
+    ports: ["127.0.0.1:${APP_PORT:-8077}:7860"]     # loopback only; the reverse proxy is the public side
+    mem_limit: 1500m                                  # index ~0.9 GB; never starve other services on the host
+    volumes:                                          # office-console state survives rebuilds
+      - ./state/decisions.jsonl:/app/drift/decisions.jsonl
+      - ./state/published.jsonl:/app/drift/published.jsonl
+      - ./state/uploads:/app/uploads
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:7860/healthz')"]
+      interval: 30s
+      timeout: 5s
+      start_period: 120s
+  caddy:
+    profiles: ["caddy"]
+    image: caddy:2.8
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAIN: ${DOMAIN:-:80}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [app]
+volumes:
+  caddy_data: {}
+  caddy_config: {}

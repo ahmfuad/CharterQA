@@ -1,0 +1,12 @@
+{
+ "_doc": "Runtime thresholds for system/pipeline.py. Tune ONLY on the dev split (AGENTS.md invariant 8); record the dev run id that justified each value.",
+ "top_k": 20,
+ "abstain_threshold": null,
+ "clarify_margin": 0.02,
+ "office_slot": true,
+ "_tuned_on": "clarify_margin=0.02 chosen on dev sweep (eval/results/system-dev-m*): 0->0.635, 0.02->0.668 final acc at 15% clarification rate and 2.8% unnecessary; larger margins add <=1 point at 2-9x more questions. abstain_threshold not tuned yet (needs out-of-scope dev items). | clarify_margin_precomputed_rrf=0.01 for RRF first stage (scores ~1/(60+rank), compressed): dev sweep 0->0.858, 0.005->0.870, 0.01->0.879 (8.2% unnecessary), 0.02->0.891 but 22.6% unnecessary. | clarify_margin_precomputed_rerank=0.002 (reranker logits -> sigmoid; probabilities saturate, so margins are tiny): dev name-given 0->0.841 (3.3% unnec), 0.002->0.870 (10.1%); name-free 0->0.490, 0.002->0.501 (7.4%). Margin-based triggering is crude on saturated scores; a calibrated top-1-correctness classifier is future work. | clarify_margin_ltr=1.0 (absolute margin on LambdaRank scores): dev sweep with OOF ltr_full rankings + OOF reader: 0->final 0.926 / answer 0.905 (1.9% unnecessary), 0.5->0.934/0.912 (2.1%), 1.0->0.940/0.918 (2.7%), 1.5->0.943/0.921 (3.6%); 1.0 chosen (diminishing returns). Abstention: models/abstain*.pkl, threshold = OOF 3rd percentile of P(in scope) on dev (97% in-scope coverage; eval/results/abstain-dev).",
+ "clarify_margin_precomputed_rrf": 0.01,
+ "clarify_margin_precomputed_rerank": 0.002,
+ "default_first_stage": "learned ranker (system/ranker.py): romanized + office-linked lexical first stage, LambdaRank; + BGE-M3 / bge-reranker-v2-m3 features when a GPU is available (eval: ltr_full). Dev Hit@1 lexical 0.915 / full 0.923 (OOF).",
+ "clarify_margin_ltr": 1.0
+}

@@ -1,0 +1,43 @@
+{
+ "lexical": [
+  "name_c_norm",
+  "name_c_rrf",
+  "full_w_norm",
+  "full_w_rrf",
+  "rom_c_norm",
+  "rom_c_rrf",
+  "svc_c_norm",
+  "svc_c_rrf",
+  "romsvc_c_norm",
+  "romsvc_c_rrf",
+  "off_bn",
+  "off_rom",
+  "off_top1",
+  "in_office_rank_rrf"
+ ],
+ "full": [
+  "name_c_norm",
+  "name_c_rrf",
+  "full_w_norm",
+  "full_w_rrf",
+  "rom_c_norm",
+  "rom_c_rrf",
+  "svc_c_norm",
+  "svc_c_rrf",
+  "romsvc_c_norm",
+  "romsvc_c_rrf",
+  "off_bn",
+  "off_rom",
+  "off_top1",
+  "in_office_rank_rrf",
+  "dense_bn",
+  "dense_raw",
+  "ce_bn",
+  "ce_raw",
+  "ce_max",
+  "ce_gap",
+  "ce_rank",
+  "dense_gap",
+  "dense_rank"
+ ]
+}

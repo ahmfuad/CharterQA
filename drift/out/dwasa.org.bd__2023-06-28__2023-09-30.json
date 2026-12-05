@@ -1,0 +1,2242 @@
+{
+ "stats": {
+  "equal": 736,
+  "text": 26,
+  "numeric": 12,
+  "services_old": 158,
+  "services_new": 158,
+  "aligned": 158,
+  "services_added": 0,
+  "services_removed": 0
+ },
+ "changes": [
+  {
+   "service_name": "তথ্য অধিকার আইন, ২০০৯ অনুযায়ী চাহিত তথ্য প্রদান",
+   "field": "required_documents",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "১. তথ্য অধিকার আইন ২০০৯ এ উলি­খিত নির্ধারিত ফরমে/ ফরমেট এ আবেদন করতে হবে ২. প্রাপ্তিস্থান: (ক) থথ্য কসমশনের ওয়েবসাইট www.infocom.gov.bd (খ) ঢাকা ওয়াসার ওয়েবসাইট www.dwasa.org.bd (গ) দায়িত্বপ্রাপ্ত কর্মকর্তা, আরটিআই",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2023-06-28::t00r01",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "new": {
+    "value": "১. তথ্য অধিকার আইন ২০০৯ এ উলি­খিত নির্ধারিত ফরমে/ ফরমেট এ আবেদন করতে হবে ২. প্রাপ্তিস্থান: (ক) তথ্য কসমশনের ওয়েবসাইট www.infocom.gov.bd (খ) ঢাকা ওয়াসার ওয়েবসাইট www.dwasa.org.bd (গ) দায়িত্বপ্রাপ্ত কর্মকর্তা, আরটিআই",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2023-09-30::t00r01",
+     "field": "required_documents",
+     "labels": [
+      "প্রয়োজনীয় কাগজপত্র ও প্রাপ্তিস্থান"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "হবে ২. প্রাপ্তিস্থান: (ক) থথ্য কসমশনের ওয়েবসাইট www.infocom.gov.bd (খ)",
+     "new": "হবে ২. প্রাপ্তিস্থান: (ক) তথ্য কসমশনের ওয়েবসাইট www.infocom.gov.bd (খ)",
+     "old_changed": "থথ্য",
+     "new_changed": "তথ্য"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d85ad91875aa",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "তথ্য অধিকার আইন, ২০০৯ অনুযায়ী চাহিত তথ্য প্রদান",
+   "field": "procedure",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "প্রতিশ্রুতিসেবা প্রত্যাশীগণের নিকট হতে লিখিত বা ইলেকট্রনিক মাধ্যমে বা ই-মেইল সুনির্দিষ্ট তথ্য চেয়ে আবেদন প্রাপ্তির পর যাচিত তথ্য সংরক্ষিত থাকলে তা কাঙ্িক্ষত মাধ্যমে (ডাকযোগে বা ই-মেইলে) প্রদান করণ; তবে ইপ্সিত তথ্য অধীনস্থ দপ্তর/সংস্থা/প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/সংস্থা/প্রতিষ্ঠান হতে সংগ্রহপূর্বক প্রদান করণ।",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2023-06-28::t00r01",
+     "field": "procedure",
+     "labels": [
+      "সেবা প্রদান পদ্ধতি"
+     ]
+    }
+   },
+   "new": {
+    "value": "প্রতিশ্রুত সেবা প্রত্যাশীগণের নিকট হতে লিখিত বা ইলেকট্রনিক মাধ্যমে বা ই-মেইলে সুনির্দিষ্ট তথ্য চেয়ে আবেদন প্রাপ্তির পর যাচিত তথ্য সংরক্ষিত থাকলে তা কাঙ্িক্ষত মাধ্যমে (ডাকযোগে বা ই-মেইলে) প্রদান করণ; তবে ইপ্সিত তথ্য অধীনস্থ দপ্তর/ সংস্থা/ প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/ সংস্থা/ প্রতিষ্ঠান হতে সংগ্রহপূর্বক প্রদান করণ।",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 0,
+     "row": 1,
+     "page": 2,
+     "record_id": "dwasa.org.bd@2023-09-30::t00r01",
+     "field": "procedure",
+     "labels": [
+      "সেবা প্রদান পদ্ধতি"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "প্রতিশ্রুতিসেবা প্রত্যাশীগণের নিকট হতে লিখিত",
+     "new": "প্রতিশ্রুত সেবা প্রত্যাশীগণের নিকট হতে লিখিত",
+     "old_changed": "প্রতিশ্রুতিসেবা",
+     "new_changed": "প্রতিশ্রুত সেবা"
+    },
+    {
+     "old": "বা ইলেকট্রনিক মাধ্যমে বা ই-মেইল সুনির্দিষ্ট তথ্য চেয়ে আবেদন",
+     "new": "বা ইলেকট্রনিক মাধ্যমে বা ই-মেইলে সুনির্দিষ্ট তথ্য চেয়ে আবেদন",
+     "old_changed": "ই-মেইল",
+     "new_changed": "ই-মেইলে"
+    },
+    {
+     "old": "তবে ইপ্সিত তথ্য অধীনস্থ দপ্তর/সংস্থা/প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/সংস্থা/প্রতিষ্ঠান",
+     "new": "তবে ইপ্সিত তথ্য অধীনস্থ দপ্তর/ সংস্থা/ প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/",
+     "old_changed": "দপ্তর/সংস্থা/প্রতিষ্ঠান",
+     "new_changed": "দপ্তর/ সংস্থা/ প্রতিষ্ঠান"
+    },
+    {
+     "old": "দপ্তর/সংস্থা/প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/সংস্থা/প্রতিষ্ঠান হতে সংগ্রহপূর্বক প্রদান করণ।",
+     "new": "প্রতিষ্ঠান সংশি­ষ্ট হলে সংশি­ষ্ট দপ্তর/ সংস্থা/ প্রতিষ্ঠান হতে সংগ্রহপূর্বক প্রদান করণ।",
+     "old_changed": "দপ্তর/সংস্থা/প্রতিষ্ঠান",
+     "new_changed": "দপ্তর/ সংস্থা/ প্রতিষ্ঠান"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_3fb0afdac76f",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পানির নতুন সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 1,
+     "row": 2,
+     "page": 3,
+     "record_id": "dwasa.org.bd@2023-06-28::t01r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 1,
+     "row": 2,
+     "page": 3,
+     "record_id": "dwasa.org.bd@2023-09-30::t01r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_0b21de1c9d8a",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পানির নতুন সংযোগ, মড্স জোন-৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 3,
+     "row": 1,
+     "page": 5,
+     "record_id": "dwasa.org.bd@2023-06-28::t03r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 3,
+     "row": 1,
+     "page": 5,
+     "record_id": "dwasa.org.bd@2023-09-30::t03r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_80b38691c9f1",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পানির নতুন সংযোগ, মড্স জোন-৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 3,
+     "row": 2,
+     "page": 5,
+     "record_id": "dwasa.org.bd@2023-06-28::t03r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 3,
+     "row": 2,
+     "page": 5,
+     "record_id": "dwasa.org.bd@2023-09-30::t03r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মণ্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_8253e94fb094",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পানির নতুন সংযোগ, মড্স জোন-৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 3,
+     "row": 3,
+     "page": 5,
+     "record_id": "dwasa.org.bd@2023-06-28::t03r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 3,
+     "row": 3,
+     "page": 5,
+     "record_id": "dwasa.org.bd@2023-09-30::t03r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_a6d5ce06ed9c",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "আবাসিক পয়ঃ নতুন সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 4,
+     "row": 3,
+     "page": 6,
+     "record_id": "dwasa.org.bd@2023-06-28::t04r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 4,
+     "row": 3,
+     "page": 6,
+     "record_id": "dwasa.org.bd@2023-09-30::t04r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_25ab45fcf082",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পানি নতুন সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 6,
+     "row": 2,
+     "page": 8,
+     "record_id": "dwasa.org.bd@2023-06-28::t06r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 6,
+     "row": 2,
+     "page": 8,
+     "record_id": "dwasa.org.bd@2023-09-30::t06r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_54c82e98574c",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পানি নতুন সংযোগ, মড্স জোন-৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 8,
+     "row": 1,
+     "page": 10,
+     "record_id": "dwasa.org.bd@2023-06-28::t08r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 8,
+     "row": 1,
+     "page": 10,
+     "record_id": "dwasa.org.bd@2023-09-30::t08r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_522d7754e708",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পানি নতুন সংযোগ, মড্স জোন-৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 8,
+     "row": 2,
+     "page": 10,
+     "record_id": "dwasa.org.bd@2023-06-28::t08r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 8,
+     "row": 2,
+     "page": 10,
+     "record_id": "dwasa.org.bd@2023-09-30::t08r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মণ্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_3b7909507132",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পানি নতুন সংযোগ, মড্স জোন-৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 8,
+     "row": 3,
+     "page": 10,
+     "record_id": "dwasa.org.bd@2023-06-28::t08r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 8,
+     "row": 3,
+     "page": 10,
+     "record_id": "dwasa.org.bd@2023-09-30::t08r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_5377a14e1e8a",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "সামাজিক (ধর্মীয় উপসনালয়) পয়ঃ নতুন সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 9,
+     "row": 3,
+     "page": 11,
+     "record_id": "dwasa.org.bd@2023-06-28::t09r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 9,
+     "row": 3,
+     "page": 11,
+     "record_id": "dwasa.org.bd@2023-09-30::t09r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_7ae00f0d8ec7",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পানি সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 11,
+     "row": 1,
+     "page": 13,
+     "record_id": "dwasa.org.bd@2023-06-28::t11r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 11,
+     "row": 1,
+     "page": 13,
+     "record_id": "dwasa.org.bd@2023-09-30::t11r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_6640098fe457",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পানি সংযোগ, মড্স জোন-৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 12,
+     "row": 3,
+     "page": 14,
+     "record_id": "dwasa.org.bd@2023-06-28::t12r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 12,
+     "row": 3,
+     "page": 14,
+     "record_id": "dwasa.org.bd@2023-09-30::t12r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_cd8580e1dce2",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পানি সংযোগ, মড্স জোন-৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 13,
+     "row": 1,
+     "page": 15,
+     "record_id": "dwasa.org.bd@2023-06-28::t13r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 13,
+     "row": 1,
+     "page": 15,
+     "record_id": "dwasa.org.bd@2023-09-30::t13r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মণ্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_fb2b89f8c0e5",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পানি সংযোগ, মড্স জোন-৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 13,
+     "row": 2,
+     "page": 15,
+     "record_id": "dwasa.org.bd@2023-06-28::t13r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 13,
+     "row": 2,
+     "page": 15,
+     "record_id": "dwasa.org.bd@2023-09-30::t13r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_b61679d820be",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "প্রতিষ্ঠানিক (সরকারি / আধা সরকারী / স্বায়ত্বশাসিত/ বেসরকারি) পয়ঃ সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 14,
+     "row": 2,
+     "page": 16,
+     "record_id": "dwasa.org.bd@2023-06-28::t14r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 14,
+     "row": 2,
+     "page": 16,
+     "record_id": "dwasa.org.bd@2023-09-30::t14r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_21af23b8e0d4",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পানির দ্বিতীয় সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 15,
+     "row": 4,
+     "page": 17,
+     "record_id": "dwasa.org.bd@2023-06-28::t15r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 16,
+     "row": 1,
+     "page": 18,
+     "record_id": "dwasa.org.bd@2023-09-30::t16r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_85298e0bdd37",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পানির দ্বিতীয় সংযোগ, মড্স জোন-৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 17,
+     "row": 1,
+     "page": 19,
+     "record_id": "dwasa.org.bd@2023-06-28::t17r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 17,
+     "row": 2,
+     "page": 19,
+     "record_id": "dwasa.org.bd@2023-09-30::t17r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_a0abd717b7b3",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পানির দ্বিতীয় সংযোগ, মড্স জোন-৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 17,
+     "row": 2,
+     "page": 19,
+     "record_id": "dwasa.org.bd@2023-06-28::t17r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মন্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 17,
+     "row": 3,
+     "page": 19,
+     "record_id": "dwasa.org.bd@2023-09-30::t17r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মন্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মন্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_f584eebaa28f",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "পানির দ্বিতীয় সংযোগ, মড্স জোন-৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 17,
+     "row": 3,
+     "page": 19,
+     "record_id": "dwasa.org.bd@2023-06-28::t17r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 17,
+     "row": 4,
+     "page": 19,
+     "record_id": "dwasa.org.bd@2023-09-30::t17r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_c3607659d3ff",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পানি সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 18,
+     "row": 2,
+     "page": 20,
+     "record_id": "dwasa.org.bd@2023-06-28::t18r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 18,
+     "row": 3,
+     "page": 20,
+     "record_id": "dwasa.org.bd@2023-09-30::t18r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_ab4fa0d02400",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পানি সংযোগ, মড্স জোন-৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 20,
+     "row": 1,
+     "page": 22,
+     "record_id": "dwasa.org.bd@2023-06-28::t20r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 21,
+     "row": 1,
+     "page": 23,
+     "record_id": "dwasa.org.bd@2023-09-30::t21r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_082d25cc51a3",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পানি সংযোগ, মড্স জোন-৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 20,
+     "row": 2,
+     "page": 22,
+     "record_id": "dwasa.org.bd@2023-06-28::t20r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 21,
+     "row": 2,
+     "page": 23,
+     "record_id": "dwasa.org.bd@2023-09-30::t21r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মণ্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_3712d2679c4e",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পানি সংযোগ, মড্স জোন-৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 20,
+     "row": 3,
+     "page": 22,
+     "record_id": "dwasa.org.bd@2023-06-28::t20r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 22,
+     "row": 1,
+     "page": 24,
+     "record_id": "dwasa.org.bd@2023-09-30::t22r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d62a4d2d580a",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প ও বাণিজ্যিক প্রতিষ্ঠানে পয়ঃ সংযোগ, মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 21,
+     "row": 3,
+     "page": 23,
+     "record_id": "dwasa.org.bd@2023-06-28::t21r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 23,
+     "row": 2,
+     "page": 25,
+     "record_id": "dwasa.org.bd@2023-09-30::t23r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "জোন-২, ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_74143db9ffac",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প/বাণিজ্যিক পানির দ্বিতীয় সংযোগ, মড্স জোন ২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 23,
+     "row": 2,
+     "page": 25,
+     "record_id": "dwasa.org.bd@2023-06-28::t23r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 25,
+     "row": 3,
+     "page": 27,
+     "record_id": "dwasa.org.bd@2023-09-30::t25r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_59b1c9da921b",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প/বাণিজ্যিক পানির দ্বিতীয় সংযোগ, মড্স জোন ৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 24,
+     "row": 3,
+     "page": 26,
+     "record_id": "dwasa.org.bd@2023-06-28::t24r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 27,
+     "row": 1,
+     "page": 29,
+     "record_id": "dwasa.org.bd@2023-09-30::t27r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d5e066ac94c7",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প/বাণিজ্যিক পানির দ্বিতীয় সংযোগ, মড্স জোন ৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 24,
+     "row": 4,
+     "page": 26,
+     "record_id": "dwasa.org.bd@2023-06-28::t24r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 27,
+     "row": 2,
+     "page": 29,
+     "record_id": "dwasa.org.bd@2023-09-30::t27r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মণ্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_48a3c3854d33",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "শিল্প/বাণিজ্যিক পানির দ্বিতীয় সংযোগ, মড্স জোন ৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 25,
+     "row": 1,
+     "page": 27,
+     "record_id": "dwasa.org.bd@2023-06-28::t25r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 27,
+     "row": 3,
+     "page": 29,
+     "record_id": "dwasa.org.bd@2023-09-30::t27r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_a2a7024867c8",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ব্যক্তি মালিকানাধীন গভীর নলকূপ স্থাপনের আবেদন পত্র, মড্স জোন ২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 25,
+     "row": 4,
+     "page": 27,
+     "record_id": "dwasa.org.bd@2023-06-28::t25r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 28,
+     "row": 2,
+     "page": 30,
+     "record_id": "dwasa.org.bd@2023-09-30::t28r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_a10f318f6956",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ব্যক্তি মালিকানাধীন গভীর নলকূপ স্থাপনের আবেদন পত্র, মড্স জোন ৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 27,
+     "row": 2,
+     "page": 29,
+     "record_id": "dwasa.org.bd@2023-06-28::t27r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 30,
+     "row": 1,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2023-09-30::t30r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_e3e6c74fbeb3",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ব্যক্তি মালিকানাধীন গভীর নলকূপ স্থাপনের আবেদন পত্র, মড্স জোন ৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 27,
+     "row": 3,
+     "page": 29,
+     "record_id": "dwasa.org.bd@2023-06-28::t27r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 30,
+     "row": 2,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2023-09-30::t30r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মণ্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_7e9cf86e4c57",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "ব্যক্তি মালিকানাধীন গভীর নলকূপ স্থাপনের আবেদন পত্র, মড্স জোন ৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 28,
+     "row": 1,
+     "page": 30,
+     "record_id": "dwasa.org.bd@2023-06-28::t28r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 30,
+     "row": 3,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2023-09-30::t30r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_7e232d7d68f3",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-২",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "numeric",
+   "old": {
+    "value": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 29,
+     "row": 5,
+     "page": 31,
+     "record_id": "dwasa.org.bd@2023-06-28::t29r05",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২, ঢাকা ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 32,
+     "row": 3,
+     "page": 34,
+     "record_id": "dwasa.org.bd@2023-09-30::t32r03",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: ফিরোজ আলম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "new": "মোহাম্মদ নজরুল ইসলাম নির্বাহী প্রকৌশলী, মড্স জোন-২,",
+     "old_changed": "মো: ফিরোজ আলম",
+     "new_changed": "মোহাম্মদ নজরুল ইসলাম"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ modszone2@gmail.com",
+     "new": "ওয়াসা ফোন: +৮৮০২৯০১৬০১৬ +৮৮০১৮১৯-২২৯৪১৫ nazrulwasa@gmail.com",
+     "old_changed": "modszone2@gmail.com",
+     "new_changed": "nazrulwasa@gmail.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_01d1e7a820d7",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৭",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 30,
+     "row": 5,
+     "page": 32,
+     "record_id": "dwasa.org.bd@2023-06-28::t30r05",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭, ঢাকা ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 33,
+     "row": 4,
+     "page": 35,
+     "record_id": "dwasa.org.bd@2023-09-30::t33r04",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ শাহ্ আলম নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "new": "মোঃ লিমন মিয়া নির্বাহী প্রকৌশলী, মড্স জোন-৭,",
+     "old_changed": "শাহ্ আলম",
+     "new_changed": "লিমন মিয়া"
+    },
+    {
+     "old": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ msalamdwasa@yahoo.com",
+     "new": "ওয়াসা ফোন: +৮৮০১৭৬৩-০৫১২৩৪ +৮৮০২৭৫৪৭৯২৯ engrlemondwasa@yahoo.com",
+     "old_changed": "msalamdwasa@yahoo.com",
+     "new_changed": "engrlemondwasa@yahoo.com"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d09a4a69fecf",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৮",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 31,
+     "row": 1,
+     "page": 33,
+     "record_id": "dwasa.org.bd@2023-06-28::t31r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮, ঢাকা ওয়াসা ফোন: +৮৮০২৮৮৩৪২৩৯ +৮৮০১৮১৯-৫৫৬৩১৮ modszone8@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 34,
+     "row": 1,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2023-09-30::t34r01",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মোঃ আব্দুল মজিদ নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "new": "অনুপম কুমার মণ্ডল নির্বাহী প্রকৌশলী, মড্স জোন-৮,",
+     "old_changed": "মোঃ আব্দুল মজিদ",
+     "new_changed": "অনুপম কুমার মণ্ডল"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_d6dee61c6a4e",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  },
+  {
+   "service_name": "গাড়ি দ্বারা পানি প্রদান মড্স জোন-৯",
+   "field": "responsible_officer",
+   "kind": "updated",
+   "change_type": "text",
+   "old": {
+    "value": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-06-28.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-06-28",
+     "table": 31,
+     "row": 2,
+     "page": 33,
+     "record_id": "dwasa.org.bd@2023-06-28::t31r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "new": {
+    "value": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯, ঢাকা ওয়াসা ফোনঃ +৮৮০২৭৯১১৯১০ +৮৮০১৮১৯-২০৮৯০২ eemodszone9@gmail.com",
+    "source_ref": {
+     "file": "data/added_charters/2026-11-07/dwasa.org.bd/dwasa_charter_2023-09-30.pdf",
+     "url": "https://dwasa.org.bd/pages/office-citizen-charters",
+     "version": "2023-09-30",
+     "table": 34,
+     "row": 2,
+     "page": 36,
+     "record_id": "dwasa.org.bd@2023-09-30::t34r02",
+     "field": "responsible_officer",
+     "labels": [
+      "দায়িত্বপ্রাপ্ত কর্মকর্তা (নাম, পদবি, ফোন ও ইমেইল)"
+     ]
+    }
+   },
+   "delta": [
+    {
+     "old": "মো: মোজাহিদুর রহমান নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "new": "এস. এম. মাসুদ পারভেজ নির্বাহী প্রকৌশলী, মড্স জোন-৯,",
+     "old_changed": "মো: মোজাহিদুর রহমান",
+     "new_changed": "এস. এম. মাসুদ পারভেজ"
+    }
+   ],
+   "align_similarity": 1.0,
+   "change_id": "chg_4998d821fed6",
+   "host": "dwasa.org.bd",
+   "from_version": "2023-06-28",
+   "to_version": "2023-09-30",
+   "status": "pending",
+   "decided_by": null,
+   "decided_at": null,
+   "affected_questions": []
+  }
+ ]
+}

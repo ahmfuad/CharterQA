@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CharterQA · সিটিজেন চার্টার প্রশ্নোত্তর</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#eef3ef; --paper:#fbfcfa; --ink:#13241c; --ink2:#3d5046; --ink3:#56685e; --rule:#cfdbd2; --rule2:#e1e9e3;
+  --green:#1d5a41; --green2:#287052; --greenwash:#dde9e1; --violet:#5a3fa6; --violetwash:#efeaf8;
+  --verm:#b8361f; --vermwash:#fbece8; --amber:#8a5a00; --amberwash:#fbf1dc;
+  --r:10px; --font:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+  --s1:13px; --s2:15px; --s3:19px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font:400 var(--s2)/1.6 var(--font);color:var(--ink);background:var(--ground);font-variant-numeric:tabular-nums}
+::selection{background:var(--violetwash);color:var(--ink)}
+:focus-visible{outline:2px solid var(--violet);outline-offset:2px;border-radius:4px}
+a{color:var(--green);text-underline-offset:3px}
+button{font:inherit;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.app{display:grid;grid-template-rows:auto 1fr;height:100dvh}
+header.bar{display:flex;align-items:center;gap:14px;padding:10px clamp(14px,3vw,28px);background:var(--green);color:#f3f8f4}
+.brand{display:flex;align-items:baseline;gap:10px;min-width:0}
+.brand b{font-weight:700;font-size:var(--s3);letter-spacing:.01em}
+.brand span{font-size:var(--s1);color:#cfe3d7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spacer{flex:1}
+.proto{font-size:12px;color:#f3e7c4;border:1px solid #c9b47a;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.lang{display:inline-flex;gap:2px;padding:4px;border:1px solid #6f9a84;border-radius:999px;flex:none}
+.lang button{border:0;background:transparent;color:#d9eadf;padding:3px 12px;font-size:var(--s1);border-radius:999px}
+.lang button[aria-pressed=true]{background:#f3f8f4;color:var(--green);font-weight:600}
+.link{color:#d9eadf;font-size:var(--s1);text-decoration:none;border-bottom:1px solid #6f9a84;white-space:nowrap}
+.link:hover{color:#fff}
+main.split{display:grid;grid-template-columns:minmax(0,1fr);min-height:0}
+main.split.open{grid-template-columns:minmax(380px,1fr) minmax(420px,1.05fr)}
+.chat{display:grid;grid-template-rows:1fr auto;min-height:0}
+.thread{overflow:auto;padding:22px clamp(12px,3vw,28px) 8px;scroll-behavior:smooth}
+.col{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.welcome{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:20px 22px}
+.welcome h1{font-size:22px;line-height:1.3;margin:0 0 6px;font-weight:700}
+.welcome p{margin:0 0 14px;color:var(--ink2);max-width:62ch}
+.examples{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--rule);background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;text-align:left;line-height:1.4}
+.chip:hover{border-color:var(--green2);background:var(--greenwash)}
+.chip[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.chip:disabled:not([aria-pressed=true]){opacity:.45;cursor:default}
+.msg-user{align-self:flex-end;max-width:min(85%,560px);background:var(--green);color:#f3f8f4;padding:9px 14px;border-radius:14px 14px 4px 14px;overflow-wrap:anywhere}
+.msg-bot{align-self:stretch;display:flex;flex-direction:column;gap:8px}
+.entry{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;box-shadow:0 1px 2px rgba(19,36,28,.05),0 6px 18px -12px rgba(19,36,28,.25)}
+.entry-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 16px 10px;border-bottom:1px solid var(--rule2)}
+.entry-h .svc{font-weight:700;font-size:16.5px;line-height:1.35}
+.entry-h .off{color:var(--ink2);font-size:14px}
+.entry-no{margin-left:auto;font-size:12px;color:var(--ink3);white-space:nowrap}
+.plain{padding:12px 16px;border-bottom:1px solid var(--rule2);background:#f6faf7}
+.plain p{margin:0 0 4px;max-width:68ch}
+.plain small{color:var(--ink3);font-size:12.5px}
+.facts{margin:0;padding:0;list-style:none}
+.fact{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:6px 16px;padding:11px 16px;border-top:1px dashed var(--rule)}
+.fact:first-child{border-top:0}
+.fact .k{font-weight:600;color:var(--ink2);font-size:14px}
+.fact .v{white-space:pre-wrap;overflow-wrap:anywhere}
+.fact .v.ns{color:var(--ink3);font-style:italic}
+.stamp{align-self:start;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--violet);color:var(--violet);background:transparent;border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:600;transform:rotate(-2.5deg);white-space:nowrap}
+.stamp:hover{background:var(--violetwash)}
+.stamp svg{width:13px;height:13px}
+.upd{grid-column:2/4;font-size:13px;color:var(--ink2)}
+.upd s{color:var(--verm);text-decoration-thickness:1.5px}
+.upd .ok{color:var(--violet);font-weight:600}
+.meta-line{padding:9px 16px;border-top:1px solid var(--rule2);font-size:12.5px;color:var(--ink3);display:flex;flex-wrap:wrap;gap:4px 14px}
+.meta-line:empty{display:none}
+.say{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:13px 16px}
+.say h3{margin:0 0 8px;font-size:var(--s2);font-weight:600;line-height:1.45}
+.slot{display:flex;gap:8px;margin-top:10px}
+.slot input{flex:1;min-width:0}
+.warn{border-color:#e3c98f;background:var(--amberwash)}
+.err{border-color:#e9b3a7;background:var(--vermwash)}
+.trace{border:1px solid var(--rule);border-radius:var(--r);background:#f4f8f5;font-size:13px;color:var(--ink2)}
+.trace-h{display:flex;justify-content:space-between;padding:7px 14px;border-bottom:1px solid var(--rule2);font-weight:600}
+.trace ol{margin:0;padding:6px 14px 9px;list-style:none;display:grid;gap:3px}
+.trace li{display:grid;grid-template-columns:92px 1fr;gap:10px}
+.trace li>span:last-child{display:flex;flex-direction:column;min-width:0}
+.trace .sk{color:var(--green);font-weight:600}
+.trace .cand{display:flex;justify-content:space-between;gap:12px}
+.trace .cand span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trace .cand span:last-child{color:var(--ink3);white-space:nowrap}
+.trace .deg{color:var(--amber)}
+.typing{display:inline-flex;flex-direction:column;gap:8px;padding:12px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);color:var(--ink3);font-size:14px;align-self:flex-start;min-width:200px}
+.typing small{font-size:12.5px}
+@media (prefers-reduced-motion:reduce){.thread{scroll-behavior:auto}}
+.composer{padding:10px clamp(12px,3vw,28px) calc(12px + env(safe-area-inset-bottom))}
+.composer form{max-width:760px;margin:0 auto;display:flex;gap:8px;align-items:flex-end;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:6px 6px 6px 14px;box-shadow:0 4px 18px -10px rgba(19,36,28,.3)}
+.composer form:focus-within{border-color:var(--green2)}
+textarea,input{font:inherit;color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;background:#fff}
+.composer textarea{flex:1;border:0;resize:none;max-height:140px;padding:7px 0;line-height:1.5;outline:none;background:transparent}
+.send{border:0;background:var(--green);color:#fff;border-radius:10px;width:42px;height:42px;display:grid;place-items:center;flex:none}
+.send:disabled{background:#9db5a8;cursor:default}
+.send svg{width:20px;height:20px}
+.note{max-width:760px;margin:6px auto 0;font-size:12px;color:var(--ink3);text-align:center}
+.btn{border:1px solid var(--green);background:var(--green);color:#fff;border-radius:8px;padding:7px 14px;font-weight:600}
+.btn.ghost{background:transparent;color:var(--green)}
+aside.src{display:none;border-left:1px solid var(--rule);background:#fff;min-height:0;min-width:0;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr)}
+main.split.open aside.src{display:grid}
+.src-h{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--rule);background:var(--paper)}
+.src-h div{min-width:0;flex:1}
+.src-h b{display:block;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.src-h small{color:var(--ink3);font-size:12.5px}
+.icon-btn{border:1px solid var(--rule);background:#fff;border-radius:8px;width:34px;height:34px;display:grid;place-items:center;color:var(--ink2);flex:none}
+.icon-btn svg{width:16px;height:16px}
+aside.src iframe{width:100%;height:100%;border:0}
+@media (max-width:980px){
+  main.split.open{grid-template-columns:minmax(0,1fr)}
+  main.split.open aside.src{position:fixed;inset:0;z-index:20}
+  .brand span{display:none}
+  .fact{grid-template-columns:1fr auto}.fact .k{grid-column:1/3}.upd{grid-column:1/3}
+  .proto{display:none}
+}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#c3d2c8;border-radius:8px;border:2px solid var(--ground)}
+</style></head>
+<body>
+<div class="app">
+<header class="bar">
+  <div class="brand"><b>CharterQA</b><span data-i="tagline"></span></div>
+  <div class="spacer"></div>
+  <span class="proto" data-i="proto"></span>
+  <div class="lang" role="group" aria-label="Language"><button data-l="bn">বাংলা</button><button data-l="en">English</button></div>
+  <a class="link" href="/console" data-i="console"></a>
+</header>
+<main class="split" id="split">
+  <section class="chat" aria-label="Chat">
+    <div class="thread" id="thread" aria-live="polite"><div class="col" id="col"></div></div>
+    <div class="composer">
+      <form id="f" autocomplete="off">
+        <textarea id="q" rows="1" maxlength="500" required aria-label="Question"></textarea>
+        <button class="send" id="send" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg><span class="sr" data-i="send"></span></button>
+      </form>
+      <p class="note" data-i="note"></p>
+    </div>
+  </section>
+  <aside class="src" id="src" aria-label="Original charter">
+    <div class="src-h"><div><b id="srcTitle"></b><small id="srcSub"></small></div>
+      <a class="icon-btn" id="srcOpen" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+      <button class="icon-btn" id="srcClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <iframe id="srcFrame" title="charter"></iframe>
+  </aside>
+</main>
+</div>
+<script>
+const T={
+ bn:{tagline:"সিটিজেন চার্টার থেকে উৎসসহ উত্তর",proto:"গবেষণা প্রোটোটাইপ",console:"অফিস কনসোল",send:"পাঠান",
+  ph:"আপনার প্রশ্ন লিখুন: বাংলা, Banglish বা English",note:"উত্তর আসে সরকারি সিটিজেন চার্টারের রেকর্ড থেকে; প্রতিটি তথ্যের উৎস দেখুন। চার্টারই চূড়ান্ত।",
+  hello:"সরকারি সেবা নিয়ে প্রশ্ন করুন",intro:"ফি, কাগজপত্র, সময় বা কোন অফিসে যেতে হবে, যেভাবে খুশি জিজ্ঞাসা করুন। প্রতিটি উত্তর নেওয়া হয় অফিসের প্রকাশিত সিটিজেন চার্টার থেকে, আর মূল চার্টারে সেই ঘরটি দেখানো হয়।",
+  try:"যেমন:",entry:"এন্ট্রি",src:"উৎস",plain:"সহজ ভাষায় · প্রতিটি সংখ্যা নিচের রেকর্ডের সঙ্গে মেলানো হয়েছে",updated:"হালনাগাদ",was:"আগে",approvedBy:"অনুমোদন",
+  charterDate:"চার্টার হালনাগাদ",version:"সংস্করণ",notStated:"চার্টারে উল্লেখ নেই",slotQ:"এই সেবা কয়েকটি অফিসে আছে। কোন অফিস বা এলাকার কথা জানতে চান? নিচে থেকে বেছে নিন বা লিখুন।",
+  slotPh:"যেমন: মড্স জোন-৪, নাকোল ইউনিয়ন",ok:"পাঠান",svcQ:"আপনি কোন সেবার কথা জানতে চাইছেন?",
+  abstain:"দুঃখিত, এই প্রশ্নের উত্তর আমাদের সিটিজেন চার্টার সংগ্রহে নেই। সরকারি কোনো সেবার নাম বা কাজ লিখে আবার চেষ্টা করুন।",
+  searching:"খুঁজছি",neterr:"সার্ভারে পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",retry:"আবার চেষ্টা",
+  trace:"কীভাবে খুঁজে পেলাম",ms:"মি.সে.",steps:{rewrite:"রূপান্তর",scope:"বিষয়",match:"মিল",intent:"চাওয়া তথ্য",decide:"সিদ্ধান্ত",slot:"অফিস",abbr:"সংক্ষেপ",check:"মিল যাচাই",select:"পুনঃবাছাই"},checkYes:"সেবাটি প্রশ্নের সঙ্গে মেলে",checkNo:"প্রশ্নের সঙ্গে মেলে না",
+  noRewrite:"বাংলা লিপি: দরকার নেই",inScope:"সরকারি সেবা",outScope:"সরকারি সেবা নয়",dec:{answer:"উত্তর",clarify_office:"অফিস জিজ্ঞাসা",clarify_service:"সেবা জিজ্ঞাসা",abstain:"সংগ্রহে নেই"},
+  close:"বন্ধ করুন",openOrig:"নতুন ট্যাবে খুলুন",sourceOf:"মূল চার্টার",
+  ex:["জন্ম নিবন্ধন সংশোধন করতে কত দিন লাগে?","passport renew korte koto din lage?","Dhaka WASA te notun panir line nite koto taka lage?","How much is the fee for an urgent e-passport with 48 pages and 10 years validity?"]},
+ en:{tagline:"Sourced answers from citizen charters",proto:"Research prototype",console:"Office console",send:"Send",
+  ph:"Ask in Bangla, Banglish or English",note:"Answers come from published government citizen charters; every fact links to its source. The charter is authoritative.",
+  hello:"Ask about a government service",intro:"Fees, documents, processing time, which office to go to: ask the way you speak. Every answer is taken from the office's published citizen charter, and the exact cell is shown in the original.",
+  try:"Try:",entry:"Entry",src:"Source",plain:"In plain words · every number checked against the record below",updated:"Updated",was:"was",approvedBy:"approved by",
+  charterDate:"Charter updated",version:"Version",notStated:"Not stated in the charter",slotQ:"This service is offered by several offices. Which office or area do you mean? Pick one or type it.",
+  slotPh:"e.g. MODS Zone-4, Nakol Union",ok:"Send",svcQ:"Which service do you mean?",
+  abstain:"Sorry, our citizen charters do not cover this question. Try naming the government service or what you need done.",
+  searching:"Searching",neterr:"Could not reach the server. Check your connection and try again.",retry:"Try again",
+  trace:"How I found this",ms:"ms",steps:{rewrite:"Rewrite",scope:"Scope",match:"Match",intent:"Asks for",decide:"Decision",slot:"Office",abbr:"Abbreviation",check:"Match check",select:"Re-select"},checkYes:"service fits the question",checkNo:"does not fit the question",
+  noRewrite:"Bangla script: not needed",inScope:"government service",outScope:"not a government service",dec:{answer:"answered",clarify_office:"ask office",clarify_service:"ask service",abstain:"not covered"},
+  close:"Close",openOrig:"Open in a new tab",sourceOf:"Original charter",
+  ex:["How many days does birth registration correction take?","passport renew korte koto din lage?","জরুরী ই-পাসপোর্ট ৪৮ পাতা ১০ বছর মেয়াদের ফি কত?","Dhaka WASA te notun panir line nite koto taka lage?"]}};
+const LBL={fee:["সেবামূল্য / ফি","Fee"],fee_variant:["সেবামূল্য / ফি","Fee"],fee_variants:["ফি (ধরন অনুযায়ী)","Fees by option"],processing_time:["সময়সীমা","Processing time"],
+ required_documents:["প্রয়োজনীয় কাগজপত্র","Required documents"],documents_source:["কাগজপত্র / ফরম প্রাপ্তিস্থান","Where to get forms"],service_place:["সেবা প্রদানের স্থান","Where to apply"],
+ procedure:["সেবা প্রদান পদ্ধতি","Procedure"],responsible_officer:["দায়িত্বপ্রাপ্ত কর্মকর্তা ও যোগাযোগ","Responsible officer & contact"],grievance_route:["অভিযোগ / আপিল","Complaints / appeal"],
+ eligibility:["যোগ্যতা / শর্ত","Eligibility"],description:["বিবরণ","Description"],passage:["চার্টারের অনুচ্ছেদ থেকে","From the charter text"],overview:["সারসংক্ষেপ","Overview"]};
+const $=s=>document.querySelector(s), esc=s=>(s??"").toString().replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let L=(()=>{try{return localStorage.getItem("ccqa.chat.lang")||"bn"}catch(e){return "bn"}})(), busy=false, turns=[];
+const t=k=>T[L][k];
+function lbl(f){const x=LBL[f.used_field]||LBL[f.field];return x?x[L==="bn"?0:1]:(f.label_bn||f.field)}
+function entryNo(rid){const [h,tail]=(rid||"").split("::");const m=(tail||"").match(/t(\d+)r(\d+)/);return (h||"").replace(/^www\./,"").split("@")[0]+(m?` · t${m[1]} r${m[2]}`:"")}
+function applyLang(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ $("#q").placeholder=t("ph");$("#srcClose").title=t("close");$("#srcClose").setAttribute("aria-label",t("close"));
+ $("#srcOpen").title=t("openOrig");$("#srcOpen").setAttribute("aria-label",t("openOrig"));render()}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("ccqa.chat.lang",L)}catch(e){}applyLang()});
+const ICON_SRC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+function welcome(){return `<div class="welcome"><h1>${esc(t("hello"))}</h1><p>${esc(t("intro"))}</p><div class="examples" aria-label="${esc(t("try"))}">${t("ex").map((e,i)=>`<button class="chip" data-ex="${i}">${esc(e)}</button>`).join("")}</div></div>`}
+function stepVal(s){
+ if(s.name==="rewrite_formal") return s.enabled?esc(s.output):(s.error?`<span class="deg">unavailable</span>`:esc(t("noRewrite")));
+ if(s.name==="scope_check") return s.in_scope===false?esc(t("outScope")):s.in_scope?esc(t("inScope")):"—";
+ if(s.name==="intent") return esc((s.asks_for||[]).map(f=>(LBL[f]||[f,f])[L==="bn"?0:1]).join(", "));
+ if(s.name==="slot_fill") return esc(s.value);
+ return "";}
+function trace(tr){
+ const st=tr.steps||[], m=st.find(s=>s.name==="match")||{}, rows=[];
+ const add=(k,v)=>rows.push(`<li><span class="sk">${esc(t("steps")[k])}</span><span>${v}</span></li>`);
+ for(const s of st){
+  if(s.name==="rewrite_formal") add("rewrite",stepVal(s));
+  if(s.name==="scope_check") add("scope",stepVal(s));
+  if(s.name==="slot_fill") add("slot",stepVal(s));
+  if(s.name==="match") add("match",`<span>${esc(m.ranker||"")}${m.tier==="lexical"?' <span class="deg">(model APIs unavailable)</span>':""}</span>`+
+    (m.candidates||[]).slice(0,3).map(c=>`<span class="cand"><span>${esc(c.service_name||"—")} · ${esc(c.office||"")}</span><span>${Number(c.score).toFixed(2)}</span></span>`).join(""));
+  if(s.name==="intent") add("intent",stepVal(s));
+  if(s.name==="abbreviations") add("abbr",esc((s.found||[]).map(x=>x[0]+" → "+x[1]).join(", ")));
+  if(s.name==="llm_select") add("select",s.picked?esc(s.picked):esc(t("checkNo")));
+  if(s.name==="match_check") add("check",s.match===false||s.kept===0?esc(t("checkNo")):s.match===true||s.kept?esc(t("checkYes")):"—");
+ }
+ add("decide",esc((t("dec")[tr.decision])||tr.decision));
+ return `<div class="trace"><div class="trace-h"><span>${esc(t("trace"))}</span><span>${Math.round(tr.latency_ms||0)} ${esc(t("ms"))}</span></div><ol>${rows.join("")}</ol></div>`}
+function answer(tr){
+ const a=tr.answer, rp=a.rephrase&&a.rephrase.text;
+ const facts=a.facts.map(f=>{const link=f.source_link||("/source/"+encodeURIComponent(a.record_id));
+  return `<li class="fact"><span class="k">${esc(lbl(f))}</span><span class="v${f.stated?"":" ns"}">${esc(f.stated?f.value:t("notStated"))}</span>
+  <button class="stamp" data-src="${esc(link)}" data-title="${esc(a.service_name||"")}" data-sub="${esc(a.office||"")}">${ICON_SRC}${esc(t("src"))}</button>
+  ${f.updated?`<span class="upd">${esc(t("updated"))} ${esc(f.updated.from_version)} → ${esc(f.updated.to_version)} · ${esc(t("was"))}: <s>${esc((f.updated.old_value||"").slice(0,120))}</s> · <span class="ok">${esc(t("approvedBy"))} ${esc(f.updated.approved_by)}</span></span>`:""}</li>`}).join("");
+ return `<article class="entry"><div class="entry-h"><span class="svc">${esc(a.service_name||"")}</span><span class="off">${esc(a.office||"")}</span><span class="entry-no">${esc(t("entry"))} ${esc(entryNo(a.record_id))}</span></div>
+  ${rp?`<div class="plain"><p>${esc(rp)}</p><small>${esc(t("plain"))}</small></div>`:""}
+  <ul class="facts">${facts}</ul>
+  <div class="meta-line">${a.last_updated?`<span>${esc(t("charterDate"))}: ${esc(a.last_updated)}</span>`:""}${a.charter_version&&a.charter_version!=="original"?`<span>${esc(t("version"))}: ${esc(a.charter_version)}</span>`:""}</div></article>`}
+function clarify(tr,ti){
+ const c=tr.steps.find(s=>s.name==="clarify"), chosen=turns[ti].chosen;
+ const opts=c.options.map(o=>`<button class="chip" data-turn="${ti}" data-choice="${esc(o.record_id)}" aria-pressed="${chosen===o.record_id}" ${chosen?"disabled":""}>${esc(o.service_name||"")} · ${esc(o.office||"")}</button>`).join("");
+ return `<div class="say"><h3>${esc(c.kind==="slot"?t("slotQ"):t("svcQ"))}</h3><div class="examples">${opts}</div>
+  ${c.open_slot&&!chosen?`<form class="slot" data-turn="${ti}"><input name="slot" placeholder="${esc(t("slotPh"))}" aria-label="${esc(t("slotPh"))}"><button class="btn">${esc(t("ok"))}</button></form>`:""}</div>`}
+function render(){
+ const col=$("#col");
+ if(!turns.length){col.innerHTML=welcome();return}
+ col.innerHTML=turns.map((u,i)=>{
+  let h=u.q?`<div class="msg-user">${esc(u.q)}</div>`:"";
+  if(u.pending) return h+`<div class="typing" role="status"><span>${esc(t("searching"))}…</span><small>${esc(t("steps").rewrite)} · ${esc(t("steps").match)} · ${esc(t("steps").decide)}</small></div>`;
+  if(u.err) return h+`<div class="say err">${esc(u.err)} <button class="btn ghost" data-retry="${i}">${esc(t("retry"))}</button></div>`;
+  const tr=u.tr; let b="";
+  if(tr.decision==="answer"&&tr.answer) b=answer(tr);
+  else if((tr.decision||"").startsWith("clarify")) b=clarify(tr,i);
+  else b=`<div class="say warn">${esc(t("abstain"))}</div>`;
+  return h+`<div class="msg-bot">${b}${trace(tr)}</div>`}).join("");
+ const th=$("#thread");th.scrollTop=th.scrollHeight}
+async function ask(q,extra={},label){
+ if(busy)return; busy=true;$("#send").disabled=true;
+ const turn={q:label??q,base:q,extra,pending:true};turns.push(turn);render();
+ const p=new URLSearchParams({q,lang:L,...extra});
+ try{const r=await fetch("/api/ask?"+p,{headers:{"X-CharterQA":"1"}});const j=await r.json().catch(()=>({}));
+  if(!r.ok) turn.err=j.error||t("neterr"); else turn.tr=j}
+ catch(e){turn.err=t("neterr")}
+ turn.pending=false;busy=false;$("#send").disabled=false;render();
+ if(turn.tr&&turn.tr.decision!=="answer"&&$("#split").classList.contains("open"))$("#srcClose").click();
+ if(turn.tr&&turn.tr.decision==="answer"&&turn.tr.answer&&innerWidth>980){const a=turn.tr.answer;const f=a.facts.find(x=>x.source_link);openSrc(f?f.source_link:"/source/"+encodeURIComponent(a.record_id),a.service_name,a.office,false)}}
+function openSrc(url,title,sub,focus=true){$("#split").classList.add("open");$("#srcFrame").src=url;$("#srcOpen").href=url;$("#srcTitle").textContent=t("sourceOf")+": "+(title||"");$("#srcSub").textContent=sub||"";if(focus&&innerWidth<=980)$("#srcClose").focus()}
+$("#srcClose").onclick=()=>{$("#split").classList.remove("open");$("#srcFrame").src="about:blank"};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#split").classList.contains("open")&&innerWidth<=980)$("#srcClose").click()});
+$("#col").addEventListener("click",e=>{
+ const ex=e.target.closest("[data-ex]"); if(ex){ask(t("ex")[ex.dataset.ex]);return}
+ const st=e.target.closest(".stamp"); if(st){openSrc(st.dataset.src,st.dataset.title,st.dataset.sub);return}
+ const ch=e.target.closest("[data-choice]"); if(ch&&!ch.disabled){const u=turns[+ch.dataset.turn];u.chosen=ch.dataset.choice;ask(u.base,{choice:ch.dataset.choice},ch.textContent.trim());return}
+ const rt=e.target.closest("[data-retry]"); if(rt){const u=turns.splice(+rt.dataset.retry,1)[0];ask(u.base,u.extra,u.q)}});
+$("#col").addEventListener("submit",e=>{const f=e.target.closest(".slot");if(!f)return;e.preventDefault();const v=f.slot.value.trim();if(!v)return;const u=turns[+f.dataset.turn];u.chosen="__typed";ask(u.base,{slot:v},v)});
+const q=$("#q");
+q.addEventListener("input",()=>{q.style.height="auto";q.style.height=Math.min(q.scrollHeight,140)+"px"});
+q.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();$("#f").requestSubmit()}});
+$("#f").onsubmit=e=>{e.preventDefault();const v=q.value.trim();if(!v||busy)return;q.value="";q.style.height="auto";ask(v)};
+applyLang();
+</script></body></html>
