@@ -58,7 +58,7 @@ main.split.open{grid-template-columns:minmax(380px,1fr) minmax(420px,1.05fr)}
 .fact{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:6px 16px;padding:11px 16px;border-top:1px dashed var(--rule)}
 .fact:first-child{border-top:0}
 .fact .k{font-weight:600;color:var(--ink2);font-size:14px}
-.fact .v{white-space:pre-wrap;overflow-wrap:anywhere}
+.fact .v{overflow-wrap:anywhere}
 .fact .v.ns{color:var(--ink3);font-style:italic}
 .stamp{align-self:start;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--violet);color:var(--violet);background:transparent;border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:600;transform:rotate(-2.5deg);white-space:nowrap}
 .stamp:hover{background:var(--violetwash)}
@@ -75,7 +75,15 @@ main.split.open{grid-template-columns:minmax(380px,1fr) minmax(420px,1.05fr)}
 .warn{border-color:#e3c98f;background:var(--amberwash)}
 .err{border-color:#e9b3a7;background:var(--vermwash)}
 .trace{border:1px solid var(--rule);border-radius:var(--r);background:#f4f8f5;font-size:13px;color:var(--ink2)}
-.trace-h{display:flex;justify-content:space-between;padding:7px 14px;border-bottom:1px solid var(--rule2);font-weight:600}
+.trace-h{display:flex;justify-content:space-between;gap:10px;padding:7px 14px;font-weight:600;cursor:pointer;list-style:none}
+.trace-h::-webkit-details-marker{display:none}
+.trace-h>span:first-child::before{content:"▸";display:inline-block;width:1em;color:var(--ink3);transition:transform .15s}
+.trace[open] .trace-h>span:first-child::before{transform:rotate(90deg)}
+.trace[open] .trace-h{border-bottom:1px solid var(--rule2)}
+.fact .v ul,.plain ul{margin:2px 0;padding-left:1.25em}
+.fact .v li,.plain li{margin:2px 0}
+.fact .v p,.plain p{margin:0 0 6px}.fact .v p:last-child{margin:0}
+.fact .v strong,.plain strong{font-weight:700;color:var(--ink)}
 .trace ol{margin:0;padding:6px 14px 9px;list-style:none;display:grid;gap:3px}
 .trace li{display:grid;grid-template-columns:92px 1fr;gap:10px}
 .trace li>span:last-child{display:flex;flex-direction:column;min-width:0}
@@ -208,15 +216,32 @@ function trace(tr){
   if(s.name==="match_check") add("check",s.match===false||s.kept===0?esc(t("checkNo")):s.match===true||s.kept?esc(t("checkYes")):"—");
  }
  add("decide",esc((t("dec")[tr.decision])||tr.decision));
- return `<div class="trace"><div class="trace-h"><span>${esc(t("trace"))}</span><span>${Math.round(tr.latency_ms||0)} ${esc(t("ms"))}</span></div><ol>${rows.join("")}</ol></div>`}
+ return `<details class="trace"><summary class="trace-h"><span>${esc(t("trace"))}</span><span>${Math.round(tr.latency_ms||0)} ${esc(t("ms"))}</span></summary><ol>${rows.join("")}</ol></details>`}
+// Chat-style display of record text: enumerations ("(১)", "১।", "ক)", "*", ";"-separated rows) become list items,
+// amounts and durations are bold. Display only; the text itself is unchanged.
+const ENUM=/(?:^|\s)(?=\(?[০-৯0-9]{1,2}[)।]\s?|\([০-৯0-9]{1,2}\)|[ক-ঙ]\)\s|\*\s?|[০-৯0-9]{1,2}\.\s)/g;
+const AMT=/(৳\s*[০-৯0-9][০-৯0-9,.]*(?:\/-)?|[০-৯0-9][০-৯0-9,.]*\s*(?:\/-\s*)?(?:\([^()]{1,15}\)\s*)?(?:টাকা|৳|taka|tk\b|BDT|কার্যদিবস|কার্য দিবস|কর্মদিবস|কর্ম দিবস|দিন|মাস|বছর|working days?|days?|months?)[\u0980-\u09FF]*|(?:ফি|ভ্যাট)-\s*[০-৯0-9][০-৯0-9,.]*\/-)/gi;
+const bold=h=>h.replace(AMT,"<strong>$1</strong>");
+function fmt(text){
+ const lines=[];
+ for(const para of (text||"").split(/\n+/)){
+  const parts=para.split(ENUM).flatMap(x=>(x.match(/;/g)||[]).length>=2?x.split(/;\s*/):[x]).map(x=>x.trim()).filter(Boolean);
+  if(parts.length>=3||(parts.length===2&&ENUM.test(" "+parts[1]))) lines.push({list:parts.map(x=>x.replace(/^\*\s*/,""))});
+  else lines.push({p:para.trim()});
+  ENUM.lastIndex=0;
+ }
+ let h="",ul=[];
+ const flush=()=>{if(ul.length){h+=`<ul>${ul.map(x=>`<li>${bold(esc(x))}</li>`).join("")}</ul>`;ul=[]}};
+ for(const l of lines){if(l.list){ul.push(...l.list)}else if(l.p){flush();h+=`<p>${bold(esc(l.p))}</p>`}}
+ flush();return h}
 function answer(tr){
  const a=tr.answer, rp=a.rephrase&&a.rephrase.text;
  const facts=a.facts.map(f=>{const link=f.source_link||("/source/"+encodeURIComponent(a.record_id));
-  return `<li class="fact"><span class="k">${esc(lbl(f))}</span><span class="v${f.stated?"":" ns"}">${esc(f.stated?f.value:t("notStated"))}</span>
+  return `<li class="fact"><span class="k">${esc(lbl(f))}</span><span class="v${f.stated?"":" ns"}">${f.stated?fmt(f.value):esc(t("notStated"))}</span>
   <button class="stamp" data-src="${esc(link)}" data-title="${esc(a.service_name||"")}" data-sub="${esc(a.office||"")}">${ICON_SRC}${esc(t("src"))}</button>
   ${f.updated?`<span class="upd">${esc(t("updated"))} ${esc(f.updated.from_version)} → ${esc(f.updated.to_version)} · ${esc(t("was"))}: <s>${esc((f.updated.old_value||"").slice(0,120))}</s> · <span class="ok">${esc(t("approvedBy"))} ${esc(f.updated.approved_by)}</span></span>`:""}</li>`}).join("");
  return `<article class="entry"><div class="entry-h"><span class="svc">${esc(a.service_name||"")}</span><span class="off">${esc(a.office||"")}</span><span class="entry-no">${esc(t("entry"))} ${esc(entryNo(a.record_id))}</span></div>
-  ${rp?`<div class="plain"><p>${esc(rp)}</p><small>${esc(t("plain"))}</small></div>`:""}
+  ${rp?`<div class="plain">${fmt(rp.replace(/\*\*/g,""))}<small>${esc(t("plain"))}</small></div>`:""}
   <ul class="facts">${facts}</ul>
   ${tr.log_id?`<div class="fb" data-log="${esc(tr.log_id)}"><span>${esc(t("fbQ"))}</span><button class="btn ghost" data-fb="1">${esc(t("fbYes"))}</button><button class="btn ghost" data-fb="0">${esc(t("fbNo"))}</button></div>`:""}
   <div class="meta-line">${a.last_updated?`<span>${esc(t("charterDate"))}: ${esc(a.last_updated)}</span>`:""}${a.charter_version&&a.charter_version!=="original"?`<span>${esc(t("version"))}: ${esc(a.charter_version)}</span>`:""}</div></article>`}
