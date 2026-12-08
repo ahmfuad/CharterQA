@@ -25,6 +25,21 @@ from system.rewrite import needs_rewrite
 from matcher.normalize import normalize
 import json as _json
 WORD_SEP = r"[^\w\u0980-\u09FF]+"   # \W alone splits Bangla words at vowel signs and the virama
+def dedupe_facts(answer):
+    """Drop a shown fact whose text repeats, or is contained in, another shown fact (several asked fields can fall
+    back to the same cell or passage); the longer one is kept, in its original position."""
+    if not answer or not answer.get("facts"):
+        return
+    facts = answer["facts"]
+    norm = [normalize(f.get("value") or "") for f in facts]
+    keep = []
+    for i, n in enumerate(norm):
+        dup = any(j != i and n and n in norm[j] and (len(norm[j]) > len(n) or j < i) for j in range(len(facts)))
+        if not dup or not n:
+            keep.append(facts[i])
+    answer["facts"] = keep
+
+
 def _tok_hit(w, toks):
     """an office word matches a question token exactly or with a case ending (আগানগরে, uttaray)."""
     return any(t == w or (t.startswith(w) and len(t) - len(w) <= 3) for t in toks)
@@ -32,6 +47,7 @@ def _tok_hit(w, toks):
 
 OFFICE_STOP = {"ইউনিয়ন", "উপজেলা", "জেলা", "অফিস", "কার্যালয়", "পরিষদ", "বাংলাদেশ", "সরকার", "সরকারি", "অধিদপ্তর",
                "মন্ত্রণালয়", "বিভাগ", "সিটি", "কর্পোরেশন", "পৌরসভা", "নির্বাচন", "কমিশন", "সচিবালয়", "কর্তৃপক্ষ", "বোর্ড"}
+ROUTE_ALL = os.environ.get("CCQA_ROUTE_ALL") == "1"   # experiment: route every question (answers still confirmed)
 SIBLING_FIELDS = False   # off: on the sealed test it moved correct answers to other offices (2026-12-05)
 LABEL_FIELDS = {"fee", "processing_time", "required_documents", "documents_source", "service_place", "procedure",
                 "responsible_officer", "grievance_route", "eligibility"}
@@ -89,7 +105,7 @@ class LivePipeline(Pipeline):
             self._confirm_if_unsure(t)
         # the router replaces the normal path only where it is unsure (decline, clarification, flagged answer):
         # on dev, confident direct answers were right 94% of the time and routing them lost more than it gained
-        if svc and not declined and t["decision"] != "answer":
+        if svc and not declined and (t["decision"] != "answer" or ROUTE_ALL):
             import copy
             before = copy.deepcopy(t)
             if self._service_route(query, t, svc, slot_value) and t["decision"] == "answer" and first:
@@ -98,6 +114,7 @@ class LivePipeline(Pipeline):
                     t.clear(); t.update(before)            # the check rejects the routed service: keep the cautious path
                     t["steps"].append({"name": "service_route", "service": svc["id"], "action": "rejected_by_check"})
         self._show_asked_fields(t)
+        dedupe_facts(t.get("answer"))
         rw = self.retriever.rewriter
         for s in t["steps"]:
             if s["name"] == "rewrite_formal" and needs_rewrite(query):
