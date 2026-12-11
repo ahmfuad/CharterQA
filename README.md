@@ -85,6 +85,19 @@ source view shows the record's fields and its source URL. To get the highlighted
 the covered services, which facts may be asked about each, writing styles, and the rules (no AI tools, no charter
 text while writing, no personal data).
 
+## User survey
+
+`docs/USER_SURVEY.md` is the full survey form (Bangla and English) for a comparison of CharterQA, ChatGPT and Google search.
+Participants ask the same five questions on all three, in Bangla, Banglish and English, then answer:
+
+1. consent;
+2. background: age, gender, education, place of residence, occupation, recent use of a government service, chatbot use, usual typing style and device;
+3. the five questions to ask on all three;
+4. which of the three gave the most exact facts, was easiest to understand, showed the official source, would be trusted most and would be used next time (multiple choice);
+5. six 1–5 ratings of CharterQA: helpfulness, ease of use, intention to use, layout, quality of the core features and the overall idea, plus an optional comment.
+
+The survey is anonymous and voluntary and takes 10–15 minutes; no name, email or phone number is collected.
+
 ## Logging
 
 The server logs each question with its decision and answer, and the "was this useful?" feedback, to `logs/`
