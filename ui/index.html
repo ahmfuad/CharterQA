@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CharterQA · সিটিজেন চার্টার প্রশ্নোত্তর</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -125,6 +125,19 @@ aside.src iframe{width:100%;height:100%;border:0}
   .proto{display:none}
 }
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#c3d2c8;border-radius:8px;border:2px solid var(--ground)}
+.rvbox{position:fixed;left:14px;bottom:96px;z-index:15;max-width:min(420px,calc(100vw - 28px))}
+@media (max-width:640px){.rvbox{bottom:124px}.rvbox .rvp{max-height:50vh}}
+.rvbox summary{list-style:none;cursor:pointer;display:inline-block;background:var(--amberwash);border:1px solid #e3c98f;color:var(--amber);font-weight:600;font-size:var(--s1);border-radius:999px;padding:5px 14px;box-shadow:0 4px 14px -8px rgba(19,36,28,.4)}
+.rvbox summary::-webkit-details-marker{display:none}
+.rvbox[open] summary{border-radius:10px 10px 0 0}
+.rvbox .rvp{background:var(--paper);border:1px solid #e3c98f;border-radius:0 10px 10px 10px;padding:10px 12px;max-height:55vh;overflow:auto;box-shadow:0 10px 28px -14px rgba(19,36,28,.45)}
+.rvbox .rvp>p{margin:0 0 8px;font-size:12.5px;color:var(--ink2);line-height:1.45}
+.rvbox ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.rvbox li button{width:100%;text-align:left;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:6px 10px;font-size:13.5px;line-height:1.4;color:var(--ink)}
+.rvbox li button:hover{border-color:var(--green2);background:var(--greenwash)}
+.rvbox li small{display:block;color:var(--ink3);font-size:12px}
+.rvflag{border:1px solid #e3c98f;background:var(--amberwash);border-radius:8px;padding:6px 12px;font-size:var(--s1)}
+.rvflag b{color:var(--amber)}
 .fb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px;color:var(--muted,#56685e)}
 </style></head>
 <body>
@@ -133,7 +146,7 @@ aside.src iframe{width:100%;height:100%;border:0}
   <div class="brand"><b>CharterQA</b><span data-i="tagline"></span></div>
   <div class="spacer"></div>
   <span class="proto" data-i="proto"></span>
-  <div class="lang" role="group" aria-label="Language"><button data-l="bn">বাংলা</button><button data-l="en">English</button></div>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="bn">বাংলা</button></div>
   <a class="link" href="/console" data-i="console"></a>
 </header>
 <main class="split" id="split">
@@ -155,6 +168,7 @@ aside.src iframe{width:100%;height:100%;border:0}
   </aside>
 </main>
 </div>
+<details class="rvbox" id="reviewers"><summary data-i="rvLink"></summary><div class="rvp"><p data-i="rvP"></p><ol id="rvList"></ol></div></details>
 <script>
 const T={
  bn:{tagline:"সিটিজেন চার্টার থেকে উৎসসহ উত্তর",proto:"গবেষণা প্রোটোটাইপ",console:"অফিস কনসোল",send:"পাঠান",
@@ -168,6 +182,7 @@ const T={
   trace:"কীভাবে খুঁজে পেলাম",ms:"মি.সে.",steps:{rewrite:"রূপান্তর",scope:"বিষয়",match:"মিল",intent:"চাওয়া তথ্য",decide:"সিদ্ধান্ত",slot:"অফিস",abbr:"সংক্ষেপ",check:"মিল যাচাই",select:"পুনঃবাছাই"},checkYes:"সেবাটি প্রশ্নের সঙ্গে মেলে",checkNo:"প্রশ্নের সঙ্গে মেলে না",
   noRewrite:"বাংলা লিপি: দরকার নেই",inScope:"সরকারি সেবা",outScope:"সরকারি সেবা নয়",dec:{answer:"উত্তর",clarify_office:"অফিস জিজ্ঞাসা",clarify_service:"সেবা জিজ্ঞাসা",abstain:"সংগ্রহে নেই"},
   close:"বন্ধ করুন",openOrig:"নতুন ট্যাবে খুলুন",sourceOf:"মূল চার্টার",
+  rvLink:"রিভিউয়ারদের জন্য",rvP:"টেস্ট সেটের যেসব প্রশ্নে সাধারণ চ্যাটবট চার্টারের সঙ্গে না-মেলা মান দিয়েছে। চাপলেই প্রশ্নটি করা হবে। পোর্টালটি নাগরিকদের জন্য বাংলা-প্রথম; রিভিউ চলাকালে ইংরেজিতে খোলে।",rvFlag:"রিভিউয়ার উদাহরণ",rvNote:"সাধারণ চ্যাটবট এই প্রশ্নে চার্টারের সঙ্গে না-মেলা মান দিয়েছে; চার্টারের মান উৎসসহ নিচে।",rvPick:"প্রথমে সেবাটি বেছে নিন: জাতীয় গ্রন্থকেন্দ্রের বই ক্রয়।",
   ex:["রাজশাহী শহরে বাড়ির নকশা পাশ করাইতে কত টেকা লাগে?","জন্ম নিবন্ধনে আমার মায়ের নাম ভুল আসছে। এটা ঠিক করতে কতদিন লাগবে?","dhaka wasar new water connection nite koto taka lagbe?","আমার এনআইডিতে জন্ম সাল ভুল। এটা ঠিক করার সরকারি ফি কত?","How long does it take to get a residential building plan approved in Rajshahi?"]},
  en:{tagline:"Sourced answers from citizen charters",proto:"Research prototype",console:"Office console",send:"Send",
   ph:"Ask in Bangla, Banglish or English",note:"Answers come from published government citizen charters; every fact links to its source. The charter is authoritative.",
@@ -180,22 +195,33 @@ const T={
   trace:"How I found this",ms:"ms",steps:{rewrite:"Rewrite",scope:"Scope",match:"Match",intent:"Asks for",decide:"Decision",slot:"Office",abbr:"Abbreviation",check:"Match check",select:"Re-select"},checkYes:"service fits the question",checkNo:"does not fit the question",
   noRewrite:"Bangla script: not needed",inScope:"government service",outScope:"not a government service",dec:{answer:"answered",clarify_office:"ask office",clarify_service:"ask service",abstain:"not covered"},
   close:"Close",openOrig:"Open in a new tab",sourceOf:"Original charter",
+  rvLink:"For reviewers",rvP:"Test questions where general chatbots gave a value that contradicts the charter. Tap one to ask it. The portal is Bangla-first for citizens; it opens in English during the review period.",rvFlag:"Reviewer example",rvNote:"general chatbots gave a value that contradicts the charter; the charter value is below, with its source.",rvPick:"CharterQA first asks which service; pick the National Book Centre book purchase.",
   ex:["রাজশাহী শহরে বাড়ির নকশা পাশ করাইতে কত টেকা লাগে?","জন্ম নিবন্ধনে আমার মায়ের নাম ভুল আসছে। এটা ঠিক করতে কতদিন লাগবে?","dhaka wasar new water connection nite koto taka lagbe?","আমার এনআইডিতে জন্ম সাল ভুল। এটা ঠিক করার সরকারি ফি কত?","How long does it take to get a residential building plan approved in Rajshahi?"]}};
 const LBL={fee:["সেবামূল্য / ফি","Fee"],fee_variant:["সেবামূল্য / ফি","Fee"],fee_variants:["ফি (ধরন অনুযায়ী)","Fees by option"],processing_time:["সময়সীমা","Processing time"],
  required_documents:["প্রয়োজনীয় কাগজপত্র","Required documents"],documents_source:["কাগজপত্র / ফরম প্রাপ্তিস্থান","Where to get forms"],service_place:["সেবা প্রদানের স্থান","Where to apply"],
  procedure:["সেবা প্রদান পদ্ধতি","Procedure"],responsible_officer:["দায়িত্বপ্রাপ্ত কর্মকর্তা ও যোগাযোগ","Responsible officer & contact"],grievance_route:["অভিযোগ / আপিল","Complaints / appeal"],
  eligibility:["যোগ্যতা / শর্ত","Eligibility"],description:["বিবরণ","Description"],passage:["চার্টারের অনুচ্ছেদ থেকে","From the charter text"],overview:["সারসংক্ষেপ","Overview"]};
 const $=s=>document.querySelector(s), esc=s=>(s??"").toString().replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let L=(()=>{try{return localStorage.getItem("ccqa.chat.lang")||"bn"}catch(e){return "bn"}})(), busy=false, turns=[];
+// Bangla first for citizens; English default only for the review period (switch back to "bn" afterwards).
+let L=(()=>{try{return localStorage.getItem("ccqa.chat.lang")||"en"}catch(e){return "en"}})(), busy=false, turns=[];
 const t=k=>T[L][k];
 function lbl(f){const x=LBL[f.used_field]||LBL[f.field];return x?x[L==="bn"?0:1]:(f.label_bn||f.field)}
 function entryNo(rid){const [h,tail]=(rid||"").split("::");const m=(tail||"").match(/t(\d+)r(\d+)/);return (h||"").replace(/^www\./,"").split("@")[0]+(m?` · t${m[1]} r${m[2]}`:"")}
 function applyLang(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
  $("#q").placeholder=t("ph");$("#srcClose").title=t("close");$("#srcClose").setAttribute("aria-label",t("close"));
- $("#srcOpen").title=t("openOrig");$("#srcOpen").setAttribute("aria-label",t("openOrig"));render()}
+ $("#srcOpen").title=t("openOrig");$("#srcOpen").setAttribute("aria-label",t("openOrig"));reviewers();render()}
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("ccqa.chat.lang",L)}catch(e){}applyLang()});
 const ICON_SRC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+// Test questions where general chatbots contradicted the charter (provenance: live/README.md, "Reviewer questions").
+const RV=[
+ {q:"জাতীয় গ্রন্থকেন্দ্রে বই কেনার প্রক্রিয়াটি সাধারণত কতদিনে সম্পন্ন হয়?",en:"How long does the National Book Centre's book purchase usually take?",pick:1},
+ {q:"বাংলাদেশ রেশম উন্নয়ন বোর্ডে ‘বেসরকারী প্রতিষ্ঠান /এনজিওকে রেশম উৎপাদন সংক্রান্ত কারিগরী পরামর্শ প্রদান’ নিয়ে জানতে চাই। এই সেবাটা পেতে কত সময় লাগবে?",en:"Silk Development Board: how long does technical advice on silk production for private organisations / NGOs take?"},
+ {q:"Bangladesh khudro o kutir shilpo corporation-e ‘prostabito (notun)/biddoman kutir shilpo, micro shilpo, khudro shilpo, majhari shilpo o brihot shilper nibondhon prodan’ niye jante chai. Service ta koto shomoyer moddhe dewar kotha?",en:"BSCIC (romanized Bangla): within what time is industry registration given?"},
+ {q:"‘পোস্ট-গ্রাজুয়েট ও পিএইচডি ছাত্রদের গবেষণা কাজে সহায়তা’ লাগব। বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউটে সেবাটা কত সময়ের মধ্যে দেওয়ার কথা?",en:"BARI: within what time is research support for postgraduate and PhD students given?"},
+ {q:"সুজানগর উপজেলায় ‘জম্ম বা মৃত্যুর তারিখ হইতে ০২ (দুই) বৎসর পর কোন ব্যক্তির জম্ম বা মৃত্যু নিবন্ধনের ক্ষেত্রে প্রতি বৎসরের জন্য’ নিতে চাই। ফি কত দিতে হবে?",en:"Sujanagar Upazila: fee per year for a birth or death registered more than two years late?"},
+ {q:"রায়পুর ইউনিয়নের ভূমি অফিসে জমি জমা দেওয়ার পর নামজারি বা নোটিশ জারির প্রক্রিয়াটি সাধারণত কতদিনে সম্পন্ন হয়?",en:"Raipur Union land office: how long do mutation and notice issuance usually take?"}];
+function reviewers(){$("#rvList").innerHTML=RV.map((r,i)=>`<li><button data-rv="${i}">${esc(r.q)}${L==="en"?`<small>${esc(r.en)}</small>`:""}</button></li>`).join("")}
 function welcome(){return `<div class="welcome"><h1>${esc(t("hello"))}</h1><p>${esc(t("intro"))}</p><div class="examples" aria-label="${esc(t("try"))}">${t("ex").map((e,i)=>`<button class="chip" data-ex="${i}">${esc(e)}</button>`).join("")}</div></div>`}
 function stepVal(s){
  if(s.name==="rewrite_formal") return s.enabled?esc(s.output):(s.error?`<span class="deg">unavailable</span>`:esc(t("noRewrite")));
@@ -263,7 +289,8 @@ function render(){
   if(tr.decision==="answer"&&tr.answer) b=answer(tr);
   else if((tr.decision||"").startsWith("clarify")) b=clarify(tr,i);
   else b=`<div class="say warn">${esc(t("abstain"))}</div>`;
-  return h+`<div class="msg-bot">${b}${trace(tr)}</div>`}).join("");
+  const fl=u.rv!=null?`<div class="rvflag"><b>${esc(t("rvFlag"))}:</b> ${esc(t("rvNote"))}${RV[u.rv].pick&&(tr.decision||"").startsWith("clarify")?" · "+esc(t("rvPick")):""}</div>`:"";
+  return h+`<div class="msg-bot">${fl}${b}${trace(tr)}</div>`}).join("");
  const th=$("#thread");th.scrollTop=th.scrollHeight}
 async function ask(q,extra={},label){
  if(busy)return; busy=true;$("#send").disabled=true;
@@ -291,5 +318,7 @@ const q=$("#q");
 q.addEventListener("input",()=>{q.style.height="auto";q.style.height=Math.min(q.scrollHeight,140)+"px"});
 q.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();$("#f").requestSubmit()}});
 $("#f").onsubmit=e=>{e.preventDefault();const v=q.value.trim();if(!v||busy)return;q.value="";q.style.height="auto";ask(v)};
+$("#rvList").addEventListener("click",e=>{const b=e.target.closest("[data-rv]");if(!b||busy)return;$("#reviewers").open=false;ask(RV[b.dataset.rv].q);turns[turns.length-1].rv=+b.dataset.rv});
+if(location.hash==="#reviewers")$("#reviewers").open=true;
 applyLang();
 </script></body></html>

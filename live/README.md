@@ -98,6 +98,15 @@ Citizen view (`/`):
 - the answer: the plain-language rephrase (if it passed the guard) above the sourced facts;
 - on the right, the original charter page with the source row highlighted.
 
+Language: the chat portal is **Bangla-first for citizens**. For the NAACL review period it opens in **English**
+(`ui/index.html`, default of `L`; set it back to `"bn"` after reviews). A visitor's own choice is remembered in
+localStorage.
+
+Reviewer questions: a small collapsible "For reviewers" button in the bottom-left corner (opened directly by
+`/#reviewers`) lists six test questions where a general chatbot gave a value that contradicts the charter; tapping
+one asks it, and the answer is marked "Reviewer example". All six are answered correctly by
+the deployed configuration; the chatbot answers are described in the paper's appendix.
+
 Office console (`/console`): sign in with a reviewer ID and key, upload a new charter version (HTML/PDF) for an office,
 review field-level changes, approve/reject each, publish approved changes to live answers, and see the audit log.
 
