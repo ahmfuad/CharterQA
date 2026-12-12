@@ -125,12 +125,15 @@ aside.src iframe{width:100%;height:100%;border:0}
   .proto{display:none}
 }
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#c3d2c8;border-radius:8px;border:2px solid var(--ground)}
-.rvbox{position:fixed;left:14px;bottom:96px;z-index:15;max-width:min(420px,calc(100vw - 28px))}
-@media (max-width:640px){.rvbox{bottom:124px}.rvbox .rvp{max-height:50vh}}
-.rvbox summary{list-style:none;cursor:pointer;display:inline-block;background:var(--amberwash);border:1px solid #e3c98f;color:var(--amber);font-weight:600;font-size:var(--s1);border-radius:999px;padding:5px 14px;box-shadow:0 4px 14px -8px rgba(19,36,28,.4)}
+.rvbox{position:fixed;left:14px;top:66px;z-index:15;max-width:min(440px,calc(100vw - 28px))}
+.thread{padding-top:56px}  /* room for the reviewer button above the first message */
+.rvbox summary{list-style:none;cursor:pointer;display:inline-block;background:var(--amberwash);border:1px solid #e3c98f;color:var(--amber);font-weight:600;font-size:14px;border-radius:999px;padding:6px 16px;box-shadow:0 4px 14px -8px rgba(19,36,28,.4)}
+.rvbox:not([open]) summary{animation:rvglow 1.8s ease-in-out infinite}
+@keyframes rvglow{0%,100%{box-shadow:0 0 0 0 rgba(224,160,40,.55),0 0 10px 2px rgba(240,190,70,.45)}50%{box-shadow:0 0 0 7px rgba(224,160,40,0),0 0 28px 10px rgba(245,180,40,.9)}}
+@media (prefers-reduced-motion:reduce){.rvbox:not([open]) summary{animation:none;box-shadow:0 0 14px 4px rgba(240,190,70,.6)}}
 .rvbox summary::-webkit-details-marker{display:none}
 .rvbox[open] summary{border-radius:10px 10px 0 0}
-.rvbox .rvp{background:var(--paper);border:1px solid #e3c98f;border-radius:0 10px 10px 10px;padding:10px 12px;max-height:55vh;overflow:auto;box-shadow:0 10px 28px -14px rgba(19,36,28,.45)}
+.rvbox .rvp{background:var(--paper);border:1px solid #e3c98f;border-radius:0 10px 10px 10px;padding:10px 12px;max-height:calc(100vh - 190px);overflow:auto;box-shadow:0 10px 28px -14px rgba(19,36,28,.45)}
 .rvbox .rvp>p{margin:0 0 8px;font-size:12.5px;color:var(--ink2);line-height:1.45}
 .rvbox ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
 .rvbox li button{width:100%;text-align:left;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:6px 10px;font-size:13.5px;line-height:1.4;color:var(--ink)}
@@ -182,7 +185,7 @@ const T={
   trace:"কীভাবে খুঁজে পেলাম",ms:"মি.সে.",steps:{rewrite:"রূপান্তর",scope:"বিষয়",match:"মিল",intent:"চাওয়া তথ্য",decide:"সিদ্ধান্ত",slot:"অফিস",abbr:"সংক্ষেপ",check:"মিল যাচাই",select:"পুনঃবাছাই"},checkYes:"সেবাটি প্রশ্নের সঙ্গে মেলে",checkNo:"প্রশ্নের সঙ্গে মেলে না",
   noRewrite:"বাংলা লিপি: দরকার নেই",inScope:"সরকারি সেবা",outScope:"সরকারি সেবা নয়",dec:{answer:"উত্তর",clarify_office:"অফিস জিজ্ঞাসা",clarify_service:"সেবা জিজ্ঞাসা",abstain:"সংগ্রহে নেই"},
   close:"বন্ধ করুন",openOrig:"নতুন ট্যাবে খুলুন",sourceOf:"মূল চার্টার",
-  rvLink:"রিভিউয়ারদের জন্য",rvP:"টেস্ট সেটের যেসব প্রশ্নে সাধারণ চ্যাটবট চার্টারের সঙ্গে না-মেলা মান দিয়েছে। চাপলেই প্রশ্নটি করা হবে। পোর্টালটি নাগরিকদের জন্য বাংলা-প্রথম; রিভিউ চলাকালে ইংরেজিতে খোলে।",rvFlag:"রিভিউয়ার উদাহরণ",rvNote:"সাধারণ চ্যাটবট এই প্রশ্নে চার্টারের সঙ্গে না-মেলা মান দিয়েছে; চার্টারের মান উৎসসহ নিচে।",rvPick:"প্রথমে সেবাটি বেছে নিন: জাতীয় গ্রন্থকেন্দ্রের বই ক্রয়।",
+  rvLink:"রিভিউয়ারদের জন্য",rvP:"টেস্ট সেটের যেসব প্রশ্নে সাধারণ চ্যাটবট চার্টারের সঙ্গে না-মেলা মান দিয়েছে। চাপলেই প্রশ্নটি করা হবে। পোর্টালটি নাগরিকদের জন্য বাংলা-প্রথম; রিভিউ চলাকালে ইংরেজিতে খোলে।",rvFlag:"রিভিউয়ার উদাহরণ",rvAsked:"যেভাবে জিজ্ঞাসা করা হয়",rvNote:"সাধারণ চ্যাটবট এই প্রশ্নে চার্টারের সঙ্গে না-মেলা মান দিয়েছে; চার্টারের মান উৎসসহ নিচে।",rvPick:"প্রথমে সেবাটি বেছে নিন: জাতীয় গ্রন্থকেন্দ্রের বই ক্রয়।",
   ex:["রাজশাহী শহরে বাড়ির নকশা পাশ করাইতে কত টেকা লাগে?","জন্ম নিবন্ধনে আমার মায়ের নাম ভুল আসছে। এটা ঠিক করতে কতদিন লাগবে?","dhaka wasar new water connection nite koto taka lagbe?","আমার এনআইডিতে জন্ম সাল ভুল। এটা ঠিক করার সরকারি ফি কত?","How long does it take to get a residential building plan approved in Rajshahi?"]},
  en:{tagline:"Sourced answers from citizen charters",proto:"Research prototype",console:"Office console",send:"Send",
   ph:"Ask in Bangla, Banglish or English",note:"Answers come from published government citizen charters; every fact links to its source. The charter is authoritative.",
@@ -195,7 +198,7 @@ const T={
   trace:"How I found this",ms:"ms",steps:{rewrite:"Rewrite",scope:"Scope",match:"Match",intent:"Asks for",decide:"Decision",slot:"Office",abbr:"Abbreviation",check:"Match check",select:"Re-select"},checkYes:"service fits the question",checkNo:"does not fit the question",
   noRewrite:"Bangla script: not needed",inScope:"government service",outScope:"not a government service",dec:{answer:"answered",clarify_office:"ask office",clarify_service:"ask service",abstain:"not covered"},
   close:"Close",openOrig:"Open in a new tab",sourceOf:"Original charter",
-  rvLink:"For reviewers",rvP:"Test questions where general chatbots gave a value that contradicts the charter. Tap one to ask it. The portal is Bangla-first for citizens; it opens in English during the review period.",rvFlag:"Reviewer example",rvNote:"general chatbots gave a value that contradicts the charter; the charter value is below, with its source.",rvPick:"CharterQA first asks which service; pick the National Book Centre book purchase.",
+  rvLink:"For reviewers",rvP:"Test questions where general chatbots gave a value that contradicts the charter. Tap one to ask it in its original wording. The portal is Bangla-first for citizens; it opens in English during the review period.",rvFlag:"Reviewer example",rvAsked:"Asked as",rvNote:"general chatbots gave a value that contradicts the charter; the charter value is below, with its source.",rvPick:"CharterQA first asks which service; pick the National Book Centre book purchase.",
   ex:["রাজশাহী শহরে বাড়ির নকশা পাশ করাইতে কত টেকা লাগে?","জন্ম নিবন্ধনে আমার মায়ের নাম ভুল আসছে। এটা ঠিক করতে কতদিন লাগবে?","dhaka wasar new water connection nite koto taka lagbe?","আমার এনআইডিতে জন্ম সাল ভুল। এটা ঠিক করার সরকারি ফি কত?","How long does it take to get a residential building plan approved in Rajshahi?"]}};
 const LBL={fee:["সেবামূল্য / ফি","Fee"],fee_variant:["সেবামূল্য / ফি","Fee"],fee_variants:["ফি (ধরন অনুযায়ী)","Fees by option"],processing_time:["সময়সীমা","Processing time"],
  required_documents:["প্রয়োজনীয় কাগজপত্র","Required documents"],documents_source:["কাগজপত্র / ফরম প্রাপ্তিস্থান","Where to get forms"],service_place:["সেবা প্রদানের স্থান","Where to apply"],
@@ -215,13 +218,13 @@ document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.
 const ICON_SRC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
 // Test questions where general chatbots contradicted the charter (provenance: live/README.md, "Reviewer questions").
 const RV=[
- {q:"জাতীয় গ্রন্থকেন্দ্রে বই কেনার প্রক্রিয়াটি সাধারণত কতদিনে সম্পন্ন হয়?",en:"How long does the National Book Centre's book purchase usually take?",pick:1},
- {q:"বাংলাদেশ রেশম উন্নয়ন বোর্ডে ‘বেসরকারী প্রতিষ্ঠান /এনজিওকে রেশম উৎপাদন সংক্রান্ত কারিগরী পরামর্শ প্রদান’ নিয়ে জানতে চাই। এই সেবাটা পেতে কত সময় লাগবে?",en:"Silk Development Board: how long does technical advice on silk production for private organisations / NGOs take?"},
- {q:"Bangladesh khudro o kutir shilpo corporation-e ‘prostabito (notun)/biddoman kutir shilpo, micro shilpo, khudro shilpo, majhari shilpo o brihot shilper nibondhon prodan’ niye jante chai. Service ta koto shomoyer moddhe dewar kotha?",en:"BSCIC (romanized Bangla): within what time is industry registration given?"},
- {q:"‘পোস্ট-গ্রাজুয়েট ও পিএইচডি ছাত্রদের গবেষণা কাজে সহায়তা’ লাগব। বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউটে সেবাটা কত সময়ের মধ্যে দেওয়ার কথা?",en:"BARI: within what time is research support for postgraduate and PhD students given?"},
- {q:"সুজানগর উপজেলায় ‘জম্ম বা মৃত্যুর তারিখ হইতে ০২ (দুই) বৎসর পর কোন ব্যক্তির জম্ম বা মৃত্যু নিবন্ধনের ক্ষেত্রে প্রতি বৎসরের জন্য’ নিতে চাই। ফি কত দিতে হবে?",en:"Sujanagar Upazila: fee per year for a birth or death registered more than two years late?"},
- {q:"রায়পুর ইউনিয়নের ভূমি অফিসে জমি জমা দেওয়ার পর নামজারি বা নোটিশ জারির প্রক্রিয়াটি সাধারণত কতদিনে সম্পন্ন হয়?",en:"Raipur Union land office: how long do mutation and notice issuance usually take?"}];
-function reviewers(){$("#rvList").innerHTML=RV.map((r,i)=>`<li><button data-rv="${i}">${esc(r.q)}${L==="en"?`<small>${esc(r.en)}</small>`:""}</button></li>`).join("")}
+ {q:"জাতীয় গ্রন্থকেন্দ্রে বই কেনার প্রক্রিয়াটি সাধারণত কতদিনে সম্পন্ন হয়?",en:"How long does the National Book Centre usually take to complete a book purchase?",pick:1},
+ {q:"বাংলাদেশ রেশম উন্নয়ন বোর্ডে ‘বেসরকারী প্রতিষ্ঠান /এনজিওকে রেশম উৎপাদন সংক্রান্ত কারিগরী পরামর্শ প্রদান’ নিয়ে জানতে চাই। এই সেবাটা পেতে কত সময় লাগবে?",en:"How long does the Bangladesh Silk Development Board take to give technical advice on silk production to private organisations or NGOs?"},
+ {q:"Bangladesh khudro o kutir shilpo corporation-e ‘prostabito (notun)/biddoman kutir shilpo, micro shilpo, khudro shilpo, majhari shilpo o brihot shilper nibondhon prodan’ niye jante chai. Service ta koto shomoyer moddhe dewar kotha?",en:"Within what time should BSCIC register new or existing cottage, micro, small, medium and large industries?"},
+ {q:"‘পোস্ট-গ্রাজুয়েট ও পিএইচডি ছাত্রদের গবেষণা কাজে সহায়তা’ লাগব। বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউটে সেবাটা কত সময়ের মধ্যে দেওয়ার কথা?",en:"Within what time should the Bangladesh Agricultural Research Institute provide research support to postgraduate and PhD students?"},
+ {q:"সুজানগর উপজেলায় ‘জম্ম বা মৃত্যুর তারিখ হইতে ০২ (দুই) বৎসর পর কোন ব্যক্তির জম্ম বা মৃত্যু নিবন্ধনের ক্ষেত্রে প্রতি বৎসরের জন্য’ নিতে চাই। ফি কত দিতে হবে?",en:"What is the fee per year for registering a birth or death more than two years late at Sujanagar Upazila?"},
+ {q:"রায়পুর ইউনিয়নের ভূমি অফিসে জমি জমা দেওয়ার পর নামজারি বা নোটিশ জারির প্রক্রিয়াটি সাধারণত কতদিনে সম্পন্ন হয়?",en:"After applying at the Raipur Union land office, how long do mutation and notice issuance usually take?"}];
+function reviewers(){$("#rvList").innerHTML=RV.map((r,i)=>`<li><button data-rv="${i}">${L==="en"?`${esc(r.en)}<small>${esc(t("rvAsked"))}: ${esc(r.q)}</small>`:esc(r.q)}</button></li>`).join("")}
 function welcome(){return `<div class="welcome"><h1>${esc(t("hello"))}</h1><p>${esc(t("intro"))}</p><div class="examples" aria-label="${esc(t("try"))}">${t("ex").map((e,i)=>`<button class="chip" data-ex="${i}">${esc(e)}</button>`).join("")}</div></div>`}
 function stepVal(s){
  if(s.name==="rewrite_formal") return s.enabled?esc(s.output):(s.error?`<span class="deg">unavailable</span>`:esc(t("noRewrite")));

@@ -102,7 +102,7 @@ Language: the chat portal is **Bangla-first for citizens**. For the NAACL review
 (`ui/index.html`, default of `L`; set it back to `"bn"` after reviews). A visitor's own choice is remembered in
 localStorage.
 
-Reviewer questions: a small collapsible "For reviewers" button in the bottom-left corner (opened directly by
+Reviewer questions: a glowing collapsible "For reviewers" button at the top left (opened directly by
 `/#reviewers`) lists six test questions where a general chatbot gave a value that contradicts the charter; tapping
 one asks it, and the answer is marked "Reviewer example". All six are answered correctly by
 the deployed configuration; the chatbot answers are described in the paper's appendix.
