@@ -120,6 +120,19 @@ The survey is anonymous and voluntary and takes 10–15 minutes; no name, email 
 The server logs each question with its decision and answer, and the "was this useful?" feedback, to `logs/`
 (`CCQA_LOG_DIR`), without IP addresses. The page tells users that questions are stored.
 
+## Cite as
+```
+@misc{fuad2026charterqaansweringeverydaycitizen,
+      title={CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records}, 
+      author={AHM Fuad and Risalat Labib and Tahmid Razit and Iffat Bin Hossain and Shubhashis Roy Dipta and Azmine Toushik Wasi},
+      year={2026},
+      eprint={2612.32664},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.32664}, 
+}
+```
+
 ## Licensing
 
 | Component | License |
