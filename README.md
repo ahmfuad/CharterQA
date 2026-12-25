@@ -1,4 +1,25 @@
-# CharterQA
+<div align="center">
+
+# CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records
+
+**AHM Fuad**<sup>1,2*</sup> &nbsp;&nbsp; **Risalat Labib**<sup>1,2*</sup> &nbsp;&nbsp; **Tahmid Razit**<sup>3</sup> &nbsp;&nbsp; **Iffat Bin Hossain**<sup>2</sup><br>
+**Shubhashis Roy Dipta**<sup>4</sup> &nbsp;&nbsp; **Azmine Toushik Wasi**<sup>5,6</sup>
+
+<sup>1</sup>Factorite &nbsp; <sup>2</sup>Bangladesh University of Engineering & Technology &nbsp; <sup>3</sup>Ahsanullah University of Science & Technology<br>
+<sup>4</sup>University of Maryland, Baltimore County &nbsp; <sup>5</sup>University of Surrey &nbsp; <sup>6</sup>Computational Intelligence and Operations Laboratory
+
+<sup>*</sup>Equal contribution
+
+`{ahmfuad9, risalatlabib, tahmidrazit, iffatbinhossain}@gmail.com` · `sroydip1@umbc.edu` · `a.wasi@surrey.ac.uk`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-charterqa.factorite.com-2b4c7e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://charterqa.factorite.com)
+[![Data](https://img.shields.io/badge/Data-CharterBase-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/ahmfuad01/CharterBase)
+[![Code](https://img.shields.io/badge/Code-GitHub-2e6b3f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmfuad/CharterQA)
+[![Demo Video](https://img.shields.io/badge/Demo_Video-YouTube-c4302b?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/9nUJ5yC3CZE)
+
+</div>
+
+---
 
 CharterQA answers everyday questions about Bangladeshi government services (fees, required documents,
 processing time, responsible office) from **verified, source-linked citizen-charter records**. Citizens can ask in
@@ -6,12 +27,8 @@ casual or colloquial Bangla, romanized Bangla (Banglish) or English. CharterQA m
 record and copies the answer from that record's cells, and each fact links to its row in the original charter.
 Office staff upload new charter versions and approve field-level changes before citizens see them.
 
-- **Live demo:** https://charterqa.factorite.com
-- **Data (CharterBase):** https://huggingface.co/datasets/ahmfuad01/CharterBase
-- **Demo video:** https://youtu.be/b6v5G1Z6gCM
-
 This repository contains the application code and the trained models of the live portal, as described in the
-paper *CharterQA: Answering Everyday Citizen Questions from Verified, Source-Linked Government Service Records*
+paper *CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records*
 (NAACL 2027 System Demonstrations submission).
 
 ## How it works
