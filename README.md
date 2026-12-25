@@ -12,8 +12,8 @@
 
 `{ahmfuad9, risalatlabib, tahmidrazit, iffatbinhossain}@gmail.com` · `sroydip1@umbc.edu` · `a.wasi@surrey.ac.uk`
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-charterqa.factorite.com-2b4c7e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://charterqa.factorite.com)
-[![Project Page](https://img.shields.io/badge/Project_Page-About-5a3fa6?style=for-the-badge)](https://charterqa.factorite.com/about)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.32664-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.32664)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-CharterQA-2b4c7e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://charterqa.factorite.com)
 [![Data](https://img.shields.io/badge/Data-CharterBase-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/ahmfuad01/CharterBase)
 [![Code](https://img.shields.io/badge/Code-GitHub-2e6b3f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmfuad/CharterQA)
 [![Demo Video](https://img.shields.io/badge/Demo_Video-YouTube-c4302b?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/9nUJ5yC3CZE)
