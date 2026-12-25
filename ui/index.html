@@ -97,6 +97,8 @@ main.split.open{grid-template-columns:minmax(380px,1fr) minmax(420px,1.05fr)}
 .typing{display:inline-flex;flex-direction:column;gap:8px;padding:12px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);color:var(--ink3);font-size:14px;align-self:flex-start;min-width:200px}
 .typing small{font-size:12.5px}
 @media (prefers-reduced-motion:reduce){.thread{scroll-behavior:auto}}
+@media (max-width:480px){header.bar{gap:6px}}
+@media (max-width:400px){header.bar{padding:10px}.brand b{font-size:17px}.lang button{padding:3px 8px}}   /* keeps About + Office console on one line at 360-390 px */
 .composer{padding:10px clamp(12px,3vw,28px) calc(12px + env(safe-area-inset-bottom))}
 .composer form{max-width:760px;margin:0 auto;display:flex;gap:8px;align-items:flex-end;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:6px 6px 6px 14px;box-shadow:0 4px 18px -10px rgba(19,36,28,.3)}
 .composer form:focus-within{border-color:var(--green2)}
@@ -150,6 +152,7 @@ aside.src iframe{width:100%;height:100%;border:0}
   <div class="spacer"></div>
   <span class="proto" data-i="proto"></span>
   <div class="lang" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="bn">বাংলা</button></div>
+  <a class="link" href="/about" data-i="about"></a>
   <a class="link" href="/console" data-i="console"></a>
 </header>
 <main class="split" id="split">
@@ -174,7 +177,7 @@ aside.src iframe{width:100%;height:100%;border:0}
 <details class="rvbox" id="reviewers"><summary data-i="rvLink"></summary><div class="rvp"><p data-i="rvP"></p><ol id="rvList"></ol></div></details>
 <script>
 const T={
- bn:{tagline:"সিটিজেন চার্টার থেকে উৎসসহ উত্তর",proto:"গবেষণা প্রোটোটাইপ",console:"অফিস কনসোল",send:"পাঠান",
+ bn:{tagline:"সিটিজেন চার্টার থেকে উৎসসহ উত্তর",proto:"গবেষণা প্রোটোটাইপ",console:"অফিস কনসোল",about:"পরিচিতি",send:"পাঠান",
   ph:"আপনার প্রশ্ন লিখুন: বাংলা, Banglish বা English",note:"উত্তর আসে সরকারি সিটিজেন চার্টারের রেকর্ড থেকে; প্রতিটি তথ্যের উৎস দেখুন। চার্টারই চূড়ান্ত।",
   hello:"সরকারি সেবা নিয়ে প্রশ্ন করুন",intro:"ফি, কাগজপত্র, সময় বা কোন অফিসে যেতে হবে, যেভাবে খুশি জিজ্ঞাসা করুন। প্রতিটি উত্তর নেওয়া হয় অফিসের প্রকাশিত সিটিজেন চার্টার থেকে, আর মূল চার্টারে সেই ঘরটি দেখানো হয়। উত্তর উন্নত করতে প্রশ্নগুলো নাম-পরিচয় ছাড়া সংরক্ষণ করা হয়; ব্যক্তিগত তথ্য লিখবেন না।",
   try:"যেমন:",entry:"এন্ট্রি",src:"উৎস",plain:"সহজ ভাষায় · প্রতিটি সংখ্যা নিচের রেকর্ডের সঙ্গে মেলানো হয়েছে",updated:"হালনাগাদ",was:"আগে",approvedBy:"অনুমোদন",
@@ -187,7 +190,7 @@ const T={
   close:"বন্ধ করুন",openOrig:"নতুন ট্যাবে খুলুন",sourceOf:"মূল চার্টার",
   rvLink:"রিভিউয়ারদের জন্য",rvP:"টেস্ট সেটের যেসব প্রশ্নে সাধারণ চ্যাটবট চার্টারের সঙ্গে না-মেলা মান দিয়েছে। চাপলেই প্রশ্নটি করা হবে। পোর্টালটি নাগরিকদের জন্য বাংলা-প্রথম; রিভিউ চলাকালে ইংরেজিতে খোলে।",rvFlag:"রিভিউয়ার উদাহরণ",rvAsked:"যেভাবে জিজ্ঞাসা করা হয়",rvNote:"সাধারণ চ্যাটবট এই প্রশ্নে চার্টারের সঙ্গে না-মেলা মান দিয়েছে; চার্টারের মান উৎসসহ নিচে।",rvPick:"প্রথমে সেবাটি বেছে নিন: জাতীয় গ্রন্থকেন্দ্রের বই ক্রয়।",
   ex:["রাজশাহী শহরে বাড়ির নকশা পাশ করাইতে কত টেকা লাগে?","জন্ম নিবন্ধনে আমার মায়ের নাম ভুল আসছে। এটা ঠিক করতে কতদিন লাগবে?","dhaka wasar new water connection nite koto taka lagbe?","আমার এনআইডিতে জন্ম সাল ভুল। এটা ঠিক করার সরকারি ফি কত?","How long does it take to get a residential building plan approved in Rajshahi?"]},
- en:{tagline:"Sourced answers from citizen charters",proto:"Research prototype",console:"Office console",send:"Send",
+ en:{tagline:"Sourced answers from citizen charters",proto:"Research prototype",console:"Office console",about:"About",send:"Send",
   ph:"Ask in Bangla, Banglish or English",note:"Answers come from published government citizen charters; every fact links to its source. The charter is authoritative.",
   hello:"Ask about a government service",intro:"Fees, documents, processing time, which office to go to: ask the way you speak. Every answer is taken from the office's published citizen charter, and the exact cell is shown in the original. Questions are stored without personal details to improve answers; do not type personal information.",
   try:"Try:",entry:"Entry",src:"Source",plain:"In plain words · every number checked against the record below",updated:"Updated",was:"was",approvedBy:"approved by",

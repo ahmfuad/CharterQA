@@ -22,7 +22,7 @@ import time
 from collections import defaultdict, deque
 from pathlib import Path
 
-from flask import Flask, Response, jsonify, request
+from flask import Flask, Response, jsonify, request, send_from_directory
 
 from drift import review
 from system.highlight import render, render_pdf_page
@@ -197,6 +197,20 @@ def ask():
 @app.get("/maintainer")
 def maintainer():
     return with_session(Response((ROOT / "ui" / "maintainer.html").read_text(encoding="utf-8"), mimetype="text/html"))
+
+
+@app.get("/about")
+def about():
+    return Response((ROOT / "ui" / "about.html").read_text(encoding="utf-8"), mimetype="text/html")
+
+
+import mimetypes
+mimetypes.add_type("image/webp", ".webp")       # python:3.12-slim has no mime.types entry for it
+
+
+@app.get("/about/<name>")
+def about_asset(name):
+    return send_from_directory(ROOT / "ui" / "about", name, max_age=86400)   # paper figures of the about page
 
 
 @app.get("/api/versions")
